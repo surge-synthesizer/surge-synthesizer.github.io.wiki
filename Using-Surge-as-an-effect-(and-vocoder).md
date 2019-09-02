@@ -24,7 +24,7 @@ DAWS with known support:
 - Any DAW which supports "Metaplugin" by DDMF
 
 DAWS with partial support using "6. The Surge_fx.dll renaming trick":
-- Any DAW which supports VST2 on Windows.
+- Any DAW which supports VST2 on Windows (reminder: partial support only!)
 
 
 ### 2. Basics of using Surge in compatible software
