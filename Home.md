@@ -1,1 +1,14 @@
-Welcome to the surge-synthesizer.github.io wiki!
+# Welcome to the Surge WIKI
+
+This wiki contains short articles which expand on things which are too pedagogical, too detailed, too long, or too tiny to be in the flow of the manual. Here’s where we put the tutorials on particulars of using a DAW, or the edge case of a particular audio issue. 
+
+If you would like to add a wiki you can do so as a pull request to this repo or you can just get in touch with us on our slack channel. We have links to our current wiki articles here
+
+## Using Surge in your DAW
+
+* [Using Surge as an Effect and Vocoder](Using-Surge-as-an-effect-(and-vocoder))
+
+## It’s a feature, not a bug!
+
+* [High Frequency Distortion in Wavetables?](Why-do-I-get-high-frequency-distortion-from-some-wavetables%3F)
+
