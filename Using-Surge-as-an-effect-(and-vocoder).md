@@ -43,7 +43,7 @@ If sending audio to Surge from another track (such as using a vocoder):
 2. Choose any channel on Sendit and make sure it's set to "send". (passthru probably should be disabled)
 3. Load DDMF "MetapluginSynth", load Surge and connect it's outputs to the outputs of Metaplugin.
 4. from here on reference "2. Basics of using Surge in compatible software" above.
-![](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/surgeINmetaplugin.gif)
+<a img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/surgeINmetaplugin.gif">
 
 ### 4. Surge-FX VST3 and AU plugin
 a few things here
