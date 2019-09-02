@@ -28,6 +28,12 @@ DAWS with known support:
 - Ardour / Harrison Mixbus
 - Any DAW which supports "Metaplugin" by DDMF
 
+Tested and not working properly:
+- REAPER
+- FL Studio
+- Cakewalk
+- Renoise
+
 DAWS with partial support using "6. The Surge_fx.dll renaming trick":
 - Any DAW which supports VST2 on Windows (reminder: partial support only!)
 
@@ -119,6 +125,11 @@ example sessions here.
 **REAPER:**  
 REAPER has no track types, it supports loading midi or audio onto any track, so Surge *should* work great. Unfortunately it doesn't receive audio input correctly. REAPER doesn't realize it's an effect and unaffected audio will always pass through. You can "process" audio with Surge but the unprocessed audio will also always be heard.
 
+**FL STUDIO:**
+Can't send audio sidechain's into instruments, can't load instruments as effects.
+FL Studio has a modular environment called patcher. Routing both audio and midi to Surge doesn't work as expected, audio is ignored.
+
 **RENOISE:**
 Renoise can not load instruments into effect slots, and it can't send a external sidechain to an instrument inputs.
+
 
