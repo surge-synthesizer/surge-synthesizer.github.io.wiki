@@ -9,28 +9,76 @@ This page will outline various use cases for the standalone Surge-FX and for Sur
 
 **CONTENTS**
 1. Overview of known compatible and incompatible software
-2. Basics of using Surge in compatible software
-3. Using Surge as an effect with Metaplugin
-4. Surge-FX VST3 and AU plugin
-5. Using Surge as a vocoder in compatible host
-6. Using the vocoder in Surge-FX
-7. The Surge_fx.dll renaming trick
-8. Example sessions
+2. Sending audio to surge
+3. Basics of using Surge in compatible software
+4. Using Surge as an effect with Metaplugin
+5. Surge-FX VST3 and AU plugin
+6. Using Surge as a vocoder in compatible host
+7. Using the vocoder in Surge-FX
+8. The Surge_fx.dll renaming trick
+9. Example sessions
+
+
+***
 
 ### 1. Overview of known compatible and incompatible software
 DAWS with known support:
 - Ableton Live
 - Logic X
+- Ardour / Harrison Mixbus
 - Any DAW which supports "Metaplugin" by DDMF
 
 DAWS with partial support using "6. The Surge_fx.dll renaming trick":
 - Any DAW which supports VST2 on Windows (reminder: partial support only!)
 
+***
 
-### 2. Basics of using Surge in compatible software
-various things here
+### 2. Sending audio to Surge
+Surge is supported as an effect by sending audio from an "audio track" to an "instrument/midi" track hosting Surge using the DAW's built in side chain support. Here are instructions on how to set this up in various DAWs.
 
-### 3. Using Surge as an effect with DDMF Metaplugin
+**Ableton Live 10.0 and below**: 
+- Load Surge on a Midi track
+- In the "IO" section set the output of the track you wish to send from to the midi track that hosts Surge.
+
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/ableton8.9.10.effect.png?raw=true">  
+
+&nbsp;
+
+**Ableton Live 10.1 and above**: 
+- Load Surge on to a Midi track.
+- Select the track from which you want to process audio using the VST sidechain input on the left.
+
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/ableton10.1effect.png?raw=true">  
+
+&nbsp;
+
+**Logic X**:
+- Load Surge onto a Midi track . 
+- In the "Side Chain" drop down (upper right corner), select the track from which you'd like to process audio.
+
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/logicSC.png">  
+
+&nbsp;
+
+**Ardour / Harrison Mixbus:** 
+- Load Surge on Midi track. 
+- Select the "Pinout" button
+- Enable Sidechain by clicking "side chain" button in top right of the pin configuration windows.
+- Click "Add Sidechain Input-> Audio" in the bottom right hand corner, and choose the track from which you want to receive.
+- make sure a connection has been made from the new "sidechain" inputs by clicking and dragging from the blue sidechain pins to the green plugin input pins. (see image below, Surge is represented by the block labaled "Instance #1") It may be necessary to replace the connections Ardour has already created, with the new sidechain connection.
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/FXardourPinout.png">
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/FXardourPinconfig.png">
+
+NOTE: Ardour / Mixbus is a rare case that supports loading Surge as an "inline" effect directly on an "audio" track. If you wish you can use Surge in latch mode (described in the next section) directly on an audio track, or route an external midi side chain using "Add Sidechain Input-> Midi" in the Pin Configuration windows.
+
+&nbsp;
+
+***
+
+### 3. Basics of using Surge in compatible software
+
+
+### 4. Using Surge as an effect with DDMF Metaplugin
 Using Surge with DDMF Metaplugin works essentially the same as using Surge in supported DAWS. A few additional steps are needed.
 
 **If processing audio on the same track:**
@@ -48,17 +96,17 @@ Using Surge with DDMF Metaplugin works essentially the same as using Surge in su
 5. from here on reference "2. Basics of using Surge in compatible software" above.
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/surgeINmetaplugin.gif?raw=true">
 
-### 4. Surge-FX VST3 and AU plugin
+### 5. Surge-FX VST3 and AU plugin
 a few things here
 
-### 5. Using Surge as a vocoder in compatible host
+### 6. Using Surge as a vocoder in compatible host
 a lil bit here
 
-### 6. Using the vocoder in Surge-FX
+### 7. Using the vocoder in Surge-FX
 a bit more here
 
-### 7. The Surge_fx.dll renaming trick
+### 8. The Surge_fx.dll renaming trick
 reference some stuff here
 
-### 8.Example sessions
+### 9.Example sessions
 example sessions here.
