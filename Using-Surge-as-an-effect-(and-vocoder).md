@@ -8,7 +8,7 @@ For DAWS that do not work correctly with Surge as an effect, the standalone Surg
 This page will outline various use cases for the standalone Surge-FX and for Surge as an audio effect, it will also explain current incompatibilities, and workarounds.
 
 **CONTENTS**
-1. Overview of known compatible and incompatible software
+1. Overview of known compatible software
 2. Sending audio to surge
 3. Basics of using Surge in compatible software
 4. Using Surge as an effect with Metaplugin
@@ -17,7 +17,7 @@ This page will outline various use cases for the standalone Surge-FX and for Sur
 7. Using the vocoder in Surge-FX
 8. The Surge_fx.dll renaming trick
 9. Example sessions
-
+10. List of Known Issues
 
 ***
 
@@ -30,6 +30,8 @@ DAWS with known support:
 
 DAWS with partial support using "6. The Surge_fx.dll renaming trick":
 - Any DAW which supports VST2 on Windows (reminder: partial support only!)
+
+
 
 ***
 
@@ -65,18 +67,19 @@ Surge is supported as an effect by sending audio from an "audio track" to an "in
 - Select the "Pinout" button
 - Enable Sidechain by clicking "side chain" button in top right of the pin configuration windows.
 - Click "Add Sidechain Input-> Audio" in the bottom right hand corner, and choose the track from which you want to receive.
-- make sure a connection has been made from the new "sidechain" inputs by clicking and dragging from the blue sidechain pins to the green plugin input pins. (see image below, Surge is represented by the block labaled "Instance #1") It may be necessary to replace the connections Ardour has already created, with the new sidechain connection.
+- make sure a connection has been made from the new "sidechain" inputs by clicking and dragging from the blue sidechain pins to the green plugin input pins. (see image below, Surge is represented by the block labeled "Instance #1") 
+- It may be necessary to replace the connections Ardour has already created, with the new sidechain connections.
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/FXardourPinout.png">
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/FXardourPinconfig.png">
 
-NOTE: Ardour / Mixbus is a rare case that supports loading Surge as an "inline" effect directly on an "audio" track. If you wish you can use Surge in latch mode (described in the next section) directly on an audio track, or route an external midi side chain using "Add Sidechain Input-> Midi" in the Pin Configuration windows.
+NOTE: Ardour / Mixbus is a rare case that supports loading Surge as an "inline/insert" effect directly on an "audio" track. If you wish you can use Surge in latch mode (described in the next section) directly on an audio track. You may also route an external midi side chain using "Add Sidechain Input-> Midi" in the Pin Configuration windows.
 
 &nbsp;
 
 ***
 
 ### 3. Basics of using Surge in compatible software
-
+Once we have routed some audio to Surge we can go about processing it. If you'd like to use Surge as a Vocoder see #6 below, if you want to use Surge to process audio 
 
 ### 4. Using Surge as an effect with DDMF Metaplugin
 Using Surge with DDMF Metaplugin works essentially the same as using Surge in supported DAWS. A few additional steps are needed.
@@ -110,3 +113,12 @@ reference some stuff here
 
 ### 9.Example sessions
 example sessions here.
+
+### 10. List of Known Issues:
+
+**REAPER:**  
+REAPER has no track types, it supports loading midi or audio onto any track, so Surge *should* work great. Unfortunately it doesn't receive audio input correctly. REAPER doesn't realize it's an effect and unaffected audio will always pass through. You can "process" audio with Surge but the unprocessed audio will also always be heard.
+
+**RENOISE:**
+Renoise can not load instruments into effect slots, and it can't send a external sidechain to an instrument inputs.
+
