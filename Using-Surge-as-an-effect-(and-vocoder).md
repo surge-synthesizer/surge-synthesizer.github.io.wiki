@@ -9,7 +9,7 @@ This page will outline various use cases for the standalone Surge-FX and for Sur
 **CONTENTS**
 1. Overview of known compatible and incompatible software
 2. Basics of using Surge in compatible software
-3. Using Surge FX with Metaplugin
+3. Using Surge as an effect with Metaplugin
 4. Surge-FX VST3 and AU plugin
 5. Using Surge as a vocoder in compatible host
 6. Using the vocoder in Surge-FX
@@ -29,17 +29,17 @@ DAWS with partial support using "6. The Surge_fx.dll renaming trick":
 ### 2. Basics of using Surge in compatible software
 various things here
 
-### 3. Surge-FX VST3 and AU plugin
+### 4. Surge-FX VST3 and AU plugin
 a few things here
 
-### 4. Using Surge as a vocoder in compatible host
+### 5. Using Surge as a vocoder in compatible host
 a lil bit here
 
-### 5. Using the vocoder in Surge-FX
+### 6. Using the vocoder in Surge-FX
 a bit more here
 
-### 6. The Surge_fx.dll renaming trick
+### 7. The Surge_fx.dll renaming trick
 reference some stuff here
 
-### 7.Example sessions
+### 8.Example sessions
 example sessions here.
