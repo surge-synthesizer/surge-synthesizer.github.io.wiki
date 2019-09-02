@@ -1,5 +1,6 @@
 ## OUTLINE
 Surge can be used as an effect to process incoming audio.
+
 Unfortunately this only works fully in a couple DAWS at this time, but for those that do support it, there is a variety of interesting uses.
 
 For DAWS that do not work correctly with Surge as an effect, the standalone Surge-FX plugin can be used in it's place for many scenarios. Surge-FX does not have Surge's modulation capabilities but it includes all the effects from it's effects rack, including the vocoder!
@@ -31,6 +32,7 @@ various things here
 
 ### 3. Using Surge as an effect with DDMF Metaplugin
 Using Surge with DDMF Metaplugin works essentially the same as using Surge in supported DAWS. A few additional steps are needed.
+
 **If processing audio on the same track:**
 1. Load DDMF "Metaplugin", and load Surge inside.
 2. Connect Audio inputs 1-2 from Metaplugin to Surge. Connect it's outputs to the outputs of Metaplugin.
