@@ -52,7 +52,7 @@ DAWS with partial support using "6. The Surge_fx.dll renaming trick":
 <a name="audio"></a>
 
 ### 2. Sending audio to Surge
-Surge is supported as an effect by sending audio from an "audio track" to an "instrument/midi" track hosting Surge using the DAW's built in side chain support. Here are instructions on how to set this up in various DAWs.
+Surge is most often supported as an effect by sending audio from an "audio track" to an "instrument/midi" track hosting Surge using the DAW's built in side chain support. Here are instructions on how to set this up in various DAWs.
 
 **Ableton Live 10.0 and below**: 
 - Load Surge on a Midi track
@@ -110,7 +110,7 @@ Using Surge with DDMF Metaplugin works essentially the same as using Surge in su
 1. Load DDMF "Metaplugin", and load Surge inside.
 2. Connect Audio inputs 1-2 from Metaplugin to Surge. Connect it's outputs to the outputs of Metaplugin.
 3. Connect midi from Metaplugin to Surge Midi input if sending midi from another track.
-4. from here on reference "3. Basics of using Surge in compatible software" above.
+4. from here on reference <a href="#basics">"3. Basics of using Surge in compatible software" above</a>.
 5. This is actually more flexible than most setups since you can use Surge "inline" as an insert!
 
 **If sending audio to Surge from another track (such as using a vocoder):**
@@ -118,7 +118,7 @@ Using Surge with DDMF Metaplugin works essentially the same as using Surge in su
 2. Choose any channel on Sendit and make sure it's set to "send". (passthru probably should be disabled)
 3. Load DDMF "MetapluginSynth", and load up Sendit inside set to "receive" from the same channel you just chose above.
 4. load Surge and connect it's outputs to the outputs of Metaplugin.
-5. from here on reference "3. Basics of using Surge in compatible software" above.
+5. from here on reference "<a href="#basics">"3. Basics of using Surge in compatible software" above</a>" above.
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/surgeINmetaplugin.gif?raw=true">
 
 ***
