@@ -8,18 +8,21 @@ For DAW's that do not work correctly with Surge as an effect, the standalone Sur
 This page will outline various use cases for the standalone Surge-FX and for Surge as an audio effect, it will also explain current incompatibilities, and workarounds.
 
 **CONTENTS**
-1. Overview of known compatible software
-2. Sending audio to surge
-3. Basics of using Surge in compatible software
-4. Using Surge as an effect with Metaplugin
-5. Surge-FX VST3 and AU plugin
-6. Using Surge as a vocoder in compatible host
-7. Using the vocoder in Surge-FX
-8. The Surge_fx.dll renaming trick
-9. Example sessions
-10. <a href="#issues">List of Known Issues</a>
+<a href="#overview">1. Overview of known compatible software</a>
+<a href="#audio">2. Sending audio to surge</a>
+<a href="#basics">3. Basics of using Surge in compatible software</a>
+<a href="#metaplugin">4. Using Surge as an effect with Metaplugin</a>
+<a href="#surge-fx">5. Surge-FX VST3 and AU plugin</a>
+<a href="#vocoder">6. Using Surge as a vocoder in compatible host</a>
+<a href="#vocoderFX">7. Using the vocoder in Surge-FX</a>
+<a href="rename">8. The Surge_fx.dll renaming trick</a>
+<a href="#example">9. Example sessions</a>
+<a href="#issues">10. List of Known Issues</a>
 
 ***
+
+<a name="overview"></a>
+
 
 ### 1. Overview of known compatible and incompatible software
 DAWS with known support:
@@ -45,6 +48,8 @@ DAWS with partial support using "6. The Surge_fx.dll renaming trick":
 
 
 ***
+
+<a name="audio"></a>
 
 ### 2. Sending audio to Surge
 Surge is supported as an effect by sending audio from an "audio track" to an "instrument/midi" track hosting Surge using the DAW's built in side chain support. Here are instructions on how to set this up in various DAWs.
@@ -89,10 +94,14 @@ NOTE: Ardour / Mixbus is a rare case that supports loading Surge as an "inline/i
 
 ***
 
+<a name="basics"></a>
+
 ### 3. Basics of using Surge in compatible software
 Once we have routed some audio to Surge we can go about processing it. If you'd like to use Surge as a Vocoder see #6 below, if you want to use Surge to process audio 
 
 ***
+
+<a name="metaplugin"></a>
 
 ### 4. Using Surge as an effect with DDMF Metaplugin
 Using Surge with DDMF Metaplugin works essentially the same as using Surge in supported DAWS. A few additional steps are needed.
@@ -114,11 +123,15 @@ Using Surge with DDMF Metaplugin works essentially the same as using Surge in su
 
 ***
 
+<a name="surge-fx"></a>
+
 ### 5. Surge-FX VST3 and AU plugin
 a few things here
 
 
 ***
+
+<a name="vocoder"></a>
 
 ### 6. Using Surge as a vocoder in compatible host
 a lil bit here
@@ -126,17 +139,21 @@ a lil bit here
 
 ***
 
+<a name="vocoderFX"></a>
+
 ### 7. Using the vocoder in Surge-FX
 a bit more here
 
 
 ***
 
+<a name="rename"></a>
+
 ### 8. The Surge_fx.dll renaming trick
 reference some stuff here
 
 ***
-
+<a name="example"></a>
 ### 9.Example sessions
 example sessions here.
 
