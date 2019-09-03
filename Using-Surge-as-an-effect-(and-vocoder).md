@@ -11,18 +11,19 @@ This page will outline various use cases for the standalone Surge-FX and for Sur
 
 **CONTENTS**
 1. [Overview of known compatible software](#overview)
-2. <a href="#audio">Sending audio to surge</a>
-3. <a href="#basics">Basics of using Surge in compatible software</a>
-4. <a href="#metaplugin">Using Surge as an effect with Metaplugin</a>
-5. <a href="#surge-fx">Surge-FX VST3 and AU plugin</a>
-6. <a href="#vocoder">Using Surge as a vocoder in compatible host</a>
-7. <a href="#vocoderFX">Using the vocoder in Surge-FX</a>
-8. <a href="#rename">The Surge_fx.dll renaming trick</a>
-9. <a href="#example">Example sessions</a>
-10. <a href="#issues">List of Known Issues</a>
+2. [Sending audio to surge](#audio)
+3. [Basics of using Surge in compatible software](#basics)
+4. [Using Surge as an effect with Metaplugin](#metaplugin)
+5. [Surge-FX VST3 and AU plugin](#surge-fx)
+6. [Using Surge as a vocoder in compatible host](#vocoder)
+7. [Using the vocoder in Surge-FX](#vocoderFX)
+8. [The Surge_fx.dll renaming trick](#rename)
+9. [Example sessions](#example)
+10. [List of Known Issues](#issues)
 
 ***
 
+<!--this is an anchor-->
 <a name="overview"></a>
 
 
