@@ -158,6 +158,7 @@ Basic instructions:
 - Surge-fx should be set to "voco"
 - You should have another track that is your Modulator (most commonly a vocal recording or microphone input)
 - Use whatever method supported in your DAW to send a sidechain from the Modulator track to Surge-fx
+- Disable the send of the Modulator track to the master, so you don't hear it on it's own. (not required but certainly preferred for most Vocoder setups)
 - Make sure a midi signal and audio signal are both being passed throught their respective channels and everything should be good to go!
 
 Some more specific instructions below and check the [example section](#example) for some project files in a number of DAWS.
@@ -166,8 +167,9 @@ Using Surge-fx as a Vocoder in REAPER:
 1. Insert Virtual intrument on new track, Load Surge. This will be the "Carrier".
 2. Load Surge-fx on the same track. This will do the vocoding. Make sure to set up a track with a vocal sample or input from a microphone to use as a modulator. I have a sample already.
 3. Drag and drop from the "route" button on your modulator track to the interface of Surge-fx. This will automatically create a sidechain routing from that track to channels 3-4 on the Surge track. 
-4. Disable the send to master from the modulator track, so you don't hear that track on it's own. "alt+click" the routing button, or turn of "send to master" in the top left of the track routing windows(as scene in below gif)
+4. You will probably want to disable the send to master from the modulator track, so you don't hear that track on it's own. "alt+click" the routing button, or turn off "Master Send" in the top left of the track routing windows(as scene in below gif)
 5. Hit play and play some midi notes, you should be good to go! Check [the example section](#example) below for a copy of the project referenced here.
+
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/REAPER%20surge%20vocoder-GifEdit.gif?raw=true">
 
 
