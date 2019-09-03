@@ -151,8 +151,8 @@ a bit more here
 
 ### 8. The Surge_fx.dll renaming trick
 From the surge manual:
-"
-Windows Only:
+
+"Windows Only:
 
 Some problematic VST host applications will refuse to feed instrument plug-ins with audio input unless they are configured as a regular effect. Making a copy of the file surge.dll named surge_fx.dll in the same directory will cause that copy of Surge to identify itself as an effect instead of an instrument which will make it work in such hosts."
 
