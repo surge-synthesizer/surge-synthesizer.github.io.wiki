@@ -1,5 +1,5 @@
 ## OUTLINE
-Surge can be used as an effect to process incoming audio.
+Surge can be used as an effect to process incoming audio!
 
 This works fully in a few DAWS at this time. For those that do support it, there is a variety of interesting uses.
 
@@ -99,15 +99,15 @@ Using Surge with DDMF Metaplugin works essentially the same as using Surge in su
 1. Load DDMF "Metaplugin", and load Surge inside.
 2. Connect Audio inputs 1-2 from Metaplugin to Surge. Connect it's outputs to the outputs of Metaplugin.
 3. Connect midi from Metaplugin to Surge Midi input if sending midi from another track.
-4. from here on reference "2. Basics of using Surge in compatible software" above.
-5. This is actually more flexible since you can use Surge "inline" as an insert!
+4. from here on reference "3. Basics of using Surge in compatible software" above.
+5. This is actually more flexible than most setups since you can use Surge "inline" as an insert!
 
 **If sending audio to Surge from another track (such as using a vocoder):**
 1. Load DDMF sendit on the track you'd like to use to send audio to Surge.
 2. Choose any channel on Sendit and make sure it's set to "send". (passthru probably should be disabled)
 3. Load DDMF "MetapluginSynth", and load up Sendit inside set to "receive" from the same channel you just chose above.
 4. load Surge and connect it's outputs to the outputs of Metaplugin.
-5. from here on reference "2. Basics of using Surge in compatible software" above.
+5. from here on reference "3. Basics of using Surge in compatible software" above.
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/surgeINmetaplugin.gif?raw=true">
 
 ### 5. Surge-FX VST3 and AU plugin
