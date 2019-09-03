@@ -12,3 +12,8 @@ If you would like to add a wiki you can do so as a pull request to this repo or 
 
 * [High Frequency Distortion in Wavetables?](Why-do-I-get-high-frequency-distortion-from-some-wavetables%3F)
 
+## Creating Wavetables for use in Surge
+
+* in progress
+
+
