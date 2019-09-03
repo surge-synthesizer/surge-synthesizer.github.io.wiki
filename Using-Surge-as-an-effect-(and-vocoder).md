@@ -165,8 +165,9 @@ Some more specific instructions below and check the [example section](#example) 
 Using Surge-fx as a Vocoder in REAPER:
 1. Insert Virtual intrument on new track, Load Surge. This will be the "Carrier".
 2. Load Surge-fx on the same track. This will do the vocoding. Make sure to set up a track with a vocal sample or input from a microphone to use as a modulator. I have a sample already.
-3. Drag and drop from the "route" button on your modulator track to the interface of Surge-fx. This will automatically create a sidechain routing from that track to channels 3-4 on the Surge track.
-4. Hit play and play some midi notes, you should be good to go! Check [the example section](#example) below for a copy of the project referenced here.
+3. Drag and drop from the "route" button on your modulator track to the interface of Surge-fx. This will automatically create a sidechain routing from that track to channels 3-4 on the Surge track. 
+4. Disable the send to master from the modulator track, so you don't hear that track on it's own. "alt+click" the routing button, or turn of "send to master" in the top left of the track routing windows(as scene in below gif)
+5. Hit play and play some midi notes, you should be good to go! Check [the example section](#example) below for a copy of the project referenced here.
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/REAPER%20surge%20vocoder-GifEdit.gif?raw=true">
 
 
