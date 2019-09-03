@@ -14,6 +14,6 @@ If you would like to add a wiki you can do so as a pull request to this repo or 
 
 ## Creating Wavetables for use in Surge
 
-* in progress
+* [Wavetables in Surge (Overview)](Wavetables-in-Surge-(Overview))
 
 
