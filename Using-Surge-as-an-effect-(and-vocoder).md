@@ -174,10 +174,16 @@ If you are on Windows, using VST2, and want to use Surge's fx or filters without
 
 ***
 <a name="example"></a>
-### 9.Example sessions
-example sessions here:
 
-<a href="https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/SurgeAsEffect/SurgeVocoderREAPER.zip">Surge-fx as Vocoder in REAPER</a>
+### 9.Example sessions
+The are example session/project files for various DAWs:
+
+
+**VOCODER:**
+
+[Surge-fx as Vocoder in Logic X](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/SurgeAsEffect/logicpro_sidechain.zip)
+
+[Surge-fx as Vocoder in REAPER](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/SurgeAsEffect/SurgeVocoderREAPER.zip)
 
 ***
 
@@ -192,8 +198,8 @@ REAPER has no track types, it supports loading midi or audio onto any track, so 
 Can't send audio sidechain's into instruments, can't load instruments as effects.
 FL Studio has a modular environment called Patcher. Routing both audio and midi to Surge doesn't work as expected, audio is ignored.
 
-
 **RENOISE:**
 Renoise can not load instruments into effect slots, and it can't send a external sidechain to an instrument inputs.
 
-
+**CUBASE ELEMENTS:**
+No support for sidechains
