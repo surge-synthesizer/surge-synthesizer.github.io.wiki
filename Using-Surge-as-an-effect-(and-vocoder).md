@@ -42,7 +42,7 @@ Tested and not working properly:
 - Renoise
 - Cubase Elements
 
-DAWS with partial support using "6. The Surge_fx.dll renaming trick":
+DAWS with partial support using <a href="#rename">"6. The Surge_fx.dll renaming trick"</a>:
 - Any DAW which supports VST2 on Windows (reminder: partial support only!)
 
 
