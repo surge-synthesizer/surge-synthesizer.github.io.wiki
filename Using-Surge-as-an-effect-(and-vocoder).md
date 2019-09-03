@@ -2,7 +2,7 @@
 Surge can be used as an effect to process incoming audio!
 
 This works fully in a few DAWS at this time.   
-For those that support it, there is a variety of interesting uses.
+For those that support it, there is a variety of interesting uses.    
 For those that don't there are a few workarounds!
 
 For DAW's that do not work correctly with Surge as an effect, the standalone Surge-FX plugin can be used in it's place for many scenarios. Surge-FX does not have Surge's modulation capabilities but it includes all the effects from it's effects rack, including the vocoder!
