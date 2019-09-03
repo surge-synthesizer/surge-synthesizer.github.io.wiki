@@ -174,7 +174,9 @@ If you are on Windows, using VST2, and want to use Surge's fx or filters without
 ***
 <a name="example"></a>
 ### 9.Example sessions
-example sessions here.
+example sessions here:
+
+<a href="https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/SurgeAsEffect/SurgeVocoderREAPER.zip">Surge-fx as Vocoder in REAPER</a>
 
 ***
 
