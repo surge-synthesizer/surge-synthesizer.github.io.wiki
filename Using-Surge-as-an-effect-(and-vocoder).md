@@ -5,7 +5,7 @@ This works fully in a few DAWS at this time.
 For those that support it, there is a variety of interesting uses.    
 For those that don't there are a few workarounds!
 
-For DAW's that do not work correctly with Surge as an effect, the standalone Surge-FX plugin can be used in it's place for many scenarios. Surge-FX does not have Surge's modulation capabilities but it includes all the effects from it's effects rack, including the vocoder!
+For DAW's that do not work correctly with Surge as an effect, the standalone Surge-FX plugin can be used in its place for many scenarios. Surge-FX does not have Surge's modulation capabilities but it includes all the effects from its effects rack, including the vocoder!
 
 This page will outline various use cases for the standalone Surge-FX and for Surge as an audio effect, it will also explain current incompatibilities, and workarounds.
 
