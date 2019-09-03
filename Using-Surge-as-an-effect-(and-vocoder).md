@@ -92,6 +92,8 @@ NOTE: Ardour / Mixbus is a rare case that supports loading Surge as an "inline/i
 ### 3. Basics of using Surge in compatible software
 Once we have routed some audio to Surge we can go about processing it. If you'd like to use Surge as a Vocoder see #6 below, if you want to use Surge to process audio 
 
+***
+
 ### 4. Using Surge as an effect with DDMF Metaplugin
 Using Surge with DDMF Metaplugin works essentially the same as using Surge in supported DAWS. A few additional steps are needed.
 
@@ -110,20 +112,35 @@ Using Surge with DDMF Metaplugin works essentially the same as using Surge in su
 5. from here on reference "3. Basics of using Surge in compatible software" above.
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/surgeINmetaplugin.gif?raw=true">
 
+***
+
 ### 5. Surge-FX VST3 and AU plugin
 a few things here
+
+
+***
 
 ### 6. Using Surge as a vocoder in compatible host
 a lil bit here
 
+
+***
+
 ### 7. Using the vocoder in Surge-FX
 a bit more here
+
+
+***
 
 ### 8. The Surge_fx.dll renaming trick
 reference some stuff here
 
+***
+
 ### 9.Example sessions
 example sessions here.
+
+***
 
 ### 10. List of Known Issues:
 
@@ -132,7 +149,7 @@ REAPER has no track types, it supports loading midi or audio onto any track, so 
 
 **FL STUDIO:**
 Can't send audio sidechain's into instruments, can't load instruments as effects.
-FL Studio has a modular environment called patcher. Routing both audio and midi to Surge doesn't work as expected, audio is ignored.
+FL Studio has a modular environment called Patcher. Routing both audio and midi to Surge doesn't work as expected, audio is ignored.
 
 
 **RENOISE:**
