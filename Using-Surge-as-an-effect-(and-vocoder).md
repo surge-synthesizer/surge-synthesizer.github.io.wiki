@@ -150,7 +150,7 @@ a bit more here
 <a name="rename"></a>
 
 ### 8. The Surge_fx.dll renaming trick
-From the <a href="https://surge-synthesizer.github.io/manual/">surge manual</a>:
+From the <a href="https://surge-synthesizer.github.io/manual/">Surge manual</a>:
 
 "Windows Only:
 
