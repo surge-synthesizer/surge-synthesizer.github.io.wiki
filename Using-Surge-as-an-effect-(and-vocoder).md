@@ -150,7 +150,15 @@ a bit more here
 <a name="rename"></a>
 
 ### 8. The Surge_fx.dll renaming trick
-reference some stuff here
+From the surge manual:
+"
+Windows Only:
+Some problematic VST host applications will refuse to feed instrument plug-ins with audio input unless they are configured as a regular effect. Making a copy of the file surge.dll named surge_fx.dll in the same directory will cause that copy of Surge to identify itself as an effect instead of an instrument which will make it work in such hosts."
+
+This is relic from the days before Surge was open-source. This will "sort of" work and you will be able to load Surge as an effect, but it will not be be able to receive midi. Therefor it is only useful if Surge is placed in "Latch mode".
+
+If you are on Windows, using VST2, and want to use Surge's fx or filters without having any midi control this could be useful!
+
 
 ***
 <a name="example"></a>
