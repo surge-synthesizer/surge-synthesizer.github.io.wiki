@@ -10,7 +10,7 @@ For DAW's that do not work correctly with Surge as an effect, the standalone Sur
 This page will outline various use cases for the standalone Surge-FX and for Surge as an audio effect, it will also explain current incompatibilities, and workarounds.
 
 **CONTENTS**
-1. <a href="#overview">Overview of known compatible software</a>
+1. [Overview of known compatible software](#overview)
 2. <a href="#audio">Sending audio to surge</a>
 3. <a href="#basics">Basics of using Surge in compatible software</a>
 4. <a href="#metaplugin">Using Surge as an effect with Metaplugin</a>
