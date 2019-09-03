@@ -17,7 +17,7 @@ This page will outline various use cases for the standalone Surge-FX and for Sur
 7. Using the vocoder in Surge-FX
 8. The Surge_fx.dll renaming trick
 9. Example sessions
-10. List of Known Issues
+10. <a href="#issues">List of Known Issues</a>
 
 ***
 
@@ -141,6 +141,8 @@ reference some stuff here
 example sessions here.
 
 ***
+
+<p id="issues"> </p>
 
 ### 10. List of Known Issues:
 
