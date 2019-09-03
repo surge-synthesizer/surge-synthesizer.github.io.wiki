@@ -119,8 +119,9 @@ Using Surge with DDMF Metaplugin works essentially the same as using Surge in su
 1. Load DDMF sendit on the track you'd like to use to send audio to Surge.
 2. Choose any channel on Sendit and make sure it's set to "send". (passthru probably should be disabled)
 3. Load DDMF "MetapluginSynth", and load up Sendit inside set to "receive" from the same channel you just chose above.
-4. load Surge and connect it's outputs to the outputs of Metaplugin.
-5. from here on reference "<a href="#basics">"3. Basics of using Surge in compatible software"</a>" above.
+4. load Surge and connect outputs of SendIt to inputs of Surge
+5. Connect the outputs of Surge to the outputs of Metaplugin.
+6. from here on reference "<a href="#basics">"3. Basics of using Surge in compatible software"</a>" above.
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/surgeINmetaplugin.gif?raw=true">
 
 ***
