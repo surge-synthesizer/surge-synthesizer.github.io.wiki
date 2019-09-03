@@ -60,7 +60,7 @@ Surge is most often supported as an effect by sending audio from an "audio track
 - Load Surge on a Midi track
 - In the "IO" section set the output of the track you wish to send from to the midi track that hosts Surge.
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/ableton8.9.10.effect.png?raw=true">  
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/ableton8.9.10.effect.png?raw=true">  
 
 &nbsp;
 
@@ -68,7 +68,7 @@ Surge is most often supported as an effect by sending audio from an "audio track
 - Load Surge on to a Midi track.
 - Select the track from which you want to process audio using the VST sidechain input on the left.
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/ableton10.1effect.png?raw=true">  
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/ableton10.1effect.png?raw=true">  
 
 &nbsp;
 
@@ -76,7 +76,7 @@ Surge is most often supported as an effect by sending audio from an "audio track
 - Load Surge onto a Midi track . 
 - In the "Side Chain" drop down (upper right corner), select the track from which you'd like to process audio.
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/logicSC.png">  
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/logicSC.png">  
 
 &nbsp;
 
@@ -87,8 +87,8 @@ Surge is most often supported as an effect by sending audio from an "audio track
 - Click "Add Sidechain Input-> Audio" in the bottom right hand corner, and choose the track from which you want to receive.
 - make sure a connection has been made from the new "sidechain" inputs by clicking and dragging from the blue sidechain pins to the green plugin input pins. (see image below, Surge is represented by the block labeled "Instance #1") 
 - It may be necessary to replace the connections Ardour has already created, with the new sidechain connections.
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/FXardourPinout.png">
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/FXardourPinconfig.png">
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/FXardourPinout.png">
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/FXardourPinconfig.png">
 
 NOTE: Ardour / Mixbus is a rare case that supports loading Surge as an "inline/insert" effect directly on an "audio" track. If you wish you can use Surge in latch mode (described in the next section) directly on an audio track. You may also route an external midi side chain using "Add Sidechain Input-> Midi" in the Pin Configuration windows.
 
@@ -123,7 +123,7 @@ Using Surge with DDMF Metaplugin works essentially the same as using Surge in su
 5. Connect the outputs of Surge to the outputs of Metaplugin.
 6. Make sure to also connect Surges midi pin to Metaplugins Midi Input.
 7. from here on reference "<a href="#basics">"3. Basics of using Surge in compatible software"</a>" above.
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/surgeINmetaplugin.gif?raw=true">
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/surgeINmetaplugin.gif?raw=true">
 
 ***
 
