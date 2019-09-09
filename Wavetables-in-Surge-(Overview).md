@@ -4,15 +4,13 @@ This page will act as an overview of what Wavetable formats Surge currently supp
 
 The goal of these pages is to be a basic instructional document for use by anyone interested in learning more about Wavetables in Surge. It won't go into lots of technical details, but it also assumes you understand the basics of what a Wavetable is. If you need a primer on Wavetables before getting into this, check [these](#links) links
 
-
-
-Regardless of the file type (WT or WAV) Wavetables will show up the same in your Wavetable browser. Even unsupported files will show the same, but you will be given an error with some information if your file doesn't load correctly upon selection.
+Regardless of the file type (WT or WAV) Wavetables will show up the same in your Wavetable browser. Even unsupported files will show the same. You will be given an error with some information if your file doesn't load correctly upon selection.
 
 ### WAV Formats
 
-There has been a large number of formats used by various companies in the past to distrubute Wavetables. Thankfully and largely due to the popularity of Serum in the last few years it's become standard practice for Wavetable synths to support WAV files. Metadata encoded in a WAV file gives these synths the neccassary information employ them properly as a Table. As of Surge 1.6.2, support for various styles of WAV Wavetable metadata has been added.
+There has been a large number of formats used by various companies in the past to distrubute Wavetables. Thankfully due to the popularity of Serum in the last few years it's become standard practice for Wavetable synths to support WAV files. Metadata encoded in a WAV file gives synths the neccassary information employ them properly as a Table. As of Surge 1.6.2, support for various styles of WAV Wavetable metadata has been added.
 
-From an average end-user perspective all this means is that you can now load most WAV Wavetable formats in Surge by dragging and dropping them into the Wavetable oscillator, or by placing them inside a folder in your Surge User library folder!
+From an average users perspective all this means is that you can now load most WAV Wavetable formats in Surge by dragging and dropping them into the Wavetable oscillator, or by placing them inside a folder in your Surge User library folder!
  
 **Supported WAV Formats**
 
@@ -34,7 +32,7 @@ Surge can use it's Wavetable oscillator to load one-shot samples, this feature h
 
 Keep in mind this is not a "normal" sampler, it's a WaveTable engine loading samples.....  as such its a bit of a quirky oddity. If you expect it to play samples back "perfectly" as expected you may be dissapointed. With a little experimentation fun things are definitely possible.
 
-Some notes on supported file WAV tuypes for one-shot playback
+Some notes on supported file WAV types for one-shot playback
  - WAV file must be Mono
  - WAV must not contain "loop" information
  - File must be either 16-bit or 32-bit
