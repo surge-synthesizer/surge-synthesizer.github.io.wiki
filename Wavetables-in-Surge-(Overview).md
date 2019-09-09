@@ -52,7 +52,8 @@ Because of the way the original Surge code handles 16-bit files and due to the d
 
 If you are creating 16-bit WAV wavetables and would like to prevent clipping by hand I would suggest normalizing your table to -6.4 DB. The 16-bit files normalised to -6.4 db play back at more or less the same volume as a 32-bit file normalized to 0db
 
-<a name="#links"></a>
+
+<a name="links"></a>
 SOME LINKS ABOUT WAVETABLES:
 Simple and short:  
 [http://synthesizeracademy.com/wavetable-synthesis/](http://synthesizeracademy.com/wavetable-synthesis/) 
