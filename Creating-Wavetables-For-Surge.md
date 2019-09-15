@@ -201,7 +201,7 @@ You can drag and drop this Wavetable file onto Surge's Wavetable oscillator or p
 
 
 <a name="meta"></a>
-### Using add-surge-metadata.py and normalize-i16-to-i15.py
+## Using add-surge-metadata.py and normalize-i16-to-i15.py
 
 Say instead of making a wt file with wt-tool file, we'd like to just combine the single cycle waveforms ourselves and tag them as a Wavetable. This would be especially useful if we have 32-bit waveforms because wt-tool.py doesn't work with them.
 
@@ -244,6 +244,7 @@ Update in place
 ````
 
 Now your WAV wavetable should be ready to use in Surge!
+
 
 
 <a name="other"></a>
