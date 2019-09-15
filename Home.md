@@ -7,6 +7,7 @@ If you would like to add a wiki you can do so as a pull request to this repo or 
 ## Using Surge in your DAW
 
 * [Using Surge as an Effect and Vocoder](Using-Surge-as-an-effect-(and-vocoder))
+* [Installing Additional Content](Additional-Content)
 
 ## It’s a feature, not a bug!
 
