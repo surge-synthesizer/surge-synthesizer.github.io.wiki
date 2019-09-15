@@ -9,12 +9,12 @@ If you have access to a BASH command line and you'd like to download all additio
 These are wavetables made by "The Emu" that use open source orchestral samples from the VSCO library. Smaller file size versions exist of these samples and are bundled with the Surge installer. These smaller versions will alias a fair amount at lower pitches.  Download these larger versions if you'd like to eliminate all harmonic aliasing.
 
 Unzip and place Emu-tables-2048 in your "User Data Folder":  
-~~(right click and save link as...)~~    
+*(right click and save link as...)*    
 [Emu-tables-2048.zip](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/Emu-tables-2048.zip)
 
 **Adventure Kid Waveforms:**   
 Adventure kid has a huge library of single cycle waveforms. Surge has trouble with these waveforms in their default size (600samples) the Surge team provides two versions of the Adventure Kid Library converted to power of 2 sample length files:  
-~~(right click and save link as...)~~  
+*(right click and save link as...)*  
 [AKWF-512.zip](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-512.zip)   
 [AKWF-1024.zip](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-1024.zip)  
 
