@@ -44,7 +44,7 @@ As a Linux user you will already have a way to install things from the command l
 You likely already have Python3 installed if you are running Linux, but the above command will ensure you have it. [After they install move on.... ](#download)
 
 **MacOS**  
-The easiest way to install command line applications in MacOS is to first install [Homebrew](https://brew.sh/) as stated on their website, to install just open Terminal and paste this into the command line:
+The easiest way to install command line applications in MacOS is to first install [Homebrew](https://brew.sh/). To install just open Terminal and paste this into the command line:
 ````sh
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)   
 ````
