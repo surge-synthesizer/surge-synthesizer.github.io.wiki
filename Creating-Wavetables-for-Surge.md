@@ -13,10 +13,11 @@ Currently these tools require running Python3 from the command line. If you don'
 
 The aim of this document is to show some use cases for more experienced users but also provide links to make this feasible for someone who has absolutely no experience what so ever of Python or the Command Line
 
-### Contents   ---------------------------------
+### Contents  
 [Making sure you are set up to run the tools](#setup)  
 [Downloading the tools](#download)  
-Creating Wavetables with Single Cycle waveforms.
+[Using wt-tool.py](#wt-tool)
+[Using add-surge-metadata.py and normalize](#meta)
 
 <a name="setup"></a>
 ### Setting up BASH to run Python3
@@ -91,6 +92,7 @@ Select "Save link as" to the location of your choice.
 **Advanced Users:**  
 If you are familiar with Github and have downloaded Surge's source code or Cloned the Surge repository you will find all these tools downloaded already to the "Scripts" folder. If you create a Scripts folder as shown above it will make it easier to follow along with the examples exactly but you can of course replace "~/Scripts" with your Scripts location either way.
 
+<a name="wt-tool"></a>
 ### Making Wavetables with Single Cycle Waveforms and wt-tool.py
 
 Wt-tool can take a list of single cycle waveforms and turn them into one wt-file. The files should of a power of 2 length in samples. for instance (64, 128, 512, 1024 .....) and should all be the SAME length as well. If you don't obey these conventions your wavetable may or may not open. If they do open they will certainly give unexpected results.
@@ -164,6 +166,7 @@ Not applying any normalization
 * -f meNewTable.wt tells wt-tool.py to create a table called meNewTable.wt
 * -n half will normalize a 16 bit file so it doesn't [clip in Surge](https://github.com/surge-synthesizer/surge/issues/1078), this is optional, but you'll want to do it if your files contain material louder than -6.0db.
 
+<a name="meta"></a>
 ### Using add-surge-metadata.py and normalize-i16-to-i15.py
 
 Say instead of making a wt file with wt-tool file, we'd like to just combine the single cycle waveforms ourselves and tag them as a Wavetable. This would be especially useful if we have 32-bit waveforms, as wt-tool.py doesn't work with them.
