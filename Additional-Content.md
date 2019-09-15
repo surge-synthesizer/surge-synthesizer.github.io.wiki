@@ -8,7 +8,7 @@ svn checkout https://github.com/surge-synthesizer/surge-synthesizer.github.io/tr
 ````
 
 **Emu-VSCO(full quality version):**  
-These are wavetables made by [The Emu](https://the-emu-emu.tumblr.com/) that use open source orchestral samples from the [VSCO community library](https://vis.versilstudios.com/vsco-community.html). Smaller file size versions exist of these samples and are bundled with the Surge installer. 
+These are Wavetables made by [The Emu](https://the-emu-emu.tumblr.com/) in Serum that use open source orchestral samples from the [VSCO community library](https://vis.versilstudios.com/vsco-community.html). Smaller file size versions exist of these samples and are bundled with the Surge installer. 
 
 The smaller versions will alias a fair amount at lower pitches so download these larger versions if you'd like to eliminate all harmonic aliasing.
 
