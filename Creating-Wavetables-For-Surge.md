@@ -12,7 +12,7 @@ Currently these tools require running Python3 from the command line. If you don'
 
 The awesome open source tool [WaveEdit](http://synthtech.com/waveedit/) can be used alongside the Python tools to create Wavetables for Surge using a graphical interface!! You will still need to use the command line a bit so you can reference this guide as needed.
 
-### Contents  
+## Contents  
 [Setting Up Bash](#setup)  
 [Installing Python3 And Other Tools](#install)  
 [Downloading the tools](#download)  
@@ -20,7 +20,7 @@ The awesome open source tool [WaveEdit](http://synthtech.com/waveedit/) can be u
 [Using add-surge-metadata.py and normalize-i16-to-i15.py](#meta)  
 
 <a name="setup"></a>
-### Setting Up Bash
+## Setting Up Bash
 
 This guide covers using Python3 from a "Bash shell" which is a text based environment for interacting with files and running commands on your computer. This is a great article on getting started with Bash:
 
@@ -32,7 +32,7 @@ MacOS and Linux users already have built in ways of running Bash, if you underst
 The article above covers an easy way to install a Bash command line in Windows.... but in this case I would personally suggest [this guide for Cygwin](https://devtidbits.com/2011/07/01/cygwin-walkthrough-and-beginners-guide-is-it-linux-for-windows-or-a-posix-compatible-alternative-to-powershell/), as it gives an easy way to install other tools you will need. When you get to the part of the above guide that mentions "Selecting Packages" install python3, sox and espeak. If you already finished the installer and forgot to install those just re-run the Cygwin setup_x86 or setup_x86_64 file.
 
 <a name="install"></a>
-### Installing Python3 And Other Tools
+## Installing Python3 And Other Tools
 
 Now that you are in Bash you'll need to install some command line tools things in order to follow all the instructions listed here. 3 applications to be clear: python3, sox and espeak.
 
@@ -58,7 +58,7 @@ If you followed the [instructions](#instruct) above on installing Cygwin you wil
 
 
 <a name="download"></a>
-### Downloading the tools
+## Downloading the tools
 
 Assuming you have all the neccassary command line applications installed it's time to download the Surge team Wavetable tools.
 
@@ -91,15 +91,17 @@ Select "Save link as" to the location of your choice.
 If you are familiar with Github and have downloaded Surge's source code or Cloned the Surge repository you will find all these tools downloaded already to the "Scripts" folder. If you create a Scripts folder as shown above it will make it easier to follow along with the examples exactly as written. You can of course replace "~/Scripts" with your Scripts location in any of the examples.
 
 <a name="wt-tool"></a>
-### Making Wavetables with Single Cycle Waveforms and wt-tool.py
+## Making Wavetables with Single Cycle Waveforms and wt-tool.py
 
 Wt-tool can take a list of single cycle waveforms and turn them into one wt-file. The files should have a power-of-2 length in samples. for instance (64, 128, 512, 1024 .....) and should all be the SAME length as well. If you don't obey these conventions your wavetable may or may not open. If they do open they will certainly give unexpected results.
 
 Here is some free wave tables from [Adventure Kid](https://www.adventurekid.se/akrt/waveforms/) that have been resized to be useful with wt-tool.py:
 *(right click and save link as...)*    
-[AKWF-512.zip (downscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-512.zip)   
-[AKWF-1024.zip (upscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-1024.zip)  
-Download and unzip the waveforms and choose a couple you think are interesting.
+[AKWF-1024.zip (upscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-1024.zip)
+[AKWF-512.zip (downscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-512.zip)  
+[AKWF-64.zip (very downscaled Lofi)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-64.zip)
+  
+Download and unzip the waveforms and choose a couple you think are interesting. Use whatever length you want, but remeber all the cycles of your Wavetable need to be the same length!! wt-tool will not resize them!
 
 **Advanced Users:**   
 If you have a single cycle waveform that is NOT a power of 2 count and you'd like to use it, you can use the following process:
