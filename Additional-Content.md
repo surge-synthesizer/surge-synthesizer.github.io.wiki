@@ -20,7 +20,7 @@ Unzip and place Emu-tables-2048 in your "User Data Folder":
 [Adventure Kid](https://www.adventurekid.se/akrt/waveforms/) has a huge library of ["open-source"](https://github.com/KristofferKarlAxelEkstrand/AKWF-FREE) single cycle waveforms. Surge has trouble with these waveforms in their default size (600samples). 
 
 The Surge team provides two versions of the Adventure Kid Library converted to power of 2 sample length files: 
-*(right click and save link as...)*  
+*(right click and save link as...)*    
 [AKWF-512.zip (downscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-512.zip)   
 [AKWF-1024.zip (upscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-1024.zip)  
 
