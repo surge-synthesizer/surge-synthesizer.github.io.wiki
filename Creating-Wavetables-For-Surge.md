@@ -56,7 +56,6 @@ Once Homebrew is installed you can install applications from the command line us
 If you followed the [instructions](#instruct) above on installing Cygwin and adding the extra packages, you will already have everything you need.
 
 
-
 <a name="download"></a>
 ## Downloading the tools
 
@@ -136,33 +135,37 @@ Sample Encoding: 16-bit Signed Integer PCM
 We can see now it's 600 samples!  
 If we wanna go larger to 1024 you would make the following calculation.
 600 / 1024 = 0.5859  
-0.5859 is the number we will want to use as the "speed" multiplier in Sox.
+0.5859 is the number we will want to use as the "speed" multiplier in SoX.
 
 **NOTE:**
 In this case we could round off to 0.586 and be fine.
 When going from larger to much smaller sample sizes, you may need to round off MORE to get the expected results, for instance:  
 600 / 64 = 9.375  
-but you will need to give sox a speed value of 9.4 to get a 64 sample waveform out of this.
+but you will need to give SoX a speed value of 9.4 to get a 64 sample waveform out of this.
 
 The following command will change the wavetable:
 ````sh
 sox ./"file to convert" ./"new file name" speed 0.5859  
 ````
-Adventure Kid waveforms are 16bit files normalized to 0db. If you are changing the speed of a 16-bit waveform like this it will probably clip in sox during conversion, it will also likely clip when loaded into Surge. We probably don't want to hard clip so we may as well apply attenuation while we are using sox since its a simple command. wt-tool.py also offers normalisation so this is at your discretion.
+Adventure Kid waveforms are 16bit files normalized to 0db. If you are changing the speed of a 16-bit waveform like this it will probably clip in Sox during conversion, it will also likely clip when loaded into Surge. We probably don't want to hard clip so we may as well apply attenuation while we are using SoX since its a simple command. wt-tool.py also offers normalisation so this is at your discretion.
 ````sh
 sox ./"file to convert".wav ./"new file name".wav speed 0.5859 gain -6.4
 ````
 Will safely attenuate a 16-bit normalized file.
 
 REMEMBER:  
-If you are aiming to use wt-tool.py it ONLY works with 16-bit wavs so you may need to convert a 24 or 32 bit file to 16 bit. Sox does this effortlessly as well and will automatically dither. Add the "-b 16" option.
+If you are aiming to use wt-tool.py it ONLY works with 16-bit wavs so you may need to convert a 24 or 32 bit file to 16 bit. SoX does this effortlessly as well and will automatically dither. Add the "-b 16" option.
 ````sh
 sox ./"file to convert" -b 16 ./"new file name" speed 0.5859 gain -6.4
 ````
 
 <a name="wtool"></a>
 ### Using wt-tool.py
-Lets take the Waveforms you chose from above and put them in a folder together. Make sure to name them in the order we'd like them to appear, if you want to use a file explorer that will work! If you'd like to use the command line something like this will do:
+Lets take the Waveforms you chose from above and put them in a folder together. Make sure to name them in the order we'd like them to appear, if you want to use a file explorer that will work:
+
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/files.gif?raw=true">
+
+If you'd like to use the command line something like this will do:
 ````sh
 mkdir myWT
 cp ./"your old table name".wav ./myWT/sample01.wav
@@ -184,7 +187,7 @@ Not applying any normalization
 * The -a create options tells wt-tool.py to create a Wavetable.
 * -d ./myWT/ tells wt-tool.py to use wav's in that folder.
 * -f meNewTable.wt tells wt-tool.py to create a table called meNewTable.wt
-* -n half will normalize a 16 bit file so it doesn't [clip in Surge](https://github.com/surge-synthesizer/surge/issues/1078), this is optional, but you'll want to do it if your files contain material louder than -6.0db.
+* -n half will normalize a 16 bit file so it doesn't [clip in Surge](https://github.com/surge-synthesizer/surge/issues/1078), this is optional, but you'll want to do it if your files contain material louder than -6.0db. (the Adventure Kid waveforms available here are already normalized)
 
 You should now have a working Wavetable!  
 You can drag and drop this Wavetable file onto Surge's Wavetable oscillator or place it in your "User Data Folder"!!!!
@@ -205,7 +208,7 @@ If you want you could use a waveform editor like Audacity to combine two wav fil
 
 
 
-It's probably easiest to use sox from the command line since we are already here. Sox will just keep taking inputs and combine them into one file (named by the last name in the list), using the waveforms from the last example that looks like this:
+Having a visual tool like Audacity is nice but in this case it might be easiest to use SoX from the command line since we are already here. SoX will just keep taking inputs and combine them into one file (named by the last name in the list), using the waveforms from the last example that looks like this:
 ````sh
 sox ./myWT/sample01.wav ./myWT/sample02.wav myWavetable.wav 
 ````
