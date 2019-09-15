@@ -1,9 +1,18 @@
 # Additional Content
 
-Surge has some additional content deemed either too large, or unnecessary for the main installer
+Surge has some additional content deemed either too large, or unnecessary for the main installer. 
+
+If you have access to a BASH command line and you'd like to download all additional content at once, navigate to the folder you'd like to put the content and run:  
+" svn checkout https://github.com/surge-synthesizer/surge-synthesizer.github.io/trunk/assets/wiki/Additional%20Content "
 
 **Emu-VSCO(full quality version):**  
-These are wavetables made by "The Emu" that use orchestral samples from the VSCO library. Smaller file size versions exist of these samples are bundled with the Surge installer. These smaller versions will alias a fair amount at lower pitches.  Download these much larger versions if you'd like to eliminate aliasing.
+These are wavetables made by "The Emu" that use open source orchestral samples from the VSCO library. Smaller file size versions exist of these samples and are bundled with the Surge installer. These smaller versions will alias a fair amount at lower pitches.  Download these larger versions if you'd like to eliminate all harmonic aliasing.
 
-**Adventure Kid Waveforms:**  
-Adventure kid has a huge library of single cycle waveforms. Surge has trouble with these waveforms in their default size (600samples) the Surge team provides two versions of the Adventure Kid Library converted to power of 2 sample length files:
+Unzip and place Emu-tables-2048 in your "User Data Folder":  
+[Emu-tables-2048.zip](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/Emu-tables-2048.zip)
+
+**Adventure Kid Waveforms:**   
+Adventure kid has a huge library of single cycle waveforms. Surge has trouble with these waveforms in their default size (600samples) the Surge team provides two versions of the Adventure Kid Library converted to power of 2 sample length files:  
+[AKWF-512.zip](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-512.zip)   
+[AKWF-1024.zip](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-1024.zip)  
+
