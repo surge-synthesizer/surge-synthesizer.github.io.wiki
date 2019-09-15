@@ -14,25 +14,28 @@ Currently these tools require running Python3 from the command line. If you don'
 The aim of this document is to show some use cases for more experienced users and also provide links to make this feasible for someone who has absolutely no experience what so ever of Python or the Command Line.
 
 ### Contents  
-[Making sure you are set up to run the tools](#setup)  
+[Setting Up Bash](#setup)  
+[Installing Python3 And Other Tools](#install)
 [Downloading the tools](#download)  
 [Using wt-tool.py](#wt-tool)  
 [Using add-surge-metadata.py and normalize-i16-to-i15.py](#meta)  
 
 <a name="setup"></a>
-### Setting up Bash to run Python3
+### Setting Up Bash
 
-This guide covers using Python3 from a "Bash shell" which is a text based environment for interacting with files and running commands on your computer. This is a [great article](https://towardsdatascience.com/basics-of-Bash-for-beginners-92e53a4c117a) on getting started with Bash.
-If you are already at least a little experienced with the Bash command line on your operating system.... use your preffered tools to make sure you have installed python3 (and if you wish) sox and espeak and move on!
+This guide covers using Python3 from a "Bash shell" which is a text based environment for interacting with files and running commands on your computer. This is a great article on getting started with Bash:
 
-MacOS and Linux users already have built in ways of running Bash so if you understand what "ls" "~/" and "cd" mean you should be ready to move on. Fire up "Terminal" (for Mac OS) or whatever terminal emulator you have around on Linux and read the next section. For Windows users read on here.....
+[Basics of Bash for Beginners](https://towardsdatascience.com/basics-of-Bash-for-beginners-92e53a4c117a)
+
+MacOS and Linux users already have built in ways of running Bash, if you understand what "ls" "~/" and "cd" mean you should be ready to move on. Fire up "Terminal" (for Mac OS) or whatever terminal emulator you have around on Linux and read the [next section](#install). For Windows users read on here.....
 
 <a name="instruct"></a>
 The article above covers an easy way to install a Bash command line in Windows.... but in this case I would personally suggest [this guide for Cygwin](https://devtidbits.com/2011/07/01/cygwin-walkthrough-and-beginners-guide-is-it-linux-for-windows-or-a-posix-compatible-alternative-to-powershell/), as it gives an easy way to install other tools you will need. When you get to the part of the above guide that mentions "Selecting Packages" install python3, sox and espeak. If you already finished the installer and forgot to install those just re-run the Cygwin setup_x86 or setup_x86_64 file.
 
-### Installing Python3 and other things
+<a name="install"></a>
+### Installing Python3 And Other Tools
 
-Now that you are in Bash you'll need to install some things in order to follow all the instructions listed here. 3 applications to be clear: python3, sox and espeak.
+Now that you are in Bash you'll need to install some command line tools things in order to follow all the instructions listed here. 3 applications to be clear: python3, sox and espeak.
 
 **Linux**  
 As a Linux user you will already have a way to install things from the command line. If you are on Ubuntu or any other Debian based distros you would install those programs with the following command:  
