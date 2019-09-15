@@ -189,6 +189,8 @@ Not applying any normalization
 You should now have a working Wavetable!  
 You can drag and drop this Wavetable file onto Surge's Wavetable oscillator or place it in your "User Data Folder"!!!!
 
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/myWavetable.gif?raw=true">
+
 
 
 <a name="meta"></a>
@@ -196,7 +198,14 @@ You can drag and drop this Wavetable file onto Surge's Wavetable oscillator or p
 
 Say instead of making a wt file with wt-tool file, we'd like to just combine the single cycle waveforms ourselves and tag them as a Wavetable. This would be especially useful if we have 32-bit waveforms because wt-tool.py doesn't work with them.
 
-We could use a waveform editor like Audacity to combine two wav files into one file, but it's probably easier to use sox from the command line since we are already here. Sox will just keep taking inputs and combine them into one file (named by the last name in the list), using the waveforms from the last example that looks like this:
+If you want you could use a waveform editor like Audacity to combine two wav files into one file:  
+* in this example I am "selecting" a clip by double clicking on it
+* a yellow line will show up when you hover by the edge of a clip, click here and paste the second waveform in.
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/audacityCombine.gif?raw=true">
+
+
+
+It's probably easiest to use sox from the command line since we are already here. Sox will just keep taking inputs and combine them into one file (named by the last name in the list), using the waveforms from the last example that looks like this:
 ````sh
 sox ./myWT/sample01.wav ./myWT/sample02.wav myWavetable.wav 
 ````
