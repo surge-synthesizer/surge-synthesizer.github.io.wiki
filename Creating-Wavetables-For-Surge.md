@@ -1,21 +1,20 @@
-# Creating Wavetable for Surge
-There are many ways to create Wavetables for Surge. This Wiki will outline some free and open source solutions, and link to information about some closed source options as well.  
+# Creating Wavetables For Surge
+There are many ways to create Wavetables for Surge. This Wiki will outline some free and open source solutions provided by the Surge team and others, and link to information about some closed source options as well.
 
-The Surge team provides a number of tools to aid in creating Wavetables, written by contributor @baconpaul:  
+The Surge team provides a number of tools to aid in creating Wavetables, written by contributor @baconpaul
 
 * add-surge-metadata.py  
 * wt-tool.py  
 * generated.py  
 * normalize-i16-to-i15.py
 
-
 Currently these tools require running Python3 from the command line. If you don't know what Python is and you have never used the command line FEAR NOT, it's not that hard, and can be really fun. Here in the first section of this document you'll find instructions for beginners.
 
-The aim of this document is to show some use cases for more experienced users and also provide links to make this feasible for someone who has absolutely no experience what so ever of Python or the Command Line.
+The awesome open source tool [WaveEdit](http://synthtech.com/waveedit/) can be used alongside the Python tools to create Wavetables for Surge using a graphical interface!! You will still need to use the command line a bit so you can reference this guide as needed.
 
 ### Contents  
 [Setting Up Bash](#setup)  
-[Installing Python3 And Other Tools](#install)
+[Installing Python3 And Other Tools](#install)  
 [Downloading the tools](#download)  
 [Using wt-tool.py](#wt-tool)  
 [Using add-surge-metadata.py and normalize-i16-to-i15.py](#meta)  
