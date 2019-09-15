@@ -1,5 +1,5 @@
 # Creating Wavetables For Surge
-There are many ways to create Wavetables for Surge. This Wiki will outline some free and open source solutions provided by the Surge team and others, and link to information about some closed source options as well.
+There are many ways to create Wavetables for Surge. This Wiki will outline some free and open source solutions, and link to information about some closed source options as well.
 
 The Surge team provides a number of tools to aid in creating Wavetables, written by contributor @baconpaul
 
