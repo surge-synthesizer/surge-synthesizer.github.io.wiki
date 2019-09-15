@@ -1,5 +1,5 @@
 # Creating Wavetable for Surge
-There are many ways to create Wavetables this Wiki will outline some FOSS solutions, and link to information about some closed source options as well.  
+There are many ways to create Wavetables this Wiki will outline some free and open source solutions, and link to information about some closed source options as well.  
 
 The Surge team provides a number of tools to aid in creating Wavetables for Surge written by contributor @baconpaul:  
 
@@ -20,21 +20,21 @@ The aim of this document is to show some use cases for more experienced users bu
 [Using add-surge-metadata.py and normalize-i16-to-i15.py](#meta)  
 
 <a name="setup"></a>
-### Setting up BASH to run Python3
+### Setting up Bash to run Python3
 
-If you are already experienced with the BASH command line on your operating system use your preffered tools to make sure you have installed python3, sox and espeak and move on.
+If you are already experienced with the Bash command line on your operating system use your preffered tools to make sure you have installed python3, sox and espeak and move on.
 
-This guide covers using Python3 from "bash shell" which is a text based environment for interacting with files and running commands on your computer. This is a [great article](https://towardsdatascience.com/basics-of-bash-for-beginners-92e53a4c117a) on getting started with understading and using bash.
-If you are already a little familiar with BASH command line you can move on from here.
+This guide covers using Python3 from "Bash shell" which is a text based environment for interacting with files and running commands on your computer. This is a [great article](https://towardsdatascience.com/basics-of-Bash-for-beginners-92e53a4c117a) on getting started with understading and using Bash.
+If you are already a little familiar with Bash command line you can move on from here.
 
-MacOS and Linux users already have built in ways of running BASH so if you understand what "ls" and "cd" mean you should be ready to move on. Fire up "Terminal" (for mac os) or whatever terminal emulator you have around on Linux and read the next section. For Windows users read on here.....
+MacOS and Linux users already have built in ways of running Bash so if you understand what "ls" and "cd" mean you should be ready to move on. Fire up "Terminal" (for mac os) or whatever terminal emulator you have around on Linux and read the next section. For Windows users read on here.....
 
 <a name="instruct"></a>
 The article above covers an easy way to install a Bash command line in Windows.... but in this case I would personally suggest [this guide for Cygwin](https://devtidbits.com/2011/07/01/cygwin-walkthrough-and-beginners-guide-is-it-linux-for-windows-or-a-posix-compatible-alternative-to-powershell/), as it gives an easy way to install other tools you will need. When you get to the part of the above guide that mentions "Selecting Packages" install python3, sox and espeak. If you already finished the installer and forgot to install those just re-run the Cygwin setup_x86 or setup_x86_64 file.
 
 ### Installing Python3 and other things
 
-Now that you are in bash you'll need to install some things in order to follow all the instructions listed here. 3 applications to be clear: python3, sox and espeak.
+Now that you are in Bash you'll need to install some things in order to follow all the instructions listed here. 3 applications to be clear: python3, sox and espeak.
 
 **Linux**
 As a Linux user you almost certainly already have a way to install things from the command line and you probably know how to do it as well. If you are on Ubuntu or any other Debian based distros you would install those programs with the following command:  
