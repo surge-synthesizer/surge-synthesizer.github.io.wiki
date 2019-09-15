@@ -40,7 +40,7 @@ Now that you are in Bash you'll need to install some command line tools things i
 As a Linux user you will already have a way to install things from the command line. If you are on Ubuntu or any other Debian based distros you would install those programs with the following command:  
 "sudo apt-get install python3 sox espeak"  
 
-You likely already have Python3 installed if you are running Linux, but the above command will ensure you have it. After they install move on.... 
+You likely already have Python3 installed if you are running Linux, but the above command will ensure you have it. [After they install move on.... ](#download)
 
 **MacOS**  
 The easiest way to install command line applications in MacOS is to first install [Homebrew](https://brew.sh/) as stated on their website, to install just open Terminal and paste this into the command line:
@@ -53,7 +53,7 @@ Once Homebrew is installed you can install applications from the command line us
 "brew install python3 sox espeak"  
 
 **Windows**  
-If you followed the [instructions](#instruct) above on installing Cygwin you will already have everything you need.
+If you followed the [instructions](#instruct) above on installing Cygwin and adding the extra packages, you will already have everything you need.
 
 
 
@@ -80,7 +80,7 @@ Now you should be in the ~/Scripts folder with all the scripts downloaded:
 
 
 **Download tools manually:**  
-If you'd like todownloaded the tools manually one at a time:  
+If for some reason you'd like todownloaded the tools manually one at a time:  
 [https://github.com/surge-synthesizer/surge/tree/master/scripts/](https://github.com/surge-synthesizer/surge/tree/master/scripts/)  
 Click on the Script you'd like to download and in the next page Right click on "Raw"......  
 Select "Save link as" to the location of your choice.  
@@ -93,15 +93,15 @@ If you are familiar with Github and have downloaded Surge's source code or Clone
 <a name="wt-tool"></a>
 ## Making Wavetables with Single Cycle Waveforms and wt-tool.py
 
-Wt-tool can take a list of single cycle waveforms and turn them into one wt-file. The files should have a power-of-2 length in samples. for instance (64, 128, 512, 1024 .....) and should all be the SAME length as well. If you don't obey these conventions your wavetable may or may not open. If they do open they will certainly give unexpected results.
+Wt-tool can take a list of single cycle waveforms and turn them into one wt-file. The files should have a power-of-2 sample length. for instance (64, 128, 512, 1024 .....) and should all be the SAME length as well. If you don't obey these conventions your wavetable won't work as expected. 
 
-Here is some free wave tables from [Adventure Kid](https://www.adventurekid.se/akrt/waveforms/) that have been resized to be useful with wt-tool.py:
+Here is some free single cycle waveforms from [Adventure Kid](https://www.adventurekid.se/akrt/waveforms/) that have been resized to be useful with wt-tool.py:
 *(right click and save link as...)*    
 [AKWF-1024.zip (upscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-1024.zip)
 [AKWF-512.zip (downscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-512.zip)  
 [AKWF-64.zip (very downscaled Lofi)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-64.zip)
   
-Download and unzip the waveforms and choose a couple you think are interesting. Use whatever length you want, but remeber all the cycles of your Wavetable need to be the same length!! wt-tool will not resize them!
+Download and unzip the waveforms and choose a couple you think are interesting. Use whatever length you want, but remeber all the cycles of your Wavetable need to be the same length! wt-tool will not resize them!!!
 
 **Advanced Users:**   
 If you have a single cycle waveform that is NOT a power of 2 count and you'd like to use it, you can use the following process:
@@ -128,12 +128,17 @@ If we wanna go larger to 1024 you would make the following calculation.
 600 / 1024 = 0.5859  
 0.5859 is the number we will want to use as the "speed" multiplier in Sox.
 
+**NOTE:**
+In this case we could round off to 0.586 and be fine.
+When going from larger to much smaller sample sizes, you may need to round off MORE to get the expected results, for instance:  
+600 / 64 = 9.375  
+but you will need to give sox a speed value of 9.4 to get a 64 sample waveform out of this.
 
 The following command will change the wavetable:
 ````sh
 sox ./"file to convert" ./"new file name" speed 0.5859  
 ````
-Adventure Kid waveforms are 16bit files normalized to 0db. If you are changing the speed of a 16-bit waveform like this it will probably clip in sox during conversion, it will also likely clip when loaded into Surge. We probably don't want to hard clip (you can if you want) we may as well apply attenuation while we are using sox since its a simple command. wt-tool.py also offers normalisation so this is at your discretion.
+Adventure Kid waveforms are 16bit files normalized to 0db. If you are changing the speed of a 16-bit waveform like this it will probably clip in sox during conversion, it will also likely clip when loaded into Surge. We probably don't want to hard clip so we may as well apply attenuation while we are using sox since its a simple command. wt-tool.py also offers normalisation so this is at your discretion.
 ````sh
 sox ./"file to convert".wav ./"new file name".wav speed 0.5859 gain -6.4
 ````
@@ -153,7 +158,7 @@ cp ./"your old table name".wav ./myWT/sample01.wav
 cp ./"your other table name".wav ./myWT/sample02.wav
 ````
 
-Now we can actually use wt-tool!! Assuming you've downloaded it to "~/Scripts/" the command is:
+Now we can actually use wt-tool!! Assuming you've followed all the instructions so far the command is:
 ````sh
 python3 ~/Scripts/wt-tool.py -a create -d ./myWT/ -f myNewTable.wt
 ````
@@ -165,6 +170,9 @@ Creating 'myNewTable.wt' with 2 tables of length 1024
 Not applying any normalization
 
 ````
+You should now have a working Wavetable!  
+You can drag and drop this Wavetable file onto Surge's Wavetable oscillator or place it in your "User Data Folder"!!!!
+
 * The -a create options tells wt-tool.py to create a Wavetable.
 * -d ./myWT/ tells wt-tool.py to use wav's in that folder.
 * -f meNewTable.wt tells wt-tool.py to create a table called meNewTable.wt
