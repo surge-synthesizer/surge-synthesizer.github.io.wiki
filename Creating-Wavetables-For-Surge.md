@@ -18,6 +18,7 @@ The awesome open source tool [WaveEdit](http://synthtech.com/waveedit/) can be u
 [Downloading the tools](#download)  
 [Using wt-tool.py](#wt-tool)  
 [Using add-surge-metadata.py and normalize-i16-to-i15.py](#meta)  
+[Other Ways To Make Wavetables](other)   
 
 <a name="setup"></a>
 ## Setting Up Bash
@@ -242,7 +243,7 @@ Update in place
 Now your WAV wavetable should be ready to use in Surge!
 
 
-
+<a name="other"></a>
 ### Using other tools to create wavetables for Surge
 Creating Surge Wavetables With WaveEdit will go here.  
 Creating Surge Wavetables With Audioterm will go here.
