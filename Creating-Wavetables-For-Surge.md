@@ -137,13 +137,13 @@ Sample Encoding: 16-bit Signed Integer PCM
 ````
 
 We can see now it's 600 samples!  
-If we wanna go larger to 1024 you would make the following calculation.
+If we wanna go larger to 1024 you would make the following calculation:  
 600 / 1024 = 0.5859  
 0.5859 is the number we will want to use as the "speed" multiplier in SoX.
 
 **NOTE:**
 In this case we could round off to 0.586 and be fine.
-When going from larger to much smaller sample sizes, you may need to round off MORE to get the expected results, for instance:  
+When going from larger to much smaller sample sizes, you may need to round off MORE to get the expected results, for instance:   
 600 / 64 = 9.375  
 but you will need to give SoX a speed value of 9.4 to get a 64 sample waveform out of this.
 
