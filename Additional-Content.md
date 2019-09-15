@@ -21,6 +21,6 @@ Unzip and place Emu-tables-2048 in your "User Data Folder":
 
 The Surge team provides two versions of the Adventure Kid Library converted to power of 2 sample length files: 
 *(right click and save link as...)*  
-[AKWF-512.zip](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-512.zip)   
-[AKWF-1024.zip](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-1024.zip)  
+[AKWF-512.zip (downscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-512.zip)   
+[AKWF-1024.zip (upscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-1024.zip)  
 
