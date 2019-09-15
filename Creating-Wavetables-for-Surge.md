@@ -34,13 +34,13 @@ The article above covers an easy way to install a Bash command line in Windows..
 
 Now that you are in Bash you'll need to install some things in order to follow all the instructions listed here. 3 applications to be clear: python3, sox and espeak.
 
-**Linux**
+**Linux**  
 As a Linux user you will already have a way to install things from the command line. If you are on Ubuntu or any other Debian based distros you would install those programs with the following command:  
 "sudo apt-get install python3 sox espeak"  
 
 You likely already have Python3 installed if you are running Linux, but the above command will ensure you have it. After they install move on.... 
 
-**MacOS**
+**MacOS**  
 The easiest way to install command line applications in MacOS is to first install [Homebrew](https://brew.sh/) as stated on their website, to install just open Terminal and paste this into the command line:
 ````sh
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)   
@@ -50,7 +50,7 @@ This will install Xcode command line tools and also Homebrew.
 Once Homebrew is installed you can install applications from the command line using the "brew" command. The following command will install the tools needed for this guide:
 "brew install python3 sox espeak"  
 
-**Windows**
+**Windows**  
 If you followed the [instructions](#instruct) above on installing Cygwin you will already have everything you need.
 
 
@@ -63,11 +63,8 @@ Assuming you have all the neccassary command line applications installed it's ti
 **Recommended for this guide:**  
 For the purposes of these tutorials I'd recomend these commands to download all the files from the command line:  
 ````sh
-mkdir ~/Scripts/  
-(this command creates a folder called Scripts in your User folder, it won't do anything if you already have a folder like that)  
-
-cd ~/Scripts/  
-(this command moves you to the scripts folder)
+mkdir ~/Scripts/ && cd ~/Scripts/  
+(this command creates a folder called Scripts in your User folder, and moves to it)
 
 svn checkout https://github.com/surge-synthesizer/surge/trunk/scripts/wt-tool   
 (download the contents of the folder to your current location.)
@@ -89,14 +86,18 @@ Select "Save link as" to the location of your choice.
 
 
 **Advanced Users:**  
-If you are familiar with Github and have downloaded Surge's source code or Cloned the Surge repository you will find all these tools downloaded already to the "Scripts" folder. If you create a Scripts folder as shown above it will make it easier to follow along with the examples exactly but you can of course replace "~/Scripts" with your Scripts location either way.
+If you are familiar with Github and have downloaded Surge's source code or Cloned the Surge repository you will find all these tools downloaded already to the "Scripts" folder. If you create a Scripts folder as shown above it will make it easier to follow along with the examples exactly as written. You can of course replace "~/Scripts" with your Scripts location in any of the examples.
 
 <a name="wt-tool"></a>
 ### Making Wavetables with Single Cycle Waveforms and wt-tool.py
 
-Wt-tool can take a list of single cycle waveforms and turn them into one wt-file. The files should of a power of 2 length in samples. for instance (64, 128, 512, 1024 .....) and should all be the SAME length as well. If you don't obey these conventions your wavetable may or may not open. If they do open they will certainly give unexpected results.
+Wt-tool can take a list of single cycle waveforms and turn them into one wt-file. The files should have a power-of-2 length in samples. for instance (64, 128, 512, 1024 .....) and should all be the SAME length as well. If you don't obey these conventions your wavetable may or may not open. If they do open they will certainly give unexpected results.
 
-Here is some free wave tables from [Adventure Kid](https://www.adventurekid.se/akrt/waveforms/) that have been resized to be 
+Here is some free wave tables from [Adventure Kid](https://www.adventurekid.se/akrt/waveforms/) that have been resized to be useful with wt-tool.py:
+*(right click and save link as...)*    
+[AKWF-512.zip (downscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-512.zip)   
+[AKWF-1024.zip (upscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-1024.zip)  
+Download and unzip the waveforms and choose a couple you think are interesting.
 
 **Advanced Users:**   
 If you have a single cycle waveform that is NOT a power of 2 count and you'd like to use it, you can use the following process:
@@ -141,7 +142,7 @@ sox ./"file to convert" -b 16 ./"new file name" speed 0.5859 gain -6.4
 ````
 
 ### Using wt-tool.py
-Lets take the Waveforms we chose from above and put them in a folder together then name them in the order we'd like them to appear, if you want to use a file explorer that will work! If you'd like to use the command line something like this will do:
+Lets take the Waveforms you chose from above and put them in a folder together. Make sure to name them in the order we'd like them to appear, if you want to use a file explorer that will work! If you'd like to use the command line something like this will do:
 ````sh
 mkdir myWT
 cp ./"your old table name".wav ./myWT/sample01.wav
@@ -181,9 +182,14 @@ python3 ~/Scripts/normalize-i16-to-i15.py -n half myWavetable.wav myWavetableNor
 You can tag the wav file as a Surge Wavetable like so:
 ````sh
 python ~/Scripts/add-surge-metadata.py -s "cycle length in samples" -i "file to tag".wav
+````
+
+* the -s option is for the length in samples of the waveforms
+* -i option means add to the file in place.
 
 Using our continuing example that would look like this:
 
+````sh
 python3 ~/Scripts/add-surge-metadata.py -s 1024 -i myWavetable.wav
 ````
 
@@ -196,11 +202,12 @@ Size     :  1024
 Update in place
 ````
 
-And your WAV wavetable should be ready to use in Surge!
+Now your WAV wavetable should be ready to use in Surge!
 
 
 
 ### Using other tools to create wavetables for Surge
 Creating Surge Wavetables With WaveEdit will go here.  
+Creating Surge Wavetables With Audioterm will go here.
 Bash scripts will go here.  
 Resizing Serum wavetables will go here.
