@@ -11,7 +11,7 @@ The Surge team provides a number of tools to aid in creating Wavetables, written
 
 Currently these tools require running Python3 from the command line. If you don't know what Python is and you have never used the command line FEAR NOT, it's not that hard, and can be really fun. Here in the first section of this document you'll find instructions for beginners.
 
-The aim of this document is to show some use cases for more experienced users but also provide links to make this feasible for someone who has absolutely no experience what so ever of Python or the Command Line
+The aim of this document is to show some use cases for more experienced users and also provide links to make this feasible for someone who has absolutely no experience what so ever of Python or the Command Line.
 
 ### Contents  
 [Making sure you are set up to run the tools](#setup)  
@@ -22,7 +22,7 @@ The aim of this document is to show some use cases for more experienced users bu
 <a name="setup"></a>
 ### Setting up Bash to run Python3
 
-This guide covers using Python3 from a "Bash shell" which is a text based environment for interacting with files and running commands on your computer. This is a [great article](https://towardsdatascience.com/basics-of-Bash-for-beginners-92e53a4c117a) on getting started with understading and using Bash.
+This guide covers using Python3 from a "Bash shell" which is a text based environment for interacting with files and running commands on your computer. This is a [great article](https://towardsdatascience.com/basics-of-Bash-for-beginners-92e53a4c117a) on getting started with Bash.
 If you are already at least a little experienced with the Bash command line on your operating system.... use your preffered tools to make sure you have installed python3 (and if you wish) sox and espeak and move on!
 
 MacOS and Linux users already have built in ways of running Bash so if you understand what "ls" "~/" and "cd" mean you should be ready to move on. Fire up "Terminal" (for Mac OS) or whatever terminal emulator you have around on Linux and read the next section. For Windows users read on here.....
@@ -49,7 +49,6 @@ This will install Xcode command line tools and also Homebrew.
 
 Once Homebrew is installed you can install applications from the command line using the "brew" command. The following command will install the tools needed for this guide:
 "brew install python3 sox espeak"  
-You are now ready for the [other sections of this guide!]()
 
 **Windows**
 If you followed the [instructions](#instruct) above on installing Cygwin you will already have everything you need.
@@ -63,7 +62,7 @@ Assuming you have all the neccassary command line applications installed it's ti
 
 **Recommended for this guide:**  
 For the purposes of these tutorials I'd recomend these commands to download all the files from the command line:  
-````sh  
+````sh
 mkdir ~/Scripts/  
 (this command creates a folder called Scripts in your User folder, it won't do anything if you already have a folder like that)  
 
@@ -169,9 +168,9 @@ Not applying any normalization
 <a name="meta"></a>
 ### Using add-surge-metadata.py and normalize-i16-to-i15.py
 
-Say instead of making a wt file with wt-tool file, we'd like to just combine the single cycle waveforms ourselves and tag them as a Wavetable. This would be especially useful if we have 32-bit waveforms, as wt-tool.py doesn't work with them.
+Say instead of making a wt file with wt-tool file, we'd like to just combine the single cycle waveforms ourselves and tag them as a Wavetable. This would be especially useful if we have 32-bit waveforms because wt-tool.py doesn't work with them.
 
-We could use a waveform editor like Audacity to combine two wav files into one file, but it's probably easier to use sox from the command line since we are already here. Sox will just keep taking inputs and combine them into one file (named by the last name in the list), using the waveforms from the last example:
+We could use a waveform editor like Audacity to combine two wav files into one file, but it's probably easier to use sox from the command line since we are already here. Sox will just keep taking inputs and combine them into one file (named by the last name in the list), using the waveforms from the last example that looks like this:
 ````sh
 sox ./myWT/sample01.wav ./myWT/sample02.wav myWavetable.wav 
 ````
