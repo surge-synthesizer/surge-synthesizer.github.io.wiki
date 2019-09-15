@@ -112,7 +112,10 @@ Say we want to convert one of the [original adventure kid waveforms](https://git
 The following command will let you know sample lengths for all files in a directory:
 ````sh
 soxi *wav
+````
+That should give you some output like:
 
+````sh
 Input File     : 'AKWF_0002.wav'
 Channels       : 1
 Sample Rate    : 44100
