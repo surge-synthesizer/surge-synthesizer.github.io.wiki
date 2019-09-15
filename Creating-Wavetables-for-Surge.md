@@ -69,7 +69,7 @@ mkdir ~/Scripts/
 cd ~/Scripts/  
 (this command moves you to the scripts folder)
 
-svn checkout   https://github.com/surge-synthesizer/surge/trunk/scripts/wt-tool   
+svn checkout https://github.com/surge-synthesizer/surge/trunk/scripts/wt-tool   
 (download the contents of the folder to your current location.)
 
 cp ./wt-tool/* ./ && sudo rm -r wt-tool  
