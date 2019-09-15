@@ -24,3 +24,8 @@ The Surge team provides two versions of the Adventure Kid Library converted to p
 [AKWF-512.zip (downscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-512.zip)   
 [AKWF-1024.zip (upscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-1024.zip)  
 
+**Content at KVR**
+
+At the [Surge KVR page](https://www.kvraudio.com/product/surge-by-vember-audio/details) there are a collection of user provided
+[banks and patches](https://www.kvraudio.com/product/surge-by-vember-audio/downloads) and some collections of 
+[wavetables and soundware](https://www.kvraudio.com/product/surge-by-vember-audio/sounds). These patches have, by and large, not been tested by the surge team.
