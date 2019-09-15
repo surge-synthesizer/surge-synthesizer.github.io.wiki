@@ -17,7 +17,7 @@ The aim of this document is to show some use cases for more experienced users bu
 [Making sure you are set up to run the tools](#setup)  
 [Downloading the tools](#download)  
 [Using wt-tool.py](#wt-tool)  
-[Using add-surge-metadata.py and normalize](#meta)  
+[Using add-surge-metadata.py and normalize-i16-to-i15.py](#meta)  
 
 <a name="setup"></a>
 ### Setting up BASH to run Python3
