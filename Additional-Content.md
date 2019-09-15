@@ -3,7 +3,9 @@
 Surge has some additional content deemed either too large, or unnecessary for the main installer. 
 
 If you have access to a BASH command line and you'd like to download all additional content at once, navigate to the folder you'd like to put the content and run:  
-" svn checkout https://github.com/surge-synthesizer/surge-synthesizer.github.io/trunk/assets/wiki/Additional%20Content "
+````sh
+svn checkout https://github.com/surge-synthesizer/surge-synthesizer.github.io/trunk/assets/wiki/Additional%20Content
+````
 
 **Emu-VSCO(full quality version):**  
 These are wavetables made by "The Emu" that use open source orchestral samples from the VSCO library. Smaller file size versions exist of these samples and are bundled with the Surge installer. These smaller versions will alias a fair amount at lower pitches.  Download these larger versions if you'd like to eliminate all harmonic aliasing.
