@@ -80,7 +80,7 @@ Now you should be in the ~/Scripts folder with all the scripts downloaded:
 
 
 **Download tools manually:**  
-If for some reason you'd like todownloaded the tools manually one at a time:  
+If for some reason you'd like to downloaded the tools manually one at a time:  
 [https://github.com/surge-synthesizer/surge/tree/master/scripts/](https://github.com/surge-synthesizer/surge/tree/master/scripts/)  
 Click on the Script you'd like to download and in the next page Right click on "Raw"......  
 Select "Save link as" to the location of your choice.  
@@ -102,6 +102,13 @@ Here is some free single cycle waveforms from [Adventure Kid](https://www.advent
 [AKWF-64.zip (very downscaled Lofi)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-64.zip)
   
 Download and unzip the waveforms and choose a couple you think are interesting. Use whatever length you want, but remeber all the cycles of your Wavetable need to be the same length! wt-tool will not resize them!!!
+
+You can test out how a single cycle waveform sounds using the incredibly useful open-source sample editor [Audacity](https://www.audacityteam.org/). Open a single cycle waveform and press " shift+spacebar " to initiate "loop playback", this will repeat the file over and over allowing you to hear the pitch and timbre of the waveform. (press spacebar to stop)
+
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/fig02.png?raw=true">
+
+Once you have selected two or more waveforms you'd like to turn into a Wavetable you can [move on!!!](#wtool)
+
 
 **Advanced Users:**   
 If you have a single cycle waveform that is NOT a power of 2 count and you'd like to use it, you can use the following process:
@@ -153,6 +160,7 @@ If you are aiming to use wt-tool.py it ONLY works with 16-bit wavs so you may ne
 sox ./"file to convert" -b 16 ./"new file name" speed 0.5859 gain -6.4
 ````
 
+<a name="wtool"></a>
 ### Using wt-tool.py
 Lets take the Waveforms you chose from above and put them in a folder together. Make sure to name them in the order we'd like them to appear, if you want to use a file explorer that will work! If you'd like to use the command line something like this will do:
 ````sh
@@ -165,7 +173,7 @@ Now we can actually use wt-tool!! Assuming you've followed all the instructions 
 ````sh
 python3 ~/Scripts/wt-tool.py -a create -d ./myWT/ -f myNewTable.wt
 ````
-
+This command will string together every wavetable in the folder myWT.
 you should get some output like this:
 ````sh
 $ python3 ~/Scripts/wt-tool.py -a create -d ./myWT/ -f myNewTable.wt
@@ -173,13 +181,15 @@ Creating 'myNewTable.wt' with 2 tables of length 1024
 Not applying any normalization
 
 ````
-You should now have a working Wavetable!  
-You can drag and drop this Wavetable file onto Surge's Wavetable oscillator or place it in your "User Data Folder"!!!!
-
 * The -a create options tells wt-tool.py to create a Wavetable.
 * -d ./myWT/ tells wt-tool.py to use wav's in that folder.
 * -f meNewTable.wt tells wt-tool.py to create a table called meNewTable.wt
 * -n half will normalize a 16 bit file so it doesn't [clip in Surge](https://github.com/surge-synthesizer/surge/issues/1078), this is optional, but you'll want to do it if your files contain material louder than -6.0db.
+
+You should now have a working Wavetable!  
+You can drag and drop this Wavetable file onto Surge's Wavetable oscillator or place it in your "User Data Folder"!!!!
+
+
 
 <a name="meta"></a>
 ### Using add-surge-metadata.py and normalize-i16-to-i15.py
