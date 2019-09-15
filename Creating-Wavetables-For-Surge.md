@@ -94,7 +94,7 @@ If you are familiar with Github and have downloaded Surge's source code or Clone
 <a name="wt-tool"></a>
 ## Making Wavetables with wt-tool.py
 
-Wt-tool can take a list of single cycle waveforms and turn them into one wt-file. The files should have a power-of-2 sample length. for instance (64, 128, 512, 1024 .....) and should all be the SAME length as well. If you don't obey these conventions your wavetable won't work as expected. 
+Wt-tool can take a list of single cycle waveforms and turn them into one ".wt" file. The files should have a power-of-2 sample length. for instance (64, 128, 512, 1024 .....) and should all be the SAME length as well. If you don't obey these conventions your wavetable won't work as expected. 
 
 Here is some free single cycle waveforms from [Adventure Kid](https://www.adventurekid.se/akrt/waveforms/) that have been resized to be useful with wt-tool.py:
 *(right click and save link as...)*    
@@ -106,9 +106,11 @@ Download and unzip the waveforms and choose a couple you think are interesting. 
 
 You can test out how a single cycle waveform sounds using the incredibly useful open-source sample editor [Audacity](https://www.audacityteam.org/). Open a single cycle waveform and press " shift+spacebar " to initiate "loop playback", this will repeat the file over and over allowing you to hear the pitch and timbre of the waveform. (press spacebar to stop)
 
+Once you have selected two or more waveforms you'd like to turn into a Wavetable you can [move on!!!](#wtool)
+
+
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/fig02.png?raw=true">
 
-Once you have selected two or more waveforms you'd like to turn into a Wavetable you can [move on!!!](#wtool)
 
 
 **Advanced Users:**   
