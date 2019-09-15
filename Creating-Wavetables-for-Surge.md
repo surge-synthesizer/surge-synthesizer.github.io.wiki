@@ -16,8 +16,8 @@ The aim of this document is to show some use cases for more experienced users bu
 ### Contents  
 [Making sure you are set up to run the tools](#setup)  
 [Downloading the tools](#download)  
-[Using wt-tool.py](#wt-tool)
-[Using add-surge-metadata.py and normalize](#meta)
+[Using wt-tool.py](#wt-tool)  
+[Using add-surge-metadata.py and normalize](#meta)  
 
 <a name="setup"></a>
 ### Setting up BASH to run Python3
@@ -201,7 +201,7 @@ And your WAV wavetable should be ready to use in Surge!
 
 
 
-### Using other tools to creat wavetables for Surge
+### Using other tools to create wavetables for Surge
 Creating Surge Wavetables With WaveEdit will go here.  
 Bash scripts will go here.  
 Resizing Serum wavetables will go here.
