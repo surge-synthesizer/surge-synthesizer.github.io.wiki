@@ -75,7 +75,8 @@ cp ./wt-tool/* ./ && sudo rm -r wt-tool
 (moves all of the tools directly into the Scripts folder and removes the wt-tool folder)
 ````
 
-Now you should be in the ~/Scripts folder with all the scripts downloaded:  
+Now you should be in the ~/Scripts folder with all the scripts downloaded.
+[You can move on](#wt-tool).
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/fig01.png?raw=true">
 
 
