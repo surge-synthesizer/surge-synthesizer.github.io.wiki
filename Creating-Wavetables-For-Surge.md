@@ -17,7 +17,8 @@ The awesome open source tool [WaveEdit](http://synthtech.com/waveedit/) can be u
 [Setting Up Bash](#setup)  
 [Installing Python3 And Other Tools](#install)  
 [Downloading the tools](#download)  
-[Using wt-tool.py](#wt-tool)  
+[Getting Files Ready for wt-tool.py](#wt-tool)
+[Using wt-tool.py](#wtool)  
 [Using add-surge-metadata.py and normalize-i16-to-i15.py](#meta)  
 [Other Ways To Make Wavetables](#other)   
 
@@ -93,7 +94,7 @@ Select "Save link as" to the location of your choice.
 If you are familiar with Github and have downloaded Surge's source code or Cloned the Surge repository you will find all these tools downloaded already to the "Scripts" folder. If you create a Scripts folder as shown above it will make it easier to follow along with the examples exactly as written. You can of course replace "~/Scripts" with your Scripts location in any of the examples.
 
 <a name="wt-tool"></a>
-## Making Wavetables with wt-tool.py
+## Getting Files Ready for wt-tool.py
 
 Wt-tool can take a list of single cycle waveforms and turn them into one ".wt" file. The files should have a power-of-2 sample length. for instance (64, 128, 512, 1024 .....) and should all be the SAME length as well. If you don't obey these conventions your wavetable won't work as expected.
 
@@ -107,7 +108,7 @@ Download and unzip the waveforms and choose a couple you think are interesting. 
 
 You can test out how a single cycle waveform sounds using the incredibly useful open-source sample editor [Audacity](https://www.audacityteam.org/). Open a single cycle waveform and press " shift+spacebar " to initiate "loop playback", this will repeat the file over and over allowing you to hear the pitch and timbre of the waveform. (press spacebar to stop)
 
-Once you have selected two or more waveforms you'd like to turn into a Wavetable you can [move on!!!](#wtool)
+Once you have selected two or more waveforms you'd like to turn into a Wavetable you can move one.
 
 
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/fig02.png?raw=true">
@@ -164,8 +165,7 @@ If you are aiming to use wt-tool.py it ONLY works with 16-bit wavs so you may ne
 sox ./"file to convert" -b 16 ./"new file name" speed 0.5859 gain -6.4
 ````
 
-<a name="wtool"></a>
-### Using wt-tool.py
+### Making Sure Waveforms Are In The Same Folder
 Lets take the Waveforms you chose from above and put them in a folder together. Make sure to name them in the order we'd like them to appear, if you want to use a file explorer that will work:
 
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/files.gif?raw=true">
@@ -176,6 +176,9 @@ mkdir myWT
 cp ./"your old table name".wav ./myWT/sample01.wav
 cp ./"your other table name".wav ./myWT/sample02.wav
 ````
+
+<a name="wtool"></a>
+### Using wt-tool.py
 
 Now we can actually use wt-tool!! Assuming you've followed all the instructions so far the command is:
 ````sh
