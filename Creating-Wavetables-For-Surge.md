@@ -10,7 +10,8 @@ The Surge team provides a number of tools to aid in creating Wavetables, written
 
 Currently these tools require running Python3 from the command line. If you don't know what Python is and you have never used the command line FEAR NOT, it's not that hard, and can be really fun. Here in the first section of this document you'll find instructions for beginners.
 
-The awesome open source tool [WaveEdit](http://synthtech.com/waveedit/) can be used alongside the Python tools to create Wavetables for Surge using a graphical interface!! You will still need to use the command line a bit so you can reference this guide as needed.
+The awesome open source tool [WaveEdit](http://synthtech.com/waveedit/) can be used alongside the Python tools to create Wavetables for Surge using a graphical interface!! You will still need to use the command line a bit so you can reference this guide as needed.  
+[WaveEdit Surge guide is here](Creating-Wavetables-With-WaveEdit)
 
 ## Contents  
 [Setting Up Bash](#setup)  
@@ -94,14 +95,14 @@ If you are familiar with Github and have downloaded Surge's source code or Clone
 <a name="wt-tool"></a>
 ## Making Wavetables with wt-tool.py
 
-Wt-tool can take a list of single cycle waveforms and turn them into one ".wt" file. The files should have a power-of-2 sample length. for instance (64, 128, 512, 1024 .....) and should all be the SAME length as well. If you don't obey these conventions your wavetable won't work as expected. 
+Wt-tool can take a list of single cycle waveforms and turn them into one ".wt" file. The files should have a power-of-2 sample length. for instance (64, 128, 512, 1024 .....) and should all be the SAME length as well. If you don't obey these conventions your wavetable won't work as expected.
 
 Here is some free single cycle waveforms from [Adventure Kid](https://www.adventurekid.se/akrt/waveforms/) that have been resized to be useful with wt-tool.py:
 *(right click and save link as...)*    
 [AKWF-1024.zip (upscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-1024.zip)  
 [AKWF-512.zip (downscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-512.zip)   
 [AKWF-64.zip (very downscaled Lofi)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-64.zip)
-  
+
 Download and unzip the waveforms and choose a couple you think are interesting. Use whatever length you want, but remeber all the cycles of your Wavetable need to be the same length! wt-tool will not resize them!!!
 
 You can test out how a single cycle waveform sounds using the incredibly useful open-source sample editor [Audacity](https://www.audacityteam.org/). Open a single cycle waveform and press " shift+spacebar " to initiate "loop playback", this will repeat the file over and over allowing you to hear the pitch and timbre of the waveform. (press spacebar to stop)
@@ -115,9 +116,9 @@ Once you have selected two or more waveforms you'd like to turn into a Wavetable
 
 **Advanced Users:**   
 If you have a single cycle waveform that is NOT a power of 2 count and you'd like to use it, you can use the following process:
-  
+
 First divide the size of your single cycle waveform by the size you'd like to convert too.
-Say we want to convert one of the [original adventure kid waveforms](https://github.com/KristofferKarlAxelEkstrand/AKWF-FREE) to something Surge can work with, those wavetables are 600 samples. But lets pretend we don't know that. 
+Say we want to convert one of the [original adventure kid waveforms](https://github.com/KristofferKarlAxelEkstrand/AKWF-FREE) to something Surge can work with, those wavetables are 600 samples. But lets pretend we don't know that.
 
 The following command will let you know sample lengths for all files in a directory:
 ````sh
@@ -214,14 +215,14 @@ If you want you could use a waveform editor like Audacity to combine two wav fil
 
 Having a visual tool like Audacity is nice but in this case it might be easiest to use SoX from the command line since we are already here. SoX will just keep taking inputs and combine them into one file (named by the last name in the list), using the waveforms from the last example that looks like this:
 ````sh
-sox ./myWT/sample01.wav ./myWT/sample02.wav myWavetable.wav 
+sox ./myWT/sample01.wav ./myWT/sample02.wav myWavetable.wav
 ````
 
 <a name="important"></a>
 **IMPORTANT:**
 If we are using a 16-bit wavetable, and it hasn't been reduced in level yet it will probably clip when loaded in Surge. To prevent clipping you can run normalize-i16-to-i15.py to normalize to a safe level. This is the same code found inside wt-tool.py. (if using wt-tool.py just add the option -n half)
 ````sh
-python3 ~/Scripts/normalize-i16-to-i15.py -n half myWavetable.wav myWavetableNorm.wav 
+python3 ~/Scripts/normalize-i16-to-i15.py -n half myWavetable.wav myWavetableNorm.wav
 ````
 **Tag the Wavetable!**  
 Now that you have a nice, formatted WAV file.....  
