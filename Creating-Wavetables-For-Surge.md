@@ -216,7 +216,10 @@ Having a visual tool like Audacity is nice but in this case it might be easiest 
 ````sh
 sox ./myWT/sample01.wav ./myWT/sample02.wav myWavetable.wav 
 ````
-If we ARE using a 16-bit wavetable, and it hasn't been reduced or attenuated to prevent clipping yet you can run normalize-i16-to-i15.py to normalize to a safe level.
+
+<a name="important"></a>
+**IMPORTANT:**
+If we are using a 16-bit wavetable, and it hasn't been reduced in level yet it will probably clip when loaded in Surge. To prevent clipping you can run normalize-i16-to-i15.py to normalize to a safe level. This is the same code found inside wt-tool.py. (if using wt-tool.py just add the option -n half)
 ````sh
 python3 ~/Scripts/normalize-i16-to-i15.py -n half myWavetable.wav myWavetableNorm.wav 
 ````
