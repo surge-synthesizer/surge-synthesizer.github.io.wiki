@@ -5,7 +5,8 @@ WaveEdit is an open-source tool offered by Synthesis Technology, it was created 
 ### ------> [WaveEdit downloads](http://synthtech.com/waveedit/) <------
 
 This guide won't be a complete "how-to" on using WaveEdit, but just displays some ways of using it with Surge's python tools.  
-You can reference [THIS WIKI HERE](https://github.com/surge-synthesizer/surge-synthesizer.github.io/wiki/Creating-Wavetables-For-Surge#wtool) for more info on the tools.
+This Wiki page makes use of the Bash command line and Surge python tools
+You can reference [THIS PREVIOUS WIKI POST](https://github.com/surge-synthesizer/surge-synthesizer.github.io/wiki/Creating-Wavetables-For-Surge#wtool) for info on setting that all up.
 
 When using WaveEdit with the Surge command line tools, keep these things in mind:
 1. The Waveforms created by WaveEdit are 256 samples long.
