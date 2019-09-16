@@ -223,7 +223,9 @@ If we are using a 16-bit wavetable, and it hasn't been reduced in level yet it w
 ````sh
 python3 ~/Scripts/normalize-i16-to-i15.py -n half myWavetable.wav myWavetableNorm.wav 
 ````
-You can tag the wav file as a Surge Wavetable like so:
+**Tag the Wavetable!**  
+Now that you have a nice, formatted WAV file.....  
+You can tag the WAV file as a Surge Wavetable like so:
 ````sh
 python ~/Scripts/add-surge-metadata.py -s "cycle length in samples" -i "file to tag".wav
 ````
@@ -237,7 +239,7 @@ Using our continuing example that would look like this:
 python3 ~/Scripts/add-surge-metadata.py -s 1024 -i myWavetable.wav
 ````
 
-You should now get output like this:
+You should now get output like this, explaining a bit about the Wavetable you created:
 ````sh
 ['myWavetable.wav']
 {'samples': '1024', 'out': None, 'inplace': True}
