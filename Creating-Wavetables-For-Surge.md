@@ -254,7 +254,10 @@ Now your WAV wavetable should be ready to use in Surge!
 
 <a name="other"></a>
 ### Using other tools to create wavetables for Surge
-Creating Surge Wavetables With WaveEdit will go here.  
-Creating Surge Wavetables With Audioterm will go here.
-Bash scripts will go here.  
-Resizing Serum wavetables will go here.
+* [Creating Wavetables With WaveEdit](Creating-Wavetables-With-WaveEdit)
+
+
+List of things which may appear here later:
+* Creating Surge Wavetables With Audioterm will go here.
+* Bash scripts will go here.  
+* Resizing Serum wavetables will go here.
