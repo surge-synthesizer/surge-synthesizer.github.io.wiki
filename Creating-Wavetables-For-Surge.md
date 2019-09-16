@@ -17,7 +17,7 @@ The awesome open source tool [WaveEdit](http://synthtech.com/waveedit/) can be u
 [Setting Up Bash](#setup)  
 [Installing Python3 And Other Tools](#install)  
 [Downloading the tools](#download)  
-[Getting Files Ready for wt-tool.py](#wt-tool)
+[Getting Files Ready for wt-tool.py](#wt-tool)  
 [Using wt-tool.py](#wtool)  
 [Using add-surge-metadata.py and normalize-i16-to-i15.py](#meta)  
 [Other Ways To Make Wavetables](#other)   
