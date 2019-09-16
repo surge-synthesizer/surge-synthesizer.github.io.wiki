@@ -1,4 +1,4 @@
-# Overview of Wavetables in Surge 
+# Overview of Wavetables in Surge
 
 This page will act as an overview of what Wavetable formats Surge currently supports, and also as jumping off point to various ways you can create your own Wavetables.
 
@@ -6,15 +6,18 @@ The goal of these pages is to be a basic instructional document for use by anyon
 
 Regardless of the file type (WT or WAV) Wavetables will show up the same in your Wavetable browser. Even unsupported files will show the same. You will be given an error with some information if your file doesn't load correctly upon selection.
 
+If you want to go right to CREATING WaveTables, head here:  
+[Creating Wavetables For Surge](Creating-Wavetables-For-Surge)  
+
 ### WAV Formats
 
 There has been a large number of formats used by various companies in the past to distrubute Wavetables. Thankfully due to the popularity of Serum in the last few years it's become standard practice for Wavetable synths to support WAV files. Metadata encoded in a WAV file gives synths the neccassary information employ them properly as a Table. As of Surge 1.6.2, support for various styles of WAV Wavetable metadata has been added.
 
 From an average users perspective all this means is that you can now load most WAV Wavetable formats in Surge by dragging and dropping them into the Wavetable oscillator, or by placing them inside a folder in your Surge User library folder!
- 
+
 **Supported WAV Formats**
 
-Surge now supports Serum format Wavetables with "clm" loop blocks in the wav file, and Native Instrument style "cue" block info. If you would like more information on those formats click the links in their names. 
+Surge now supports Serum format Wavetables with "clm" loop blocks in the wav file, and Native Instrument style "cue" block info. If you would like more information on those formats click the links in their names.
 
 **New "srge" chunk WAV Format**
 
@@ -46,15 +49,15 @@ NOTE:
 
 Surge supports 16-bit and 32-bit audio files/Wavetables. 16-bit CAN have some audible noise (depending on the table contents) but this often won't be an issue and it's always half the file size. If you are interested in optimzing file size this may be of interest to you.
 
-Because of the way the original Surge code handles 16-bit files and due to the desire of the Surge team to remain compatible with the original Surge preset and table libraries, the Wavetable oscillator in Surge will cause 16-bit tables to "clip" if their amplitude is too high. wt-tool currently supports normalization too avoid this when creating WT files. 
+Because of the way the original Surge code handles 16-bit files and due to the desire of the Surge team to remain compatible with the original Surge preset and table libraries, the Wavetable oscillator in Surge will cause 16-bit tables to "clip" if their amplitude is too high. wt-tool currently supports normalization too avoid this when creating WT files.
 
 If you are creating 16-bit WAV wavetables and would like to prevent clipping by hand I would suggest normalizing your table to -6.4 DB. The 16-bit files normalised to -6.4 db play back at more or less the same volume as a 32-bit file normalized to 0db
 
 
 <a name="links"></a>
-SOME LINKS ABOUT WAVETABLES:
-Simple and short:  
-[http://synthesizeracademy.com/wavetable-synthesis/](http://synthesizeracademy.com/wavetable-synthesis/) 
+SOME LINKS ABOUT WAVETABLES:  
+Simple and short:   
+[http://synthesizeracademy.com/wavetable-synthesis/](http://synthesizeracademy.com/wavetable-synthesis/)
 
 More verbose with some history:  
 [https://www.wikiaudio.org/wavetable-synthesis/](https://www.wikiaudio.org/wavetable-synthesis/)
