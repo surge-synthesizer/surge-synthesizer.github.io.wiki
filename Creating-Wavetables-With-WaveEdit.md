@@ -67,7 +67,7 @@ pythone /location-of-scripts/add-surge-metadata.py -i -s 256 your-wavetable.wav
 
 ## A Fun Way To Make A Robot Voice Wavetable In WaveEdit
 
-If you have followed the [Creating Wavetables guide](https://github.com/surge-synthesizer/surge-synthesizer.github.io/wiki/Creating-Wavetables-For-Surge#install) you will have downloaded the command line package espeak!
+If you have followed the [Creating Wavetables guide](https://github.com/surge-synthesizer/surge-synthesizer.github.io/wiki/Creating-Wavetables-For-Surge) you will have downloaded the command line package espeak!
 
 If you haven't downloaded it yet, do so now. If you need instructions [this section of the Wiki](https://github.com/surge-synthesizer/surge-synthesizer.github.io/wiki/Creating-Wavetables-For-Surge#install) should help!
 
