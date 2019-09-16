@@ -1,6 +1,7 @@
-# Additional Content
+Surge has some additional content deemed either too large, or unnecessary for the main installer.  You can download that content here.
 
-Surge has some additional content deemed either too large, or unnecessary for the main installer. 
+To make the content active in Surge, put it into your user data folder, which you an open from surge through 
+"Menu / Data and Patches / Open User Data Folder". Once the content is in a subdirectory of your data folder, either restart a surge instance or rescan the data folder with "Menu / Data and Patches / Rescan all Data Folders".
 
 If you have access to a BASH command line and you'd like to download all additional content at once, navigate to the folder you'd like to put the content and run:  
 ````sh
