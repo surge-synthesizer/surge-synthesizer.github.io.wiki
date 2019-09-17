@@ -27,7 +27,7 @@ Here is a download to WT format Wavetables made from the Adventure Kid single cy
 
 The Surge team provides a few versions of the Adventure Kid single cycle Library converted to power of 2 sample length files, so you can [make your own Wavetables!!!:](Creating-Wavetables-for-Surge)   
 *(right click and save link as...)*    
-[AKWF-64.zip (upscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-64.zip)  
+[AKWF-64.zip (downscaled LOFI)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-64.zip)  
 [AKWF-512.zip (downscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-512.zip)   
 [AKWF-1024.zip (upscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-1024.zip)  
 
