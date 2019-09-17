@@ -22,7 +22,7 @@ Unzip and place Emu-tables-2048 in your "User Data Folder":
 
 Here is a download to WT format Wavetables made from the Adventure Kid single cycles:  
 *(right click and save link as...)*    
-[AKWF-WT-512.zip (upscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-WT-512.zip)  
+[AKWF-WT-512.zip](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-WT-512.zip)  
 
 
 The Surge team provides a few versions of the Adventure Kid single cycle Library converted to power of 2 sample length files, so you can [make your own Wavetables!!!:](Creating-Wavetables-for-Surge)   
