@@ -21,6 +21,8 @@ Unzip and place Emu-tables-2048 in your "User Data Folder":
 [Adventure Kid](https://www.adventurekid.se/akrt/waveforms/) has a huge library of ["open-source"](https://github.com/KristofferKarlAxelEkstrand/AKWF-FREE) single cycle waveforms. Surge has trouble with these waveforms in their default size (600samples). 
 
 Here is a download to WT format Wavetables made from the Adventure Kid single cycles:  
+KEEP IN MIND:  
+These single cycle waveforms were not intended to necessarily be smooshed into one Wavetable so you may have better luck right clicking your "Morph" slider in Surge and selecting "snap". Think of theme as a bank of single cycles and not Wavetables to be warped through at high speed.  
 *(right click and save link as...)*    
 [AKWF-WT-512.zip](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-WT-512.zip)  
 
