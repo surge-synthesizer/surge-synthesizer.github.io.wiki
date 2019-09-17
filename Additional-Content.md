@@ -8,15 +8,6 @@ If you have access to a BASH command line and you'd like to download all additio
 svn checkout https://github.com/surge-synthesizer/surge-synthesizer.github.io/trunk/assets/wiki/Additional%20Content
 ````
 
-## Emu-VSCO(full quality version):
-These are Wavetables made by [The Emu](https://the-emu-emu.tumblr.com/) in Serum that use open source orchestral samples from the [VSCO community library](https://vis.versilstudios.com/vsco-community.html). Smaller file size versions exist of these samples and are bundled with the Surge installer. 
-
-The smaller versions will alias a fair amount at lower pitches so download these larger versions if you'd like to eliminate all harmonic aliasing.
-
-Unzip and place Emu-tables-2048 in your "User Data Folder":  
-*(right click and save link as...)*    
-[Emu-tables-2048.zip](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/Emu-tables-2048.zip)
-
 ## Adventure Kid Waveforms: 
 [Adventure Kid](https://www.adventurekid.se/akrt/waveforms/) has a huge library of ["open-source"](https://github.com/KristofferKarlAxelEkstrand/AKWF-FREE) single cycle waveforms. Surge has trouble with these waveforms in their default size (600samples). 
 
@@ -32,6 +23,15 @@ The Surge team provides a few versions of the Adventure Kid single cycle Library
 [AKWF-64.zip (downscaled LOFI)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-64.zip)  
 [AKWF-512.zip (downscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-512.zip)   
 [AKWF-1024.zip (upscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-1024.zip)  
+
+## Emu-VSCO(full quality version):
+These are Wavetables made by [The Emu](https://the-emu-emu.tumblr.com/) in Serum that use open source orchestral samples from the [VSCO community library](https://vis.versilstudios.com/vsco-community.html). Smaller file size versions exist of these samples and are bundled with the Surge installer. 
+
+The smaller versions will alias a fair amount at lower pitches so download these larger versions if you'd like to eliminate all harmonic aliasing.
+
+Unzip and place Emu-tables-2048 in your "User Data Folder":  
+*(right click and save link as...)*    
+[Emu-tables-2048.zip](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/Emu-tables-2048.zip)
 
 
 ## Content at KVR
