@@ -16,3 +16,16 @@ The Linux situation is currently more complicated. Depending on your distributio
 - The VST3 builds on linux and works in Reaper but not currently in Bitwig. No other Linux hosts support VST3.
 - The VST2 works in the hosts we have tried, but on Linux cannot zoom below 100% in any host
 - The LV2 works but has a collection of difficulties in modifying internal state which may make saving and restoring state - especially in Ardour - inconsistent 
+
+*Special note: What to do with a host with broken zoom*
+
+Some hosts don’t zoom properly. If you use the zoom menu you will find the resulting larger or smaller UI clipped or misdrawn. This is generally caused by (1) the VST2 API not really supporting zoom so we have wedged it in; (2) DAW support being uneven in some versions and (3) these zoom problems are a bad combination of being super hard and super boring to debug and fix. (If you are reading this and are a plugin developer who wants to chip in we would love your contribution)
+
+But the default zoom mechanism means when you start a new Surge instance with a default zoom set, the plugin will draw properly. So if you are in a host which does not properly support zoom the right steps are
+
+1. See if it is listed above; if not open a github issue for us (here)[https://github.com/surge-synthesizer/surge/issues].
+2. Start the synth. It will draw properly. Use the menu item “menu/zoom/set default zoom to...”
+3. In the box enter an integer for your new default zoom. For instance, “150” for 150% zoom.
+4. Delete your track and add a new track with a surge in your DAW. That DAW should be at 150% as will all other instances in the future.
+
+If you wish you can also edit `~/Documents/Surge/SurgeUserDefaults.xml` and adjust the zoom accordingly, if you are the kind of person who is comfy editing XML configuration files directly. 
