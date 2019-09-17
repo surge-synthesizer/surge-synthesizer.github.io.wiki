@@ -19,7 +19,7 @@ These single cycle waveforms were not intended to necessarily be smooshed into o
 [AKWF-WT-512.zip (small file size medium quality)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/Additional%20Content/AKWF-WT-512.zip)  
 
 
-The Surge team provides a few versions of the Adventure Kid "single cycle" Library converted to power of 2 sample length files, so you can [make your own Wavetables!!!:](Creating-Wavetables-for-Surge)       
+The Surge team also provides a few versions of the Adventure Kid "single cycle" Library converted to power of 2 sample length files. These aren't Wavetables..... but you can use them to [make your own Wavetables!!!:](Creating-Wavetables-for-Surge)       
 [AKWF-64.zip (downscaled LOFI)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/Additional%20Content/AKWF-64.zip)  
 [AKWF-512.zip (downscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/Additional%20Content/AKWF-512.zip)   
 [AKWF-1024.zip (upscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/Additional%20Content/AKWF-1024.zip)  
