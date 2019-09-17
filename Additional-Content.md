@@ -14,15 +14,15 @@ svn checkout https://github.com/surge-synthesizer/surge-synthesizer.github.io/tr
 Here is a download to WT format Wavetables made from the Adventure Kid single cycles:  
 KEEP IN MIND:  
 These single cycle waveforms were not intended to necessarily be smooshed into one Wavetable so you may have better luck right clicking your "Morph" slider in Surge and selecting "snap". Think of theme as a bank of single cycles and not Wavetables to be warped through at high speed.  
-*(right click and save link as...)*    
-[AKWF-WT-512.zip](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-WT-512.zip)  
+*(open link and click )*    
+[AKWF-WT-512.zip](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/Additional%20Content/AKWF-WT-512.zip)  
 
 
 The Surge team provides a few versions of the Adventure Kid single cycle Library converted to power of 2 sample length files, so you can [make your own Wavetables!!!:](Creating-Wavetables-for-Surge)   
 *(right click and save link as...)*    
-[AKWF-64.zip (downscaled LOFI)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-64.zip)  
-[AKWF-512.zip (downscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-512.zip)   
-[AKWF-1024.zip (upscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-1024.zip)  
+[AKWF-64.zip (downscaled LOFI)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/Additional%20Content/AKWF-64.zip)  
+[AKWF-512.zip (downscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/Additional%20Content/AKWF-512.zip)   
+[AKWF-1024.zip (upscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/Additional%20Content/AKWF-1024.zip)  
 
 ## Emu-VSCO(full quality version):
 These are Wavetables made by [The Emu](https://the-emu-emu.tumblr.com/) in Serum that use open source orchestral samples from the [VSCO community library](https://vis.versilstudios.com/vsco-community.html). Smaller file size versions exist of these samples and are bundled with the Surge installer. 
@@ -31,7 +31,7 @@ The smaller versions will alias a fair amount at lower pitches so download these
 
 Unzip and place Emu-tables-2048 in your "User Data Folder":  
 *(right click and save link as...)*    
-[Emu-tables-2048.zip](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/Emu-tables-2048.zip)
+[Emu-tables-2048.zip](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/Additional%20Content/Emu-tables-2048.zip)
 
 
 ## Content at KVR
