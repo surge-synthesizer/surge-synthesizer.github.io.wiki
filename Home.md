@@ -11,6 +11,7 @@ If you would like to add a wiki you can do so as a pull request to this repo or 
 
 ## It’s a feature, not a bug!
 
+* [Plugin/OS compatibilities and, alas, incompatibilities](Plugin---OS-compatibilities-and,-alas,-incompatibilities)
 * [High Frequency Distortion in Wavetables?](Why-do-I-get-high-frequency-distortion-from-some-wavetables%3F)
 
 ## Creating Wavetables for use in Surge
@@ -18,4 +19,3 @@ If you would like to add a wiki you can do so as a pull request to this repo or 
 * [Wavetables in Surge (Overview)](Wavetables-in-Surge-(Overview))
 * [Creating Wavetables For Surge](Creating-Wavetables-For-Surge)
 * [Creating Wavetables With WaveEdit](Creating-Wavetables-With-WaveEdit)
-
