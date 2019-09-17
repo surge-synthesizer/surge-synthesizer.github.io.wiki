@@ -1,0 +1,1 @@
+We work as hard as we can to make sure all the versions of Surge work with your favorite DAWs on your favorite operating systems. As of 1.6.2, we ship a VST2, VST3, AU, and LV2 and ship them on Windows (32 and 64 bit), macOS, and Linux. This document gives you a guide on which to pick and points out some known incompatibilities and workarounds.
