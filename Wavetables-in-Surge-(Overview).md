@@ -21,16 +21,16 @@ Surge now supports Serum format Wavetables with "clm" loop blocks in the wav fil
 
 **New "srge" chunk WAV Format**
 
-Surge also supports a new "srge" chunk type which can by added to a wav file using the "add-surge-metadata.py" Phython Script.
+Surge also supports a new "srge" chunk type which can by added to a wav file using the "add-surge-metadata.py" Phython script. [You can read about using the script here](Creating-Wavetables-For-Surge#metadata)
 
 The great thing about the WAV files with "srge" information...  
-they support any power-of-2 cycle length for WaveTables all the way up to 4096 samples (ie 64, 128, 256, 512, 1024, 2048, 4096). This means you can make crunchy LOFI (and super small file size) 64 sample per cycle WaveTables (like the original Surge library of tables, or even smaller) or super high quality ultra low aliasing 4096 sample per cycle Wavetables.
+they support any power-of-2 cycle length for WaveTables all the way up to 4096 samples (ie 64, 128, 256, 512, 1024, 2048, 4096). This means you can make crunchy LOFI (and super small file size) 64 sample per cycle WaveTables (like the original Surge library and smaller) or super high quality ultra low aliasing 4096 sample per cycle Wavetables.
 
 4096 samples per cycle is more resolution than even Serum supports! This level of resolution may only really have any benefit at the lowest of low notes, but it's still an interesting addition! Lower cycle sizes in Wavetables will cause "harmonic aliasing" in Surge. For more information on how the cycle size effects the playback in Surge check [this article.](https://github.com/surge-synthesizer/surge-synthesizer.github.io/wiki/Why-do-I-get-high-frequency-distortion-from-some-wavetables%3F)  
 
 ### WT Format
 
-Surge still supports the WT format as it always has. "wt-tool.py" is a python script written by the Surge team and is available for creating WT files for use in Surge. It can also give information about a WT table OR "explode" a WT file into single-cycle WAV files of it's individual components.
+Surge still supports the WT format as it always has. "wt-tool.py" is a Python script written by the Surge team and is available for creating WT files for use in Surge. It can also give information about a WT table OR "explode" a WT file into single-cycle WAV files of it's individual components.
 
 WT files support the same cycle lengths as WAV file wavetables and can be 16 or 32 bit. **At this time wt-tool.py can only work with 32-bit files**.
 [If you'd like to learn more about using wt-tool.py clicke here.](Creating-Wavetables-For-Surge#wt-tool)
