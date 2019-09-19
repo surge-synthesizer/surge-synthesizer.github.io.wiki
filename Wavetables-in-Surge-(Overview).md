@@ -1,6 +1,10 @@
 # Overview of Wavetables in Surge
 
-This page will act as an overview of what Wavetable formats Surge currently supports, and also as jumping off point to various ways you can [create your own Wavetables.](Creating-Wavetables-For-Surge)
+Surge's Wavetable and Window oscillators allow you to play and morph Wavetables - collections of digital cycles - as an oscillator. They are described [in the manual](https://surge-synthesizer.github.io/manual/#wavetable) extensively. To use them you select the wavetable or window oscillator, select a wavetable - a collection of samples of single cycles of an oscillator - and then set parameters to morph and transform that wavetable playback.
+
+Wavetables are a big topic, though, and a critical part of Surge's sound, so we have decided to expand on the manual with a collection of expanded documents about Wavetables.
+
+This page will act as an overview of wavetable synthesis, what Wavetable formats Surge currently supports, and also as jumping off point to various ways you can [create your own Wavetables.](Creating-Wavetables-For-Surge)
 
 The goal of these pages is to be a basic instructional document for use by anyone interested in learning more about Wavetables in Surge. It won't go into lots of technical details, but it also assumes you understand the basics of what a Wavetable is. If you need a primer on Wavetables before getting into this, check [these](#links) links
 
