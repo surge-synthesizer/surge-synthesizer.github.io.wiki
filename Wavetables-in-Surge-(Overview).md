@@ -21,7 +21,12 @@ Surge now supports Serum format Wavetables with "clm" loop blocks in the wav fil
 
 **New "srge" chunk WAV Format**
 
-Surge also supports a "srge" chunk type which can by added to a wav file using the "add-surge-metadata.py" Phython Script. The great thing about the WAV files with "srge" information... they support any power-of-2 cycle length for WaveTables.... all the way up to 4096 samples (ie 64, 128, 256, 512, 1024, 2048, 4096). This means you can make crunchy LOFI (and super small file size) 64 sample per cycle WaveTables (like the original Surge library of tables or even smaller) or super high quality ultra low aliasing 4096 sample per cycle Wavetables (thats more resolution than even Serum supports).
+Surge also supports a new "srge" chunk type which can by added to a wav file using the "add-surge-metadata.py" Phython Script. 
+
+The great thing about the WAV files with "srge" information...  
+they support any power-of-2 cycle length for WaveTables all the way up to 4096 samples (ie 64, 128, 256, 512, 1024, 2048, 4096). This means you can make crunchy LOFI (and super small file size) 64 sample per cycle WaveTables (like the original Surge library of tables or even smaller) or super high quality ultra low aliasing 4096 sample per cycle Wavetables.
+
+4096 samples per cycle is more resolution than even Serum supports! This level of resolution may only really have any benefit at the lowest of low notes, but it's still an interesting addition! Lower cycle sizes in Wavetables will cause "harmonic aliasing" in Surge. For more information on how the cycle size effects the playback in Surge check [this](https://github.com/surge-synthesizer/surge-synthesizer.github.io/wiki/Why-do-I-get-high-frequency-distortion-from-some-wavetables%3F) article.
 
 ### WT Format
 
