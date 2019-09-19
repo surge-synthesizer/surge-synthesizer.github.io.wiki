@@ -1,0 +1,28 @@
+The Surge team makes a .deb file available for the surge distribution at https://surge-synthesizer.github.io. This is built on an Ubuntu 16.04 VM in our azure pipeline from source, packaged as a .deb file using the script in ‘installer_linux’ and made available as a binary. You can download the .deb file and install it with `dpkg` as you would any other binary distribution.
+
+Surge is also buildable from source on a wide variety of platforms. If you would like to build a version consistent with a release, each of our release points is available in a `release/version` branch (for instance `release/1.6.1.1`) in our github repo; and the nightly deb is built from the head of master on each push to master.
+
+Surge is also available in a few other ways, though, maintained by volunteers away from the code Surge distribution.
+
+## Arch Linux
+
+Provided by contributor `milkii` on the surge synth IRC:
+
+The release version repo is https://aur.archlinux.org/packages/surge-synthesizer and https://aur.archlinux.org/packages/surge-synthesizer-bin. The maintainer for those is osch, not familiar with though they seem to be active enough.
+
+There are multiple AUR helpers - https://wiki.archlinux.org/index.php/AUR_helpers - the best one at the moment, imo, is yay, so "yay -S surge-synthesizer-bin".
+
+Most Arch folk will have an AUR helper installed, if not 
+
+```
+mkdir surge-synthesizer 
+cd surge-synthesizer 
+wget "https://aur.archlinux.org/cgit/aur.git/plain/PKGBUILD?h=surge-synthesizer-bin" -O PKGBUILD 
+makepkg -si
+```
+
+The -bin version uses the .deb binary. Arch, being rolling release, provides the latest release of software fairly quickly. this can cause a problem for some software developed on non-rolling release distributions, like Debian/Ubuntu, i.e., GCC 8 vs 7, or with newer library versions, though the older version will most likey appear in the AUR if it's widly used.
+
+*Information about the -git arch*
+
+## Complete this with other information
