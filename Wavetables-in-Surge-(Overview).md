@@ -17,7 +17,7 @@ From an average users perspective all this means is that you can now load most W
 
 **Supported WAV Formats**
 
-Surge now supports Serum format Wavetables with "clm" loop blocks in the wav file, and Native Instrument style "cue" block info. If you would like more information on those formats click the links in their names.
+Surge now supports Serum format Wavetables with "clm" loop blocks in the wav file, and Native Instrument style "cue" block info. If you would like more technical information on those formats these threads on [KVR](https://www.kvraudio.com/forum/viewtopic.php?t=517146) and Surge's [Github](https://github.com/surge-synthesizer/surge/issues/461) have lots of information. 
 
 **New "srge" chunk WAV Format**
 
