@@ -2,7 +2,7 @@ The Surge team makes a .deb file available for the surge distribution at https:/
 
 Surge is also buildable from source on a wide variety of platforms. If you would like to build a version consistent with a release, each of our release points is available in a `release/version` branch (for instance `release/1.6.1.1`) in our github repo; and the nightly deb is built from the head of master on each push to master.
 
-Surge is also available in a few other ways, though, maintained by volunteers away from the code Surge distribution.
+Surge is also available in a few other ways, though, maintained by volunteers as assets and build scripts stored in appropriate distro repos away from this core Surge distribution.
 
 ## Arch Linux
 
