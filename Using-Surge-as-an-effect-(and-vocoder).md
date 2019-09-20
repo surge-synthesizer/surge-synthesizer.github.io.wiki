@@ -151,7 +151,7 @@ Basic instructions:
 - load Surge as an instrument and insert or record some midi notes.
 - take a vocal sample and route it to the audio inputs of Surge (this will depend on your DAW)
 - select "Vocoder" as an inline effect on your Surge Scene or in one of the master slots.  
-<a img="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/DAWvocoder.gif?raw=true">
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/DAWvocoder.gif?raw=true">
 
 
 ***
