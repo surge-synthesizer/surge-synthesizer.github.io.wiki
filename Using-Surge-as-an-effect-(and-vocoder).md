@@ -41,6 +41,7 @@ Not-tested/unknown:
 Tested and not working properly:
 - REAPER
 - FL Studio
+- Studio One
 - Cakewalk
 - Renoise
 - Cubase Elements
@@ -57,7 +58,7 @@ DAWS with partial support using <a href="#rename">"6. The Surge_fx.dll renaming 
 ### 2. Sending audio to Surge
 Surge is most often supported as an effect by sending audio from an "audio track" to an "instrument/midi" track hosting Surge using the DAW's built in side chain support. Here are instructions on how to set this up in various DAWs.
 
-**Ableton Live 10.0 and below**: 
+**Ableton Live 10.0 and below**:
 - Load Surge on a Midi track
 - In the "IO" section set the output of the track you wish to send from to the midi track that hosts Surge.
 
@@ -65,7 +66,7 @@ Surge is most often supported as an effect by sending audio from an "audio track
 
 &nbsp;
 
-**Ableton Live 10.1 and above**: 
+**Ableton Live 10.1 and above**:
 - Load Surge on to a Midi track.
 - Select the track from which you want to process audio using the VST sidechain input on the left.
 
@@ -74,24 +75,25 @@ Surge is most often supported as an effect by sending audio from an "audio track
 &nbsp;
 
 **Logic X**:
-- Load Surge onto a Midi track . 
+- Load Surge onto a Midi track .
 - In the "Side Chain" drop down (upper right corner), select the track from which you'd like to process audio.
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/logicSC.png">  
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/logicSC.png?raw=true">  
 
 &nbsp;
 
-**Ardour / Harrison Mixbus:** 
-- Load Surge on Midi track. 
+**Ardour / Harrison Mixbus:**
+- Load Surge on Midi track.
 - Select the "Pinout" button
 - Enable Sidechain by clicking "side chain" button in top right of the pin configuration windows.
 - Click "Add Sidechain Input-> Audio" in the bottom right hand corner, and choose the track from which you want to receive.
-- make sure a connection has been made from the new "sidechain" inputs by clicking and dragging from the blue sidechain pins to the green plugin input pins. (see image below, Surge is represented by the block labeled "Instance #1") 
-- It may be necessary to replace the connections Ardour has already created, with the new sidechain connections.
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/FXardourPinout.png">
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/FXardourPinconfig.png">
+- make sure a connection has been made from the new "sidechain" inputs by clicking and dragging from the blue sidechain pins to the green plugin input pins. (see image below, Surge is represented by the block labeled "Instance #1")
+- It may be necessary to replace the connections Ardour has already created, with the new sidechain connections.  
 
-NOTE: Ardour / Mixbus is a rare case that supports loading Surge as an "inline/insert" effect directly on an "audio" track. If you wish you can use Surge in latch mode (described in the next section) directly on an audio track. You may also route an external midi side chain using "Add Sidechain Input-> Midi" in the Pin Configuration windows.
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/FXardourPinout.png?raw=true">
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/FXardourPinconfig.png?raw=true">
+
+**NOTE:** Ardour / Mixbus is a rare case that supports loading Surge as an "inline/insert" effect directly on an "audio" track. If you wish you can use Surge in latch mode (described in the next section) directly on an audio track. You may also route an external midi side chain using "Add Sidechain Input-> Midi" in the Pin Configuration windows.
 
 &nbsp;
 
@@ -100,7 +102,7 @@ NOTE: Ardour / Mixbus is a rare case that supports loading Surge as an "inline/i
 <a name="basics"></a>
 
 ### 3. Basics of using Surge in compatible software
-Once we have routed some audio to Surge we can go about processing it. If you'd like to use Surge as a Vocoder see #6 below, if you want to use Surge to process audio 
+Once we have routed some audio to Surge we can go about processing it. If you'd like to use Surge as a Vocoder see [#6 below](#vocoder), if you want to use Surge to process audio
 
 ***
 
@@ -131,7 +133,7 @@ Using Surge with DDMF Metaplugin works essentially the same as using Surge in su
 <a name="surgeEffectsBank"></a>
 
 ### 5. SurgeEffectsBank VST3 and AU plugin
-SurgeEffectsBank is VST3 (32 & 64 bit) and AU (64 bit) only. Installs with installer on Mac, Windows download is:  
+SurgeEffectsBank is VST3 (32 & 64 bit) and AU (64 bit) only. As of now it installs with both the Windows and MacOS Surge installer. If you have need of the individual installer it can be found here:  
 [https://github.com/surge-synthesizer/surgeEffectsBank/releases](https://github.com/surge-synthesizer/surgeEffectsBank/releases)
 
 There isn't a whole lot more to say! It has no modulation and filter section at this time, but all the Surge effects are included and work great. Try using the Frequency Shifter as a delay, it's awesome 😎   
@@ -166,7 +168,7 @@ Some more specific instructions below and check the [example section](#example) 
 Using SurgeEffectsBank as a Vocoder in REAPER:
 1. Insert Virtual intrument on new track, Load Surge. This will be the "Carrier".
 2. Load SurgeEffectsBank on the same track. This will do the vocoding. Make sure to set up a track with a vocal sample or input from a microphone to use as a modulator. I have a sample already.
-3. Drag and drop from the "route" button on your modulator track to the interface of SurgeEffectsBank. This will automatically create a sidechain routing from that track to channels 3-4 on the Surge track. 
+3. Drag and drop from the "route" button on your modulator track to the interface of SurgeEffectsBank. This will automatically create a sidechain routing from that track to channels 3-4 on the Surge track.
 4. You will probably want to disable the send to master from the modulator track, so you don't hear that track on it's own. "alt+click" the routing button, or turn off "Master Send" in the top left of the track routing windows(as scene in below gif)
 5. Hit play and play some midi notes, you should be good to go! Check [the example section](#example) below for a copy of the project referenced here.
 
@@ -214,6 +216,9 @@ REAPER has no track types, it supports loading midi or audio onto any track, so 
 **FL STUDIO:**
 Can't send audio sidechain's into instruments, can't load instruments as effects.
 FL Studio has a modular environment called Patcher. Routing both audio and midi to Surge doesn't work as expected, audio is ignored.
+
+**Studio One:**
+No way to send audio to an instrument, and cannot load instruments on audio tracks.
 
 **RENOISE:**
 Renoise can not load instruments into effect slots, and it can't send a external sidechain to an instrument inputs.
