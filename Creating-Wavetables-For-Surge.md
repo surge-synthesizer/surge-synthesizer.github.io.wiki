@@ -10,14 +10,14 @@ The Surge team provides a number of tools to aid in creating Wavetables, written
 
 Currently these tools require running Python3 from the command line. If you don't know what Python is and you have never used the command line - FEAR NOT, it's not that hard, and can be really fun. In the following section of this document you'll find instructions for beginners.
 
-The awesome open source tool [WaveEdit](http://synthtech.com/waveedit/) can be used alongside the Python tools to create Wavetables for Surge using a graphical interface. You'll still need to use the command line a bit so you can reference sections this page as needed.
+The awesome open source tool [WaveEdit](http://synthtech.com/waveedit/) can be used alongside the Python tools to create Wavetables for Surge using a graphical interface. You'll still need to use the command line a bit so you can reference sections of this page as needed.
 The [WaveEdit For Surge Guide is here](Creating-Wavetables-With-WaveEdit).
 
 ## Contents  
 [Setting Up Bash](#setup)  
 [Installing Python3 And Other Tools](#install)  
 [Downloading the tools](#download)  
-[Getting Files Ready for wt-tool.py](#wt-tool)  
+[Getting Files Ready](#files)  
 [Using wt-tool.py](#wtool)  
 [Using add-surge-metadata.py and normalize-i16-to-i15.py](#meta)  
 [Other Ways To Make Wavetables](#other)   
@@ -38,7 +38,7 @@ The article above covers an easy way to install a Bash command line in Windows..
 ## Installing Python3 And Other Tools
 
 Now that you are in Bash you'll need to install some command line tools in order to follow all the instructions listed here. Three applications to be clear: python3, sox and espeak.  
-**NOTE:** You only need to install Python3 in order to use the Python Wavetable tools. Sox and espeak are used in some examples coming up (and are both generally useful and lite-weight packages)
+**NOTE:** You only need to install Python3 in order to use the Python Wavetable tools. SoX and espeak are used in some examples coming up (and are both generally useful and lite-weight packages)
 
 **Linux**  
 As a Linux user, you will already have a way to install packages from the command line. If you are on Ubuntu or another Debian based distro, you would install those programs with the following command:  
@@ -84,7 +84,7 @@ cp ./wt-tool/* ./ && sudo rm -r wt-tool
 ````
 
 Now you should be in the ~/Scripts folder with all the scripts downloaded.
-[You can move on](#wt-tool).
+[You can move on](#files).
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/fig01.png?raw=true">
 
 
@@ -99,10 +99,12 @@ Select "Save link as" to the location of your choice.
 **Advanced Users:**  
 If you are familiar with Github and have downloaded Surge's source code or cloned the Surge repository, you will find all these tools downloaded to the "Scripts" folder. If you create a "Scripts" folder as shown above, it will make it easier to follow along with the examples exactly as written. You can of course replace "~/Scripts" with your scripts location in any of the examples.
 
-<a name="wt-tool"></a>
-## Getting Files Ready for wt-tool.py
+<a name="files"></a>
+## Getting Files Ready
 
-Wt-tool can take a list of single cycle waveforms and turn them into one ".wt" file. The files should have a power-of-2 sample length (for instance 64, 128, 512, 1024 .....) and should all be the same length. If you don't obey these conventions, your wavetable won't work as expected.
+* wt-tool.py can take a list of single cycle waveforms and turn them into one ".wt" file.
+* add-surge-metadata.py can take some waveforms already joined together in a file and tag them as a Wavetable.
+With both methods the waveforms should have a power-of-2 sample length (for instance 64, 128, 512, 1024 .....) and should all be the same length. If you don't obey these conventions, your wavetable won't work as expected.
 
 Here are some free single cycle waveforms from [Adventure Kid](https://www.adventurekid.se/akrt/waveforms/) that have been resized to be useful with wt-tool.py:
 *(right click and save link as...)*    
@@ -226,7 +228,9 @@ If you want you could use a waveform editor like Audacity to combine two wav fil
 
 Having a visual tool like Audacity is nice, but in this case it might be easiest to use SoX from the command line since we are already here. SoX will just keep taking inputs and combine them into one file (named by the last name in the list).
 
-Assuming we are still using the renamed Adventure Kid waveforms, from the previous "wt-tool" section, you'd use a SoX command like this:  
+I'm going to continue using the renamed Adventure Kid waveforms from the last example, from the previous "wt-tool" section,
+
+ you'd use a SoX command like this:  
 ````sh
 sox ./myWT/sample01.wav ./myWT/sample02.wav myWavetable.wav
 ````
