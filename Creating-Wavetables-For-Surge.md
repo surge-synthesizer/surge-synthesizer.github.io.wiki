@@ -46,13 +46,14 @@ As a Linux user you will already have a way to install packages from the command
 sudo apt-get install python3 sox espeak
 ````
 
-You likely already have Python3 installed if you are running Linux, but the above command will ensure you have it. [After they install move on.... ](#download)
+You likely already have Python3 installed if you are running Linux, but the above command will ensure you have it. [After they are installed move on.... ](#download)
 
 **MacOS**  
-The easiest way to install command line applications in MacOS is to first install [Homebrew](https://brew.sh/). To install just open Terminal and paste this into the command line:
+The easiest way to install command line applications in MacOS is to first install [Homebrew](https://brew.sh/). To install just open the "Terminal" application and paste this into the command line:
 ````sh
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)   
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"   
 ````
+
 This will install Xcode command line tools and also Homebrew.
 
 Once Homebrew is installed you can install applications from the command line using the "brew" command. The following command will install the tools needed for this guide:
@@ -65,10 +66,10 @@ If you followed the [instructions](#instruct) above on installing Cygwin and add
 <a name="download"></a>
 ## Downloading the tools
 
-Assuming you have all the neccassary command line applications installed it's time to download the Surge team Wavetable tools.
+Assuming you have all the necessary command line applications installed it's time to download the Surge team Wavetable tools!
 
 **Recommended for this guide:**  
-For the purposes of these tutorials I'd recomend these commands to download all the files from the command line:  
+For the purposes of these tutorials I'd recommend these commands to download all the files from the command line:  
 ````sh
 mkdir ~/Scripts/ && cd ~/Scripts/  
 (this command creates a folder called Scripts in your User folder, and moves to it)
