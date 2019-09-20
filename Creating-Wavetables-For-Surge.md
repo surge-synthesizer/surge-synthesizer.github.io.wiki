@@ -1,17 +1,17 @@
 # Creating Wavetables For Surge
 There are many ways to create Wavetables for Surge. This Wiki will outline some free and open source solutions, and link to information about some closed source options as well.
 
-The Surge team provides a number of tools to aid in creating Wavetables, written by contributor @baconpaul
+The Surge team provides a number of tools to aid in creating Wavetables, written by contributor @baconpaul:
 
 * add-surge-metadata.py  
 * wt-tool.py  
 * generated.py  
 * normalize-i16-to-i15.py
 
-Currently these tools require running Python3 from the command line. If you don't know what Python is and you have never used the command line FEAR NOT, it's not that hard, and can be really fun. Here in the first section of this document you'll find instructions for beginners.
+Currently these tools require running Python3 from the command line. If you don't know what Python is and you have never used the command line FEAR NOT, it's not that hard, and can be really fun. In the following section of this document you'll find instructions for beginners.
 
-The awesome open source tool [WaveEdit](http://synthtech.com/waveedit/) can be used alongside the Python tools to create Wavetables for Surge using a graphical interface!! You will still need to use the command line a bit so you can reference this guide as needed.  
-[WaveEdit Surge guide is here](Creating-Wavetables-With-WaveEdit)
+The awesome open source tool [WaveEdit](http://synthtech.com/waveedit/) can be used alongside the Python tools to create Wavetables for Surge using a graphical interface!! You'll still need to use the command line a bit so you can reference sections of the page you're currently reading as needed.
+The [WaveEdit For Surge Guide Is Here](Creating-Wavetables-With-WaveEdit).
 
 ## Contents  
 [Setting Up Bash](#setup)  
@@ -37,11 +37,14 @@ The article above covers an easy way to install a Bash command line in Windows..
 <a name="install"></a>
 ## Installing Python3 And Other Tools
 
-Now that you are in Bash you'll need to install some command line tools things in order to follow all the instructions listed here. 3 applications to be clear: python3, sox and espeak.
+Now that you are in Bash you'll need to install some command line tools things in order to follow all the instructions listed here. 3 applications to be clear: python3, sox and espeak.  
+**NOTE:** You only need to install Python3 in order to use the Python Wavetable tools. Sox and espeak are used in some examples coming up (and are both generally useful and lite-weight packages)
 
 **Linux**  
-As a Linux user you will already have a way to install things from the command line. If you are on Ubuntu or any other Debian based distros you would install those programs with the following command:  
-"sudo apt-get install python3 sox espeak"  
+As a Linux user you will already have a way to install packages from the command line. If you are on Ubuntu or another Debian based distro you would install those programs with the following command:  
+````sh
+sudo apt-get install python3 sox espeak
+````
 
 You likely already have Python3 installed if you are running Linux, but the above command will ensure you have it. [After they install move on.... ](#download)
 
