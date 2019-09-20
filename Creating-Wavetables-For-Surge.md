@@ -104,9 +104,10 @@ If you are familiar with Github and have downloaded Surge's source code or clone
 
 * wt-tool.py can take a list of single cycle waveforms and turn them into one ".wt" file.
 * add-surge-metadata.py can take some waveforms already joined together in a file and tag them as a Wavetable.
+
 With both methods the waveforms should have a power-of-2 sample length (for instance 64, 128, 512, 1024 .....) and should all be the same length. If you don't obey these conventions, your wavetable won't work as expected.
 
-Here are some free single cycle waveforms from [Adventure Kid](https://www.adventurekid.se/akrt/waveforms/) that have been resized to be useful with wt-tool.py:
+Here are some free single cycle waveforms from [Adventure Kid](https://www.adventurekid.se/akrt/waveforms/) that have been resized to power-of-2 sample lengths for use in creating Surge Wavetables:
 *(right click and save link as...)*    
 [AKWF-1024.zip (upscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-1024.zip)  
 [AKWF-512.zip (downscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-512.zip)   
@@ -116,7 +117,7 @@ Download and unzip the waveforms and choose a couple you think are interesting. 
 
 You can test out how a single cycle waveform sounds using the incredibly useful open-source sample editor [Audacity](https://www.audacityteam.org/). Open a single cycle waveform and press "shift+spacebar" to initiate loop playback; this will repeat the file over and over, allowing you to hear the pitch and timbre of the waveform. (press spacebar to stop)
 
-Once you have selected two or more waveforms you'd like to turn into a Wavetable, you can move on.....
+Once you have selected two or more waveforms you'd like to turn into a Wavetable, [you can move on.....](#folder)
 
 
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/fig02.png?raw=true">
@@ -174,9 +175,10 @@ If you are aiming to use wt-tool.py it ONLY works with 16-bit wavs so you may ne
 ````sh
 sox ./"file to convert" -b 16 ./"new file name" speed 0.5859 gain -6.4
 ````
-
+<a name="folder"></a>
 ### Making Sure Waveforms Are In The Same Folder
-Let's take the Waveforms you chose from above and put them in a folder together. Make sure to name them in the order you'd like them to appear. If you want to use a file explorer that will work:
+For "wt-tool.py" we want all our waveforms to be in the same folder!  
+Let's take the Waveforms you chose from above and put them in a folder together. Make sure to *name them* in the order you'd like them to appear. If you want to use a file explorer that will work:
 
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/files.gif?raw=true">
 
@@ -202,10 +204,11 @@ Creating 'myNewTable.wt' with 2 tables of length 1024
 Not applying any normalization
 
 ````
-* The -a create options tells wt-tool.py to create a Wavetable.
-* -d ./myWT/ tells wt-tool.py to use wav's in that folder.
-* -f meNewTable.wt tells wt-tool.py to create a table called meNewTable.wt
-* -n half will normalize a 16 bit file so it doesn't [clip in Surge](https://github.com/surge-synthesizer/surge/issues/1078). This is optional, but you'll want to do it if your files contain material louder than -6.0db. (the Adventure Kid waveforms available here are already normalized.)
+**NOTES ON THE COMMAND:**  
+* The ""-a create" options tells wt-tool.py to create a Wavetable.
+* "-d ./myWT/" tells wt-tool.py to use wav's in that folder.
+* "-f meNewTable.wt" tells wt-tool.py to create a table called meNewTable.wt
+* "-n half" will normalize a 16 bit file so it doesn't [clip in Surge](https://github.com/surge-synthesizer/surge/issues/1078). This is optional, but you'll want to do it if your files contain material louder than -6.0db. (the Adventure Kid waveforms available here are already normalized.)
 
 You should now have a working Wavetable!  
 You can drag and drop this Wavetable file onto Surge's Wavetable oscillator or place it in your "User Data Folder".
