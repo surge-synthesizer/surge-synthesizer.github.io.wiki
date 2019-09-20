@@ -8,7 +8,7 @@ The Surge team provides a number of tools to aid in creating Wavetables, written
 * generated.py  
 * normalize-i16-to-i15.py
 
-Currently these tools require running Python3 from the command line. If you don't know what Python is and you have never used the command line FEAR NOT, it's not that hard, and can be really fun. In the following section of this document you'll find instructions for beginners.
+Currently these tools require running Python3 from the command line. If you don't know what Python is and you have never used the command line - FEAR NOT, it's not that hard, and can be really fun. In the following section of this document you'll find instructions for beginners.
 
 The awesome open source tool [WaveEdit](http://synthtech.com/waveedit/) can be used alongside the Python tools to create Wavetables for Surge using a graphical interface. You'll still need to use the command line a bit so you can reference sections of the page you're currently reading as needed.
 The [WaveEdit For Surge Guide is here](Creating-Wavetables-With-WaveEdit).
