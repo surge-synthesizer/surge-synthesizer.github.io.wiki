@@ -29,19 +29,19 @@ This guide covers using Python3 from a "Bash shell" which is a text based enviro
 
 [Basics of Bash for Beginners](https://towardsdatascience.com/basics-of-Bash-for-beginners-92e53a4c117a)
 
-MacOS and Linux users already have built in ways of running Bash, if you understand what "ls" "~/" and "cd" mean you should be ready to move on. Fire up "Terminal" (for Mac OS) or whatever terminal emulator you have around on Linux and read the [next section](#install). For Windows users read on here.....
+MacOS and Linux users already have built-in ways of running Bash. If you understand what "ls" "~/" and "cd" mean, you should be ready to move on. Fire up "Terminal" (for Mac OS) or whatever terminal emulator you have around on Linux and read the [next section](#install). For Windows users read on here.....
 
 <a name="instruct"></a>
-The article above covers an easy way to install a Bash command line in Windows.... but in this case I would personally suggest [this guide for Cygwin](https://devtidbits.com/2011/07/01/cygwin-walkthrough-and-beginners-guide-is-it-linux-for-windows-or-a-posix-compatible-alternative-to-powershell/), as it gives an easy way to install other tools you will need. When you get to the part of the above guide that mentions "Selecting Packages" install python3, sox and espeak. If you already finished the installer and forgot to install those just re-run the Cygwin setup_x86 or setup_x86_64 file.
+The article above covers an easy way to install a Bash command line in Windows.... but in this case, I would personally suggest [this guide for Cygwin](https://devtidbits.com/2011/07/01/cygwin-walkthrough-and-beginners-guide-is-it-linux-for-windows-or-a-posix-compatible-alternative-to-powershell/), as it gives an easy way to install other tools you will need. When you get to the part of the above guide that mentions "Selecting Packages" install python3, sox and espeak. If you already finished the installer and forgot to install those just re-run the Cygwin setup_x86 or setup_x86_64 file.
 
 <a name="install"></a>
 ## Installing Python3 And Other Tools
 
-Now that you are in Bash you'll need to install some command line tools things in order to follow all the instructions listed here. 3 applications to be clear: python3, sox and espeak.  
+Now that you are in Bash you'll need to install some command line tools in order to follow all the instructions listed here. Three applications to be clear: python3, sox and espeak.  
 **NOTE:** You only need to install Python3 in order to use the Python Wavetable tools. Sox and espeak are used in some examples coming up (and are both generally useful and lite-weight packages)
 
 **Linux**  
-As a Linux user you will already have a way to install packages from the command line. If you are on Ubuntu or another Debian based distro you would install those programs with the following command:  
+As a Linux user, you will already have a way to install packages from the command line. If you are on Ubuntu or another Debian based distro, you would install those programs with the following command:  
 ````sh
 sudo apt-get install python3 sox espeak
 ````
@@ -54,10 +54,12 @@ The easiest way to install command line applications in MacOS is to first instal
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"   
 ````
 
-This will install Xcode command line tools and also Homebrew.
+This will install Xcode command line tools as well as Homebrew.
 
-Once Homebrew is installed you can install applications from the command line using the "brew" command. The following command will install the tools needed for this guide:
-"brew install python3 sox espeak"  
+Once Homebrew is installed, you can install applications from the command line using the "brew" command. The following command will install the tools needed for this guide:
+````sh
+brew install python3 sox espeak
+````
 
 **Windows**  
 If you followed the [instructions](#instruct) above on installing Cygwin and adding the extra packages, you will already have everything you need.
@@ -66,10 +68,10 @@ If you followed the [instructions](#instruct) above on installing Cygwin and add
 <a name="download"></a>
 ## Downloading the tools
 
-Assuming you have all the necessary command line applications installed it's time to download the Surge team Wavetable tools!
+Assuming you have all the necessary command line applications installed, it's time to download the Surge team Wavetable tools!
 
 **Recommended for this guide:**  
-For the purposes of these tutorials I'd recommend these commands to download all the files from the command line:  
+For the purposes of these tutorials, I'd recommend these commands to download all the files from the command line:  
 ````sh
 mkdir ~/Scripts/ && cd ~/Scripts/  
 (this command creates a folder called Scripts in your User folder, and moves to it)
@@ -87,32 +89,32 @@ Now you should be in the ~/Scripts folder with all the scripts downloaded.
 
 
 **Download tools manually:**  
-If for some reason you'd like to downloaded the tools manually one at a time:  
+If for some reason you'd like to download the tools manually one at a time:  
 [https://github.com/surge-synthesizer/surge/tree/master/scripts/](https://github.com/surge-synthesizer/surge/tree/master/scripts/)  
-Click on the Script you'd like to download and in the next page Right click on "Raw"......  
+Click on the script you'd like to download and in the next page Right click on "Raw"......  
 Select "Save link as" to the location of your choice.  
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/rawDownload.png?raw=true">
 
 
 **Advanced Users:**  
-If you are familiar with Github and have downloaded Surge's source code or Cloned the Surge repository you will find all these tools downloaded already to the "Scripts" folder. If you create a Scripts folder as shown above it will make it easier to follow along with the examples exactly as written. You can of course replace "~/Scripts" with your Scripts location in any of the examples.
+If you are familiar with Github and have downloaded Surge's source code or cloned the Surge repository, you will find all these tools downloaded to the "Scripts" folder. If you create a "Scripts" folder as shown above, it will make it easier to follow along with the examples exactly as written. You can of course replace "~/Scripts" with your scripts location in any of the examples.
 
 <a name="wt-tool"></a>
 ## Getting Files Ready for wt-tool.py
 
-Wt-tool can take a list of single cycle waveforms and turn them into one ".wt" file. The files should have a power-of-2 sample length. for instance (64, 128, 512, 1024 .....) and should all be the SAME length as well. If you don't obey these conventions your wavetable won't work as expected.
+Wt-tool can take a list of single cycle waveforms and turn them into one ".wt" file. The files should have a power-of-2 sample length (for instance 64, 128, 512, 1024 .....) and should all be the same length. If you don't obey these conventions, your wavetable won't work as expected.
 
-Here is some free single cycle waveforms from [Adventure Kid](https://www.adventurekid.se/akrt/waveforms/) that have been resized to be useful with wt-tool.py:
+Here are some free single cycle waveforms from [Adventure Kid](https://www.adventurekid.se/akrt/waveforms/) that have been resized to be useful with wt-tool.py:
 *(right click and save link as...)*    
 [AKWF-1024.zip (upscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-1024.zip)  
 [AKWF-512.zip (downscaled)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-512.zip)   
 [AKWF-64.zip (very downscaled Lofi)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/tree/master/assets/wiki/Additional%20Content/AKWF-64.zip)
 
-Download and unzip the waveforms and choose a couple you think are interesting. Use whatever length you want, but remeber all the cycles of your Wavetable need to be the same length! wt-tool will not resize them!!!
+Download and unzip the waveforms and choose a couple you think are interesting. Use whatever length you want, but remember all the cycles of your Wavetable need to be the same length! wt-tool will not resize them!!!
 
-You can test out how a single cycle waveform sounds using the incredibly useful open-source sample editor [Audacity](https://www.audacityteam.org/). Open a single cycle waveform and press " shift+spacebar " to initiate "loop playback", this will repeat the file over and over allowing you to hear the pitch and timbre of the waveform. (press spacebar to stop)
+You can test out how a single cycle waveform sounds using the incredibly useful open-source sample editor [Audacity](https://www.audacityteam.org/). Open a single cycle waveform and press "shift+spacebar" to initiate loop playback; this will repeat the file over and over, allowing you to hear the pitch and timbre of the waveform. (press spacebar to stop)
 
-Once you have selected two or more waveforms you'd like to turn into a Wavetable you can move one.
+Once you have selected two or more waveforms you'd like to turn into a Wavetable, you can move on.....
 
 
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/fig02.png?raw=true">
@@ -122,14 +124,14 @@ Once you have selected two or more waveforms you'd like to turn into a Wavetable
 **Advanced Users:**   
 If you have a single cycle waveform that is NOT a power of 2 count and you'd like to use it, you can use the following process:
 
-First divide the size of your single cycle waveform by the size you'd like to convert too.
-Say we want to convert one of the [original adventure kid waveforms](https://github.com/KristofferKarlAxelEkstrand/AKWF-FREE) to something Surge can work with, those wavetables are 600 samples. But lets pretend we don't know that.
+First divide the size of your single cycle waveform by the size you'd like to convert to.
+Say we want to convert one of the [original Adventure Kid waveforms](https://github.com/KristofferKarlAxelEkstrand/AKWF-FREE) to something Surge can work with. Adventure Kid waveforms are 600 samples. But let's pretend we don't know that.
 
 The following command will let you know sample lengths for all files in a directory:
 ````sh
 soxi *wav
 ````
-That should give you some output like:
+That should give you some output like this:
 
 ````sh
 Input File     : 'AKWF_0002.wav'
@@ -142,12 +144,12 @@ Bit Rate       : 790k
 Sample Encoding: 16-bit Signed Integer PCM
 ````
 
-We can see now it's 600 samples!  
-If we wanna go larger to 1024 you would make the following calculation:  
+We can see now that it's 600 samples!  
+If we to go larger to 1024, we would make the following calculation:  
 600 / 1024 = 0.5859  
-0.5859 is the number we will want to use as the "speed" multiplier in SoX.
+**0.5859** is the number we will want to use as the "speed" multiplier in SoX.
 
-**NOTE:**
+**NOTE:**  
 In this case we could round off to 0.586 and be fine.
 When going from larger to much smaller sample sizes, you may need to round off MORE to get the expected results, for instance:   
 600 / 64 = 9.375  
@@ -157,24 +159,26 @@ The following command will change the wavetable:
 ````sh
 sox ./"file to convert" ./"new file name" speed 0.5859  
 ````
-Adventure Kid waveforms are 16bit files normalized to 0db. If you are changing the speed of a 16-bit waveform like this it will probably clip in Sox during conversion, it will also likely clip when loaded into Surge. We probably don't want to hard clip so we may as well apply attenuation while we are using SoX since its a simple command. wt-tool.py also offers normalisation so this is at your discretion.
+Adventure Kid waveforms are 16bit files normalized to 0db. If you are changing the speed of a 16-bit waveform like this it will probably clip in Sox during conversion; it will also likely clip when loaded into Surge. We probably don't want to hard clip so we may as well apply attenuation while we are using SoX since its a simple command. wt-tool.py also offers normalisation so this is at your discretion.
+
+The following SoX command will safely attenuate a 16-bit normalized file:
 ````sh
 sox ./"file to convert".wav ./"new file name".wav speed 0.5859 gain -6.4
 ````
-Will safely attenuate a 16-bit normalized file.
 
-REMEMBER:  
-If you are aiming to use wt-tool.py it ONLY works with 16-bit wavs so you may need to convert a 24 or 32 bit file to 16 bit. SoX does this effortlessly as well and will automatically dither. Add the "-b 16" option.
+
+**REMEMBER:**  
+If you are aiming to use wt-tool.py it ONLY works with 16-bit wavs so you may need to convert a 24 or 32 bit file to 16 bit. SoX does this effortlessly as well and will automatically dither. Add the "-b 16" option to the SoX command.
 ````sh
 sox ./"file to convert" -b 16 ./"new file name" speed 0.5859 gain -6.4
 ````
 
 ### Making Sure Waveforms Are In The Same Folder
-Lets take the Waveforms you chose from above and put them in a folder together. Make sure to name them in the order we'd like them to appear, if you want to use a file explorer that will work:
+Let's take the Waveforms you chose from above and put them in a folder together. Make sure to name them in the order you'd like them to appear. If you want to use a file explorer that will work:
 
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/files.gif?raw=true">
 
-If you'd like to use the command line something like this will do:
+If you'd like to use the command line, something like this will do:
 ````sh
 mkdir myWT
 cp ./"your old table name".wav ./myWT/sample01.wav
@@ -184,12 +188,12 @@ cp ./"your other table name".wav ./myWT/sample02.wav
 <a name="wtool"></a>
 ### Using wt-tool.py
 
-Now we can actually use wt-tool!! Assuming you've followed all the instructions so far the command is:
+Now we can actually use wt-tool!! Assuming you've followed all the instructions so far, the command is:
 ````sh
 python3 ~/Scripts/wt-tool.py -a create -d ./myWT/ -f myNewTable.wt
 ````
 This command will string together every wavetable in the folder myWT.
-you should get some output like this:
+You should get some output like this:
 ````sh
 $ python3 ~/Scripts/wt-tool.py -a create -d ./myWT/ -f myNewTable.wt
 Creating 'myNewTable.wt' with 2 tables of length 1024
@@ -199,10 +203,10 @@ Not applying any normalization
 * The -a create options tells wt-tool.py to create a Wavetable.
 * -d ./myWT/ tells wt-tool.py to use wav's in that folder.
 * -f meNewTable.wt tells wt-tool.py to create a table called meNewTable.wt
-* -n half will normalize a 16 bit file so it doesn't [clip in Surge](https://github.com/surge-synthesizer/surge/issues/1078), this is optional, but you'll want to do it if your files contain material louder than -6.0db. (the Adventure Kid waveforms available here are already normalized)
+* -n half will normalize a 16 bit file so it doesn't [clip in Surge](https://github.com/surge-synthesizer/surge/issues/1078). This is optional, but you'll want to do it if your files contain material louder than -6.0db. (the Adventure Kid waveforms available here are already normalized.)
 
 You should now have a working Wavetable!  
-You can drag and drop this Wavetable file onto Surge's Wavetable oscillator or place it in your "User Data Folder"!!!!
+You can drag and drop this Wavetable file onto Surge's Wavetable oscillator or place it in your "User Data Folder".
 
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/myWavetable.gif?raw=true">
 
@@ -211,7 +215,7 @@ You can drag and drop this Wavetable file onto Surge's Wavetable oscillator or p
 <a name="meta"></a>
 ## Using add-surge-metadata.py and normalize-i16-to-i15.py
 
-Say instead of making a wt file with wt-tool file, we'd like to just combine the single cycle waveforms ourselves and tag them as a Wavetable. This would be especially useful if we have 32-bit waveforms because wt-tool.py doesn't work with them.
+Say instead of making a wt file with wt-tool file, you'd like to just combine the single cycle waveforms ourselves and tag them as a Wavetable. This would be especially useful if we have 32-bit waveforms because wt-tool.py doesn't work with them.
 
 If you want you could use a waveform editor like Audacity to combine two wav files into one file:  
 * in this example I am "selecting" a clip by double clicking on it
@@ -220,14 +224,16 @@ If you want you could use a waveform editor like Audacity to combine two wav fil
 
 
 
-Having a visual tool like Audacity is nice but in this case it might be easiest to use SoX from the command line since we are already here. SoX will just keep taking inputs and combine them into one file (named by the last name in the list), using the waveforms from the last example that looks like this:
+Having a visual tool like Audacity is nice, but in this case it might be easiest to use SoX from the command line since we are already here. SoX will just keep taking inputs and combine them into one file (named by the last name in the list).
+
+Assuming we are still using the renamed Adventure Kid waveforms, from the previous "wt-tool" section, you'd use a SoX command like this:  
 ````sh
 sox ./myWT/sample01.wav ./myWT/sample02.wav myWavetable.wav
 ````
 
 <a name="important"></a>
-**IMPORTANT:**
-If we are using a 16-bit wavetable, and it hasn't been reduced in level yet it will probably clip when loaded in Surge. To prevent clipping you can run normalize-i16-to-i15.py to normalize to a safe level. This is the same code found inside wt-tool.py. (if using wt-tool.py just add the option -n half)
+**IMPORTANT:**  
+If we are using a 16-bit wavetable, and it hasn't been attenuated (reduced in level) yet, it will probably clip when loaded in Surge. To prevent clipping you can run normalize-i16-to-i15.py to normalize to a safe level. This is the same code found inside wt-tool.py. (if using wt-tool.py just add the option -n half)
 ````sh
 python3 ~/Scripts/normalize-i16-to-i15.py -n half myWavetable.wav myWavetableNorm.wav
 ````
@@ -241,13 +247,13 @@ python ~/Scripts/add-surge-metadata.py -s "cycle length in samples" -i "file to 
 * the -s option is for the length in samples of the waveforms
 * -i option means add to the file in place.
 
-Using our continuing example that would look like this:
+Using our continuing example, that would look like this:
 
 ````sh
 python3 ~/Scripts/add-surge-metadata.py -s 1024 -i myWavetable.wav
 ````
 
-You should now get output like this, explaining a bit about the Wavetable you created:
+You should now get output like this, which explains a bit about the Wavetable you created:
 ````sh
 ['myWavetable.wav']
 {'samples': '1024', 'out': None, 'inplace': True}
