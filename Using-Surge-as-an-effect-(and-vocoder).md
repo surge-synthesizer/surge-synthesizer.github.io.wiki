@@ -102,7 +102,9 @@ Surge is most often supported as an effect by sending audio from an "audio track
 <a name="basics"></a>
 
 ### 3. Basics of using Surge in compatible software
-Once we have routed some audio to Surge we can go about processing it. If you'd like to use Surge as a Vocoder see [#6 below](#vocoder), if you want to use Surge to process audio
+Once we have routed some audio to Surge we can go about processing it. ( If you'd like to use Surge as a Vocoder see [#6 below](#vocoder).)
+
+If you want to use Surge to process audio as an effect you'll need to
 
 ***
 
