@@ -65,11 +65,11 @@ If you are creating 16-bit WAV wavetables and would like to prevent clipping by 
 
 The Surge Team provides another Python tool for normalizing files, [You can read about using that script here](Creating-Wavetables-For-Surge#meta).
 
-## Creating Tables  
-If you haven't found it yet [here is a full article on creating Wavetables](Creating-Wavetables=For-Surge).
 
-
+## Links For Further Reading
 <a name="links"></a>
+If you haven't found it yet, [here is a WIKI on creating Wavetables](Creating-Wavetables=For-Surge).
+
 SOME LINKS ABOUT WAVETABLES:  
 Simple and short:   
 [http://synthesizeracademy.com/wavetable-synthesis/](http://synthesizeracademy.com/wavetable-synthesis/)
