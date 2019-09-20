@@ -145,7 +145,13 @@ SurgeEffectsBank supports the Vocoder, using channels 1-2 as Carrier, channels 3
 <a name="vocoder"></a>
 
 ### 6. Using Surge as a Vocoder in compatible host
-a lil bit here
+Using Surge as a Vocoder is simple in host's that support it. The synth engine of Surge will act as the "carrier" and audio from another track will act as the "modulator".
+
+Basic instructions:  
+- load Surge as an instrument and insert or record some midi notes.
+- take a vocal sample and route it to the audio inputs of Surge (this will depend on your DAW)
+- select "Vocoder" as an inline effect on your Surge Scene or in one of the master slots.  
+<a img="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/DAWvocoder.gif?raw=true">
 
 
 ***
