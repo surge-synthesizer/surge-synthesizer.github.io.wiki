@@ -8,7 +8,7 @@ The general guidance we provide is:
 There are some exceptions to this rule. 
 
 We have a list of known DAW issues.
-- In Cubase on Windows and Mac, the VST3 pitch bend support is broken; prefer the VST2 for now
+- In Cubase on Windows and Mac, the VST3 pitch bend and other non-note midi controller support is broken; prefer the VST2 for now
 - In Cakewalk for Windows and Tracktion on Windows and Linux, the zoom system is broken; see the notes on Zoom below
 - In Reaper, the VST2 zoom will not shrink the VST2 without introducing scroll bars; prefer the VST3.
 
