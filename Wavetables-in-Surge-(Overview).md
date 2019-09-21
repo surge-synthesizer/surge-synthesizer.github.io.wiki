@@ -75,7 +75,7 @@ Surge still supports the WT format as it always has. The file "wt-tool.py" is a 
 
 WT files support the same cycle lengths as WAV file wavetables and can be 16 or 32 bit. **At this time wt-tool.py can only work with 32-bit files**.
 [If you'd like to learn more about using wt-tool.py click here.](Creating-Wavetables-For-Surge#wtool)
-<a name="wt"></a>
+<a name="oneshot"></a>
 ### One-shot WAV File Loading
 
 Surge can use it's Wavetable oscillator to load one-shot samples, this feature has been in Surge previously but the ability to load WAV files makes it more accessible to the average user.
