@@ -72,15 +72,18 @@ Assuming you have all the necessary command line applications installed, it's ti
 
 **Recommended for this guide:**  
 For the purposes of these tutorials, I'd recommend these commands to download all the files from the command line:  
+
+Create a folder called Scripts in your User folder, and moves to it:
 ````sh
 mkdir ~/Scripts/ && cd ~/Scripts/  
-(this command creates a folder called Scripts in your User folder, and moves to it)
-
+````
+Download the contents of the folder to your current location:  
+````sh
 svn checkout https://github.com/surge-synthesizer/surge/trunk/scripts/wt-tool   
-(download the contents of the folder to your current location.)
-
+````
+Move all of the tools directly into the Scripts folder and remove the wt-tool folder:
+````sh
 cp ./wt-tool/* ./ && sudo rm -r wt-tool  
-(moves all of the tools directly into the Scripts folder and removes the wt-tool folder)
 ````
 
 Now you should be in the ~/Scripts folder with all the scripts downloaded.
