@@ -13,7 +13,7 @@ If you would like to add a wiki you can do so as a pull request to this repo or 
 ## It’s a feature, not a bug!
 
 * [Plugin/OS compatibilities and, alas, incompatibilities](Plugin---OS-compatibilities-and,-alas,-incompatibilities)
-* [High Frequency Distortion in Wavetables?]Why-you-may-get-high-frequency-distortion-from-some-wavetables)
+* [High Frequency Distortion in Wavetables?](Why-you-may-get-high-frequency-distortion-from-some-wavetables)
 
 ## Creating Wavetables for use in Surge
 
