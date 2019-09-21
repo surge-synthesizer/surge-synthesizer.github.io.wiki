@@ -102,9 +102,38 @@ Surge is most often supported as an effect by sending audio from an "audio track
 <a name="basics"></a>
 
 ### 3. Basics of using Surge in compatible software
-Once we have routed some audio to Surge we can go about processing it. ( If you'd like to use Surge as a Vocoder see [#6 below](#vocoder).)
+Once we have routed some audio to Surge we can go about processing it. ( If you'd like to use Surge as a Vocoder see [#6 below](#vocoder), the process is a little different.)
 
-If you want to use Surge to process audio as an effect you'll need to
+If you want to use Surge to process audio as an effect, you can select one of the "Audio Passthru" Init presets from the "Init" presets folder:
+
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/Init.png?raw=true">
+
+***
+
+Lets go through how to get to that from scratch, in case you want a better understanding......  
+Once audio is routed to Surge, you'll need to use the "Audio In" oscillator type. You can choose to take input from the left input, right input or both (stereo).  
+
+
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/audioIn.png?raw=true">  
+
+***
+
+If you'd like to process a stereo signal, make sure you also set Surge to one of it's stereo operating modes.  (L-R or <->, see blue circle in image below)  
+
+Audio passes through Surge just the same way one of it's oscillators would. The "Filter Configuration" gives you a visual representation of where the audio is going. (see image below)
+
+You can process audio with both filters, the Waveshaper, HP filter, the FX section and also FM Routings!
+
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/stereo.png?raw=true">    
+
+***
+
+There is one more setting you need to be aware of and that is the "Polymode" setting. If Surge is set to "Latch" it will act as if it is always receiving a midi note. "Latch" is the mode used in the "Audio Passthru" presets.
+
+This is useful but there are interesting opportunities to explore with the other modes....  
+
+In Poly or Mono modes, Surge will still need to receive a midi note to pass the audio from the "Audio Input" oscillator. You can use this to create all sorts of rhythmic effects. Make sure to try it out!!
+
 
 ***
 
@@ -153,6 +182,8 @@ Basic instructions:
 - load Surge as an instrument and insert or record some midi notes.
 - take a vocal sample and route it to the audio inputs of Surge (this will depend on your DAW)
 - select "Vocoder" as an inline effect on your Surge Scene or in one of the master slots.  
+
+Here is a demo gif, going through the above steps (albeit in a slightly different order):  
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/DAWvocoder.gif?raw=true">
 
 
