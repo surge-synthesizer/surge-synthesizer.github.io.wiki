@@ -82,8 +82,8 @@ Surge is most often supported as an effect by sending audio from an "audio track
 
 &nbsp;
 
-**Ardour / Harrison Mixbus:**
-*unfortunetely Surge LV2 doesn't work as an effect yet, Surge VST2 works really well as an effect in Linux*
+**Ardour / Harrison Mixbus:**  
+*unfortunetely Surge LV2 doesn't work as an effect yet, but Surge VST2 works really well as an effect in Linux*
 - Load Surge on Midi track.
 - Select the "Pinout" button
 - Enable Sidechain by clicking "side chain" button in top right of the pin configuration windows.
