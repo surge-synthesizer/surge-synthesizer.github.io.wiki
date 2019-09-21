@@ -11,8 +11,8 @@
 * [https://www.youtube.com/watch?v=qZ5Q0BuCT_M Surge Digital Synth VST Intro + Walkthrough + Demo] - 1h27m, Benedict Roff-Marsh
 
 == Preset demos ==
-*  [https://www.youtube.com/watch?v=JdRZpDTi5QM&list=PLbROaJP5fdRXMInY1uIXSFCMGc9a9OEYK&index=3&t=0s Free VST - Surge Synth (Windows 64bit .exe)] - preset demos,7m, vstplanet.com
-* [https://www.youtube.com/watch?v=dcI9CZ7sunE surge synthesizer] - preset demos, 9m, UPROAR 24
+*  [https://www.youtube.com/watch?v=JdRZpDTi5QM&list=PLbROaJP5fdRXMInY1uIXSFCMGc9a9OEYK&index=3&t=0s Free VST - Surge Synth (Windows 64bit .exe)] - 7m, vstplanet.com
+* [https://www.youtube.com/watch?v=dcI9CZ7sunE surge synthesizer] - 9m, UPROAR 24
 * [https://www.youtube.com/watch?v=hQ0oJ0G-SJM Surge VST - Modified presets & custom patches] - 11m, roboticrealm
 * [https://www.youtube.com/watch?v=h_XdOc57Cc8 Surge VST - modified presets part II] - 8m, roboticrealm
 * [https://www.youtube.com/watch?v=uetcIvY0fbg 🎼 Surge || Free VST Plugin || Hybrid Synthesiser 🎼] - 6m
