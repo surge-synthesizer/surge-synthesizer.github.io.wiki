@@ -105,7 +105,7 @@ The Surge Team provides another Python tool for normalizing files, [You can read
 
 ## Links For Further Reading
 <a name="links"></a>
-If you haven't found it yet, [here is a WIKI on creating Wavetables](Creating-Wavetables=For-Surge).
+If you haven't found it yet, [here is a WIKI on creating Wavetables](Creating-Wavetables-For-Surge).
 
 SOME LINKS ABOUT WAVETABLES:  
 Simple and short:   
