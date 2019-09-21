@@ -13,6 +13,7 @@ Surge supports WaveTables in Surge WT format or WAV formats. You can place them 
 If you want to go right to CREATING WaveTables, head here:  
 [Creating Wavetables For Surge](Creating-Wavetables-For-Surge)  
 
+<<<<<<< HEAD
 ## Contents
 - [How To Use Wavetable's In Surge](#hoto)
 - [Information About Wavetable Formats](#formats)
@@ -49,6 +50,15 @@ The Window Oscillator also uses Wavetables, but it functions differently.
 <a name="formats"></a>
 ## Information About Wavetable Formats:
 <a name ="wav"></a>
+=======
+## How To Use Wavetable's In Surge.
+1. Select the Wavetable oscillator.
+2. Click on the Wavetable name inside the Oscillator visualization to choose a Wavetable.
+3. "Morph" selects a waveform in the table. This will interpolate or slide between waveforms. 
+4. If you'd like to "snap" to each waveform, right click the "Morph" slider and select "Snap"
+
+
+>>>>>>> 63b681b568320f968d9edb55cbde211a1868b18e
 ### WAV Formats
 
 There has been a large number of formats used by various companies in the past to distribute Wavetables. Thankfully due to the popularity of Serum in the last few years it's become standard practice for Wavetable synths to support WAV files. Metadata encoded in a WAV file gives synths the necessary information employ them properly as a Table. As of Surge 1.6.2, support for various styles of WAV Wavetable metadata has been added.
