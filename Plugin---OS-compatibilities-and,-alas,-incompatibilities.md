@@ -10,7 +10,7 @@ There are some exceptions to this rule.
 We have a list of known DAW issues.
 - In Cubase on Windows and Mac, the VST3 pitch bend and other non-note midi controller support is broken; prefer the VST2 for now. [Subscribe to this issue for updates](https://github.com/surge-synthesizer/surge/issues/1050)
 - In Cakewalk for Windows and Tracktion on Windows and Linux, the zoom system is broken; see the notes on Zoom below
-- In Reaper, the VST2 zoom will not shrink the VST2 without introducing scroll bars; prefer the VST3.
+- In Reaper, the VST2 zoom will not shrink the VST2 without introducing scroll bars; prefer the VST3. [Subscribe to this issue for updates](https://github.com/surge-synthesizer/surge/issues/1178)
 
 The Linux situation is currently more complicated. Depending on your distribution and DAW you may need to try several plugin flavors, and may have deficiencies even in the working version you pick.
 - The VST3 builds on linux and works in Reaper but not currently in Bitwig. No other Linux hosts support VST3.
