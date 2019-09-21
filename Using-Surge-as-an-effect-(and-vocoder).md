@@ -36,7 +36,6 @@ DAWS with known support:
 
 Not-tested/unknown:
 - Cubase/Nuendo
-- Studio One
 
 Tested and not working properly:
 - REAPER
