@@ -49,13 +49,6 @@ The Window Oscillator also uses Wavetables, but it functions differently.
 <a name="formats"></a>
 ## Information About Wavetable Formats:
 <a name ="wav"></a>
-=======
-## How To Use Wavetable's In Surge.
-1. Select the Wavetable oscillator.
-2. Click on the Wavetable name inside the Oscillator visualization to choose a Wavetable.
-3. "Morph" selects a waveform in the table. This will interpolate or slide between waveforms.
-4. If you'd like to "snap" to each waveform, right click the "Morph" slider and select "Snap"
-
 
 ### WAV Formats
 
