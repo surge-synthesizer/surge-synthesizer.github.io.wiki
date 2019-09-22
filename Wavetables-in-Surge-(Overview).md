@@ -31,7 +31,7 @@ If you want to go right to CREATING WaveTables, head here:
 1. Select the Wavetable oscillator.
 2. Click on the Wavetable name inside the Oscillator visualization to choose a Wavetable.
 3. "Morph" selects a waveform in the table. This will interpolate or slide between waveforms.
-4. Alternatively f you'd like to snap to each waveform, right click the "Morph" slider and select "Snap"  
+4. Alternatively if you'd like to snap to each waveform, right click the "Morph" slider and select "Snap"  
 
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/loadWavetable.gif?raw=true">
 
