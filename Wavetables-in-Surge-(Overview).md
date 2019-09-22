@@ -36,7 +36,7 @@ If you want to go right to CREATING WaveTables, head here:
 ### Loading Your Own Wavetables:
 1. Go to the Menu in the bottom right / Data and Patches / Open User Data Folder
 2. Place your Wavetables in this folder and click "Rescan ALL Data Folder" from the same menu
-
+3. You can also use this menu to set your own custom folder location for Wavetables and presets if you wish.
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/userdata.png?raw=true">
 
 ### You can also drag and drop:
