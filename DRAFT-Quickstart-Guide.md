@@ -1,11 +1,10 @@
 # Getting started with Surge.
 
-This page is intended to be a companion to the manual, the goal is to be helpful for beginners and also experienced sound designers coming to Surge for the first time. 
+This page is intended to be a companion to the manual, the goal is to be helpful for beginners and also experienced sound designers coming to Surge for the first time. There will be links to relevant sections of the manual for those wanting to dig deeper.
 
-One of Surge's greatest strength is it's single panel design, almost every important control is always visible and only a mouse click away! The downside of this design style:  
-It can be frightening or a little off-putting for newcomers.
+One of Surge's greatest strength is it's single panel design, almost every important control is always visible and only a mouse click away! This design can unfortunately be a little frightening or off-putting for newcomers.
 
-We will be breaking down the interface into small chunks and only discussing the things you are most likely to want when designing your first sounds. 
+We will be breaking down the interface into small chunks and only discussing the things you are most likely to need when designing your first sounds. 
 
 
 ## Contents
