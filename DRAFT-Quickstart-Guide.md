@@ -73,7 +73,7 @@ The mixer has volume controls and mutes for the three oscillators. It also has t
 The Noise oscillator is the fader with an "N" underneath it.
 
 Lets try something:  
- - Mute Osc 1 and un-mute Noise....    
+ - Mute Osc 1 by clicking it's little "M" and un-mute Noise.... like in the image below.     
  - Now head back to the Amp EG section and try a shape resembling the pluck example mentioned previously.  
  - You should be able to get some basic drum synth sounds happening.  
 
@@ -116,12 +116,12 @@ It's certainly possible to create a whole song with just these sections. In fact
 
 Here is a track created with Surge using the Classic oscillator, the mixer and different Amp EG settings for every sound. This song was made in REAPER. It takes advantage of some of REPER's built in effects for tonal sculpting but it's mostly just Surge, no reverb or delay was used:
 
-Your browser may or may not play this file, right click and download as:   
+Your browser may or may not play this file, right click and "Save Link As":   
 [The Emu - OSCmixerAmp.ogg](https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/The%20Emu-OSCmixerAmp.ogg?raw=true)  
 
-It's hard to create a decent kick drum sound with only the classic oscillator, so a fair amount of low end is being boosted on that sound using EQ to create a satisfying low end. You can look at exactly how every sound was made using this REAPER session file (REAPER's demo is fully functional and is available on Mac, Linux and Windows)  
+It's hard to create a decent kick drum sound with only the classic oscillator, so a fair amount of low end is being boosted on that sound using EQ. You can look at exactly how every sound was made using this REAPER session file (REAPER's demo is fully functional and is available on Mac, Linux and Windows)  
 
-Right click and save as a .RPP file:    
+Right click and "Save Link As" an RPP file:    
 [The Emu-OSCmixerAmp](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/Quickstart/The%20Emu-OSCmixerAmp.RPP)
 
 
