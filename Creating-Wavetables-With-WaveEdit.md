@@ -1,6 +1,13 @@
 <a name="waveedit"></a>
 # Creating Surge Wavetables with WaveEdit
 
+PREVIOUSLY IN THIS SERIES: [Creating Wavetables For Surge](Creating-Wavetables-For-Surge)
+
+
+***
+
+
+
 WaveEdit is an open-source tool offered by Synthesis Technology, it was created to make Wavetables for their hardware synths, but can also create Wavetables for Surge:  
 ### ------> [WaveEdit downloads](http://synthtech.com/waveedit/) <------
 

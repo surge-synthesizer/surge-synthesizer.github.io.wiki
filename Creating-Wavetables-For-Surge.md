@@ -1,4 +1,10 @@
 # Creating Wavetables For Surge
+
+PREVIOUSLY IN THIS SERIES: [Wavetables In Surge (Overview)]("Wavetables-in-Surge-(Overview).md")  
+NEXT IN THIS SERIES: [Creating Wavetables With WaveEdit](Creating-Wavetables-With-WaveEdit)
+
+***
+
 There are many ways to create Wavetables for Surge. This Wiki will outline some free and open source solutions, and link to information about some closed source options as well.
 
 The Surge team provides a number of tools to aid in creating Wavetables, written by contributor @baconpaul:
