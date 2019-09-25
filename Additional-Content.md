@@ -40,7 +40,7 @@ These are Wavetables made by [The Emu](https://the-emu-emu.tumblr.com/) in Serum
 The smaller versions will alias a fair amount at lower pitches so download these larger versions if you'd like to eliminate all harmonic aliasing.
 
 Unzip and place Emu-tables-2048 in your "User Data Folder":  
-[Emu-tables-2048.zip](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/Additional%20Content/Emu-tables-2048.zip)
+[Emu-tables-2048.zip](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/Additional%20Content/Emu-VSCO-2048.zip)
 
 
 ## Content at KVR
