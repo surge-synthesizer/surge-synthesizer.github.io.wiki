@@ -82,7 +82,7 @@ Surge is most often supported as an effect by sending audio from an "audio track
 &nbsp;
 
 **Ardour / Harrison Mixbus:**  
-*unfortunetely Surge LV2 doesn't work as an effect yet, but Surge VST2 works really well as an effect in Linux*
+*Surge LV2 and VST both work as an audio effect on Ardour/Mixbus. LV2 is currenty only available in Linux*
 - Load Surge on Midi track.
 - Select the "Pinout" button
 - Enable Sidechain by clicking "side chain" button in top right of the pin configuration windows.
@@ -240,6 +240,8 @@ The are example session/project files for various DAWs:
 **VOCODER:**
 
 [Surge VST2 as a Vocoder in Ardour](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/SurgeAsEffect/surgeArdourVocoder.zip)  
+
+[Surge LV2 as a Vocoder in Ardour](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/SurgeAsEffect/surgeArdourVocoderLV2.zip)  
 
 [SurgeEffectsBank as Vocoder in Logic X](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/SurgeAsEffect/logicpro_sidechain.zip)
 
