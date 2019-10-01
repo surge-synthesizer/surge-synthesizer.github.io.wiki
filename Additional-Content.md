@@ -42,6 +42,9 @@ The smaller versions will alias a fair amount at lower pitches so download these
 Unzip and place Emu-tables-2048 in your "User Data Folder":  
 [Emu-tables-2048.zip](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/Additional%20Content/Emu-VSCO-2048.zip)
 
+## Patches from Psiome Send
+
+Psiome Send (aesound@i.ua) shared his composition [Space explorers](https://www.youtube.com/watch?v=6BuNrfFcQ2Q&feature=youtu.be) which was created entirely with Surge. Additionaly he and chose to share [the patches used to create the composition](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/Additional%20Content/Psiome%20Send%20Sound.rar) with the rest of the community.
 
 ## Content at KVR
 
