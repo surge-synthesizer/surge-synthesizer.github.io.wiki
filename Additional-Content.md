@@ -1,4 +1,4 @@
-Surge has some additional content deemed either too large, or unnecessary for the main installer.  You can download that content here.
+Surge has some additional content which is large, provided by users, and generally expanding.  You can download that content here. If you have a set of patches that you would like to share, please drop us a note in the "presets-wavetables" channel in our slack, or open an issue in this repository, and we can have your content available on this page.
 
 To make the content active in Surge, put it into your user data folder, which you an open from surge through
 "Menu / Data and Patches / Open User Data Folder". Once the content is in a subdirectory of your data folder, either restart a surge instance or rescan the data folder with "Menu / Data and Patches / Rescan all Data Folders".
@@ -45,6 +45,10 @@ Unzip and place Emu-tables-2048 in your "User Data Folder":
 ## Patches from Psiome Send
 
 Psiome Send (aesound@i.ua) shared his composition [Space explorers](https://www.youtube.com/watch?v=6BuNrfFcQ2Q&feature=youtu.be) which was created entirely with Surge. Additionaly he and chose to share [the patches used to create the composition](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/Additional%20Content/Psiome%20Send%20Sound.rar) with the rest of the community.
+
+He then used the AJ Young BassTables to create a [set of patches he used to create an upcoming album](https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Additional%20Content/Psiome-Album.7z) which he also chose to share.
+
+Thanks to Psiome Sound for choosing to share these great patches with us! 
 
 ## Content at KVR
 
