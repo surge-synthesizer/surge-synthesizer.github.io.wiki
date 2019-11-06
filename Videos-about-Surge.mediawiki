@@ -10,6 +10,7 @@
 * [https://www.youtube.com/watch?v=ryOhX7xFZ8g Surge: A Powerful Open Source Wavetable / FM Synth - YouTube] - 51m, DjangoZa
 * [https://www.youtube.com/watch?v=qZ5Q0BuCT_M Surge Digital Synth VST Intro + Walkthrough + Demo] - 1h27m, Benedict Roff-Marsh
 * [https://www.youtube.com/watch?v=qDdrZ-rbQo8 Surge psytrance sounds - FM] - 19m, Richard Cooper
+* [https://www.youtube.com/watch?v=JMVbpsBylJs&feature=youtu.be&fbclid=IwAR1cv0qZxTFJEZQRIpBcYz8H5JIDrjhJVgia0Jr14RCWVDrdbgHsBVPFy08 Full Walk Through of Surge (Top 5 Free Synths Series, 2/5)] - 15m, Andrew Owsley
 
 == Preset demos ==
 *  [https://www.youtube.com/watch?v=JdRZpDTi5QM&list=PLbROaJP5fdRXMInY1uIXSFCMGc9a9OEYK&index=3&t=0s Free VST - Surge Synth (Windows 64bit .exe)] - 7m, vstplanet.com
