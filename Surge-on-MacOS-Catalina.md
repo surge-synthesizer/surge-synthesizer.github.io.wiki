@@ -1,4 +1,4 @@
-This document is current as of Nov 26 2019
+As of 1.6.4.1 Surge works and installs correctly on macOS Catalina.
 
 Surge 1.6.4 works on MacOS Catalina, **but the released Surge Installer will not correctly install the synth assets.** This means if you download and run the numbered installer, you will get a surge which immediately pops error dialogs saying it is mis-installed. 
 
