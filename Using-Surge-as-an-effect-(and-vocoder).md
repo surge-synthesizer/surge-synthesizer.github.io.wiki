@@ -98,8 +98,6 @@ Surge is most often supported as an effect by sending audio from an "audio track
 
 &nbsp;
 
-***
-
 **REAPER:**  
 *As of Reaper 6.02 and Surge 1.6.5, the VST3 version of Surge can be used properly as an audio effect*  
 
