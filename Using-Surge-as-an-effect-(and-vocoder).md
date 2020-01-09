@@ -100,15 +100,14 @@ Surge is most often supported as an effect by sending audio from an "audio track
 
 ***
 
-&nbsp;
-
-***
-
 **REAPER:**  
 *As of Reaper 6.02 and Surge 1.6.5, the VST3 version of Surge can be used properly as an audio effect*  
+
 To use Surge as an insert effect, simply drop the VST3 version on the track you'd like to process and follow along with the next section of the guide!  
 
-*Note: There is an unresolved bug with REAPER and Surge where ONLY ONE format of Surge AU, VST or VST3 can be loaded into a project at once. If you'd like to use Surge as an audio effect in REAPER make sure to only load VST3 versions of Surge in your projects.
+*Note: There is an unresolved bug with REAPER and Surge where ONLY ONE format of Surge can be loaded into a project at once. Pick a format (AU, VST or VST3) and only use that version. If you'd like to use Surge as an audio effect in REAPER make sure to only load VST3 versions of Surge in your projects.  
+
+If the VST3 version of Surge loads as a white empty window, You may need to remove VST or AU versions from your project and restart REAPER.
 
 
 <a name="basics"></a>
