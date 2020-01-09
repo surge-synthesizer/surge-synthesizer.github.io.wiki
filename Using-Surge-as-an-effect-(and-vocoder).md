@@ -109,6 +109,8 @@ If the VST3 version of Surge loads as a white empty window, You may need to remo
 
 &nbsp;
 
+***
+
 <a name="basics"></a>
 
 ### 3. Basics of using Surge in compatible software
