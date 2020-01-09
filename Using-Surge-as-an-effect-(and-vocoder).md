@@ -107,6 +107,7 @@ To use Surge as an insert effect, simply drop the VST3 version on the track you'
 
 If the VST3 version of Surge loads as a white empty window, You may need to remove VST or AU versions from your project and restart REAPER.
 
+&nbsp;
 
 <a name="basics"></a>
 
