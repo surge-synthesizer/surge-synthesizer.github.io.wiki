@@ -50,6 +50,10 @@ He then used the AJ Young BassTables to create a [set of patches he used to crea
 
 Thanks to Psiome Sound for choosing to share these great patches with us! 
 
+## Content coming in 1.7 you can download today
+
+Dan Maurer expanded his patch set with a set of Wave motion patches. These are in our nightly and will be in 1.7, but you can [download them for surge 1.6.6 now!](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/Additional%20Content/Dan_Maurer_Wave_Motion.zip)
+
 ## Content at KVR
 
 At the [Surge KVR page](https://www.kvraudio.com/product/surge-by-vember-audio/details) there are a collection of user provided
