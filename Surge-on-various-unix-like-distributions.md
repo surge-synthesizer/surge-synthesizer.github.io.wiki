@@ -6,7 +6,8 @@ Surge is also available in a few other ways, though, maintained by volunteers as
 
 ## Surge in KXStudio
 
-@falkTX packages up surge as one of the synthesizers in KXStudio.
+@falkTX packages up surge as one of the synthesizers in KXStudio. You can find out all about the KX distribution
+at https://kx.studio
 
 ## Surge on FreeBSD
 
