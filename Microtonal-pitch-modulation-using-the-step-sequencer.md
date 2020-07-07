@@ -23,4 +23,26 @@ With Oscillator Pitch modulation using the Step Sequencers, it is possible to ro
 <br>
 
 ### Making Step Sequencer Modulation Assignments for Microtonal Sequencing
-Since the processes for routing Step Sequencer modulation-sources to either Scene Pitch or Oscillator Pitch are functionally identical, in this brief overview, we’ll focus on assigning Step Sequencers to Oscillator Pitch for microtonal pitch sequencing:
+Since the processes for routing Step Sequencer modulation-sources to either **Scene Pitch** or **Oscillator Pitch** are functionally identical, in this brief overview, we’ll focus on assigning Step Sequencers to Oscillator Pitch for microtonal pitch sequencing:
+
+1. Load a Scala **SCL** microtuning table file to use with the Step Sequencer, as outlined in the [Microtonal Tuning section of the user manual](https://surge-synthesizer.github.io/manual/#microtonal-tuning). For this example, we’ll use 15-tone-equal-temperament, which is available in the factory data tuning-library as ED2-15 (Equal division of harmonic 2 into 15 parts).
+
+2. Right-Click on the **Oscillator Pitch** slider, and check **Extend Range** in the context menu. Doing this enables pitch sequencing with SCL microtonal tuning tables of arbitrary size.
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/MicrotonalStepSequencing/extend_range.png">
+
+<br>
+<br>
+
+3. Assign a SEQ modulation-source to the Oscillator Pitch. For more info on assigning modulation sources to target, read [this section in the manual](https://surge-synthesizer.github.io/manual/#routing).
+In the **Modulation Routing Section**, add a **SEQ** to a modulation slot, click on it, which turns its button green, placing it in modulation-routing mode.
+Next, drag the **Oscillator Pitch** slider to the right, then right-click on the slider and type-in a value of 15, which sets the **Edit SEQ → Pitch +/- Keys** range to the size of our loaded SCL microtuning table file.
+Here, it is also possible to type-in a range of 30 - two times the loaded SCL scale size - for creating microtonal pitch-sequences over a range of two octaves, which we’ll cover in more detail below.
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/MicrotonalStepSequencing/typein.png">
+
+<br>
+<br>
+
+4. With these settings configured, the Surge Step Sequencers become ‘**SCL-aware**’, and now we are ready to create our microtonal Step Sequencer patterns.
+In the **Step Sequencer Editor**, place the mouse cursor over one of the 16 steps, hold **Shift**, then drag up or down to create a pitch-quantized step over the range of 1-octave.
+Here, one will notice that a popup appears, showing the pitch-quantized adjustments as they snap to degrees of the loaded SCL file when one drags the mouse up and down.
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/MicrotonalStepSequencing/steps_one_octave.png">
