@@ -5,7 +5,7 @@ In addition to the standard Step Sequencer functions outlined [in the manual](ht
 <br>
 
 ### Modulating Scene Pitch vs. Oscillator Pitch
-An initial consideration in configuring Step Sequencers for microtonal sequencing, is that there are actually two possible Pitch Modulation targets to assign Step Sequencer modulation-sources to:
+An initial consideration in configuring Step Sequencers for microtonal sequencing is that there are actually two possible Pitch Modulation targets to which Step Sequencer modulation-sources may be assigned:
 
 #### Scene Pitch
 Modulating Scene Pitch with one, or multiple, Step Sequencers is useful where one wants all three oscillators in a Scene to track the pitch in unison. With Scene Pitch modulation using more than one Step Sequencer, all of the modulation sources are summed to a single voice. Polyphonic input from a MIDI controller is still possible, but each voice contains the sum of all running Step Sequencers assigned to Scene Pitch.
