@@ -11,7 +11,7 @@ As @kurasu said of the issue:
 >
 > What that oscillator is doing is essentially simulating a variable-rate D/A converter running at the rate of the original wavetable. The convolute method is generating a band-limited impulse with a sub-sample time localization precision, which is then integrated to provide the stepped function.
 >
-> This means that it basically doesn't produce any inharmonic aliasing (which make stuff sound messy). But it does produce harmonic aliasing, ie the waveform spectrum will continue indefinitely as opposed to other interpolation methods. It's similar to very early pre-interpolation samplers that had a dedicated D/A converter per-voice (and analog filters) instead. But yeah, its not the right choice if you want a triangle wave without any additional overtones.
+> This means that it basically doesn't produce any inharmonic aliasing (which make stuff sound messy). But it does produce harmonic aliasing, ie the waveform spectrum will continue indefinitely as opposed to other interpolation methods. It's similar to very early pre-interpolation samplers that had a dedicated D/A converter per-voice (and analog filters) instead. But yeah, it's not the right choice if you want a triangle wave without any additional overtones.
 
 So these overtones are a fundamental part of Surge's sound. But with small-sample-size waveforms and low frequencies the noise becomes overwhelming.
 
