@@ -48,8 +48,8 @@ In the **Modulation Routing Section**, add a **SEQ** to a modulation slot, click
 <br>
 
 5. It is also possible to draw straight-lines across multiple steps in the **Step Sequencer Editor** and quantize their pitches to degrees of the loaded SCL microtuning table file, using the **Right-Mouse-Button** in combination with the **Shift+Drag** and **Alt+Shift+Drag** mouse-modifiers.
-![](https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/MicrotonalStepSequencing/Draw_Lines_SEQ_Steps_1.png)
-![](https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/MicrotonalStepSequencing/Draw_Lines_SEQ_Steps_2.png)
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/MicrotonalStepSequencing/Draw_Lines_SEQ_Steps_1.png">
+<img src="(https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/MicrotonalStepSequencing/Draw_Lines_SEQ_Steps_2.png">
 <br>
 <br>
 
