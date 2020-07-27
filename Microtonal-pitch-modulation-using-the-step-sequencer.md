@@ -65,9 +65,12 @@ Use the below keyboard modifiers to create sequencer steps that are quantized to
 <br>
 Use the **Alt+Shift+Drag** and **Alt+Shift+Right-Mouse-Button+Drag** mouse-modifiers when setting the pitch-range to twice the SCL size, as detailed in step-3 above. Doing this effectively doubles the number of vertical steps in the sequencer-editor.
 
+<br>
+
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/MicrotonalStepSequencing/steps_two_octaves.png">
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/MicrotonalStepSequencing/steps_two_octaves_popups.png">
 
+<br>
 <br>
 
 **Note**: Without any keyboard-modifiers, the pitch is not quantized to the loaded SCL file and essentially functions as a stepped modulation-source similar to an LFO.
