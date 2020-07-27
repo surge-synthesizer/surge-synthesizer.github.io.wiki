@@ -38,6 +38,9 @@ Since the processes for routing Step Sequencer modulation-sources to either **Sc
 <br>
 
 In the **Modulation Routing Section**, add a **SEQ** to a modulation slot, click on it, which turns its button green, placing it in modulation-routing mode. Next, drag the **Oscillator Pitch** slider to the right, then right-click on the slider and type-in a value of 15, which sets the **Edit SEQ → Pitch +/- Keys** range to the size of our loaded SCL microtuning table file. Here, it is also possible to type-in a range of 30 (in this case, twice the loaded SCL scale size) for creating microtonal pitch-sequences over a range of two times the **repetition interval** (the interval at which any scale repeats across the range), which we’ll cover in more detail below.
+
+<br>
+
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/MicrotonalStepSequencing/typein.png">
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/MicrotonalStepSequencing/assign.png">
 
