@@ -59,7 +59,7 @@ In the **Modulation Routing Section**, add a **SEQ** to a modulation slot, click
 <br>
 <br>
 
-### Step Sequencers Mouse Modifiers Reference
+### Step Sequencer Mouse Modifiers Reference
 
 Use the below keyboard modifiers to create sequencer steps that are quantized to the pitch of the loaded SCL microtuning table file:
 <br>
