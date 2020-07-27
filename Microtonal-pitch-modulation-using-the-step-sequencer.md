@@ -62,7 +62,9 @@ Use the below keyboard modifiers to create sequencer steps that are quantized to
 * **Shift+Right-Mouse-Button+Drag** for drawing straight-lines across multiple steps in the sequencer-editor that quantize to scale degrees spanning a range of one repetition interval.
 * **Alt+Shift+Right-Mouse-Button+Drag** for drawing straight-lines across multiple steps in the sequencer-editor that quantize to scale degrees spanning a range of twice the repetition interval.
 * **Double-Click** to clear individual sequencer steps, or Ctrl+Drag across a range of steps to clear them.
+
 <br>
+
 Use the **Alt+Shift+Drag** and **Alt+Shift+Right-Mouse-Button+Drag** mouse-modifiers when setting the pitch-range to twice the SCL size, as detailed in step-3 above. Doing this effectively doubles the number of vertical steps in the sequencer-editor.
 
 <br>
