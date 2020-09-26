@@ -288,8 +288,8 @@ Here is a preset using all the filters and the Waveshaper as an example:
 
 Try making a song again with just the what we've learned so far. With filters, filter envelopes and the Waveshaper added to the mix there is huuuuuge variety of sounds possible that wasn't before!
 
-Here is a track I made in REAPER with just the what we've covered so far:
-[Right click to download the project file]("https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/filter song.rpp?raw=true">  )
+Here is a track I made in REAPER with just the what we've covered so far:  
+[Right click and save to download the project file]("https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/filtersong.rpp?raw=true">  )
 
 
 <a name="mod"></a>
