@@ -10,6 +10,7 @@
 * [https://www.youtube.com/watch?v=ryOhX7xFZ8g Surge: A Powerful Open Source Wavetable / FM Synth - YouTube] - 51m, DjangoZa
 * [https://www.youtube.com/watch?v=qZ5Q0BuCT_M Surge Digital Synth VST Intro + Walkthrough + Demo] - 1h27m, Benedict Roff-Marsh
 * [https://www.youtube.com/watch?v=qDdrZ-rbQo8 Surge psytrance sounds - FM] - 19m, Richard Cooper
+* [https://www.youtube.com/watch?v=JMVbpsBylJs&feature=youtu.be&fbclid=IwAR1cv0qZxTFJEZQRIpBcYz8H5JIDrjhJVgia0Jr14RCWVDrdbgHsBVPFy08 Full Walk Through of Surge (Top 5 Free Synths Series, 2/5)] - 15m, Andrew Owsley
 
 == Preset demos ==
 *  [https://www.youtube.com/watch?v=JdRZpDTi5QM&list=PLbROaJP5fdRXMInY1uIXSFCMGc9a9OEYK&index=3&t=0s Free VST - Surge Synth (Windows 64bit .exe)] - 7m, vstplanet.com
@@ -20,5 +21,5 @@
 * [https://www.youtube.com/watch?v=iyTLPlLzOGc Vember Audio Surge Residue Soundset] - 3m, Gokosoul Records
 * [https://www.youtube.com/watch?v=hT1FO7cmRUE rockn_out_with_surge-osc_122] - 4m, all sounds and effects provided by 25 instances of Surge Synthesizer
 * [https://www.youtube.com/watch?v=7mxZOCespLg Surge VFX Patch - YouTube] - 12m, older Surge!
-
 * [https://www.youtube.com/watch?v=eJTnVFjVoZE EDM - Pretty Hearts] - song made with Surge
+* [https://www.youtube.com/watch?v=qx7GD23TYzI Surge Synthesizer] - Surge running in Ardour on Ubuntu Studio

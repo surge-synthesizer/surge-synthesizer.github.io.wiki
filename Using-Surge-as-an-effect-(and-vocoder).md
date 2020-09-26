@@ -32,13 +32,14 @@ DAWS with known support:
 - Ableton Live
 - Logic X
 - Ardour / Harrison Mixbus
+- REAPER (with VST3)
+- Cubase Pro (with VST3)
 - Any DAW which supports "Metaplugin" by DDMF
 
 Not-tested/unknown:
 - Cubase/Nuendo
 
 Tested and not working properly:
-- REAPER
 - FL Studio
 - Studio One
 - Cakewalk
@@ -82,7 +83,7 @@ Surge is most often supported as an effect by sending audio from an "audio track
 &nbsp;
 
 **Ardour / Harrison Mixbus:**  
-*unfortunetely Surge LV2 doesn't work as an effect yet, but Surge VST2 works really well as an effect in Linux*
+*Surge LV2 and VST both work as an audio effect on Ardour/Mixbus. LV2 is currenty only available in Linux*
 - Load Surge on Midi track.
 - Select the "Pinout" button
 - Enable Sidechain by clicking "side chain" button in top right of the pin configuration windows.
@@ -93,7 +94,18 @@ Surge is most often supported as an effect by sending audio from an "audio track
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/FXardourPinout.png?raw=true">
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/FXardourPinconfig.png?raw=true">
 
-**NOTE:** Ardour / Mixbus is a rare case that supports loading Surge as an "inline/insert" effect directly on an "audio" track. If you wish you can use Surge in latch mode (described in the next section) directly on an audio track. You may also route an external midi side chain using "Add Sidechain Input-> Midi" in the Pin Configuration windows.
+**NOTE:** Ardour / Mixbus supports loading Surge as an "inline/insert" effect directly on an "audio" track. If you wish you can use Surge in latch mode (described in the next section) directly on an audio track. You may also route an external midi side chain using "Add Sidechain Input-> Midi" in the Pin Configuration windows.
+
+&nbsp;
+
+**REAPER:**  
+*As of Reaper 6.02 and Surge 1.6.5, the VST3 version of Surge can be used properly as an audio effect*  
+
+To use Surge as an insert effect, simply drop the VST3 version on the track you'd like to process and follow along with the next section of the guide!  
+
+*Note: There is an unresolved bug with REAPER and Surge where ONLY ONE format of Surge can be loaded into a project at once. Pick a format (AU, VST or VST3) and only use that version. If you'd like to use Surge as an audio effect in REAPER make sure to only load VST3 versions of Surge in your projects.  
+
+If the VST3 version of Surge loads as a white empty window, You may need to remove VST or AU versions from your project and restart REAPER.
 
 &nbsp;
 
@@ -240,6 +252,8 @@ The are example session/project files for various DAWs:
 **VOCODER:**
 
 [Surge VST2 as a Vocoder in Ardour](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/SurgeAsEffect/surgeArdourVocoder.zip)  
+
+[Surge LV2 as a Vocoder in Ardour](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/SurgeAsEffect/surgeArdourVocoderLV2.zip)  
 
 [SurgeEffectsBank as Vocoder in Logic X](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/SurgeAsEffect/logicpro_sidechain.zip)
 
