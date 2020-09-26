@@ -128,7 +128,169 @@ Right click and "Save Link As" an RPP file:
 <a name="filter"></a>
 ## 02 The Filter Section  
 
-MORE SECTIONS IN THE WORKS
+Surge has two separate filters and many different modes that those filters can run in. It also has a dedicated filter envelope.
+
+Many of the filters are capable of self resonating and high resonance settings, which means the filter can even be used as an oscillator!
+
+In this section we will break down the basics of setting up a the filters and some fun and easy ways you can use them.
+
+**Some notes on the filter getting started**  
+In the original version of Surge, the filter section looked like this:  
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/oldFilter.png?raw=true">  
+
+Moving forward to future versions the filter now has a drop down menu like this.....  
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/newFilter.gif?raw=true">  
+
+Where you can select a filter type by name from dropdown menu OR use the mouse wheel or click and drag on the filter image.  
+
+Most of the filter types have a small number beside them, you can click on the number to select different variations on the filter. I'm not going to cover that in this guide. The excellent and frequently updated Surge Manual has a [section which explains all the types of filters and their variations.](https://surge-synthesizer.github.io/manual/#filter-algorithms)
+
+**For Beginners:**
+
+Here is a really basic description of filter parameters and types:
+
+Cutoff: the center point where the filter operates.  
+
+Resonance: the sharpness of the filter at the Cutoff.  
+
+Low Pass Filter: Everything above the cutoff is filtered so the filter "passes" the low end.  
+
+High Pass Filter: Everything below the cutoff is filtered so the filter "passes" the high end.
+
+Bandpass: High and low pass filters around the cutoff. Everything BUT the frequency around the cutoff is filtered.  
+
+Notch: the opposite of a bandpass only the frequencies around the cutoff are filtered.  
+
+12db,24db: This is used to describe the slope at which the filter cuts out frequencies above or below the cutoff.  
+
+
+
+**Going over the filter controls:**  
+To follow along, open up your DAW of choice, put Surge on a track and load the template preset: Init Saw  
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/loadUp.gif?raw=true">  
+
+Most of the important controls for the filter are located in this section in the middle of the synth. For this section of the guide we'll be sticking mostly to this small area:  
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/filterSection.png?raw=true">    
+
+
+
+**Turn on a Filter and use the Filter EG**  
+By default both filters are OFF, represented visually by the horizontal line.  
+
+Lets start really simple by engaging the Lowpass 24 filter on Filter 2, without changing any filter settings, try playing or programming some notes and notice how with this setting, the default Saw preset has become very gentle and soft sounding. A lot of the high frequency is gone.  
+
+The first thing we should try is turning on a bit of the filter envelope for Filter 2, this will apply the filter EG (envelope generator) to the filter:   
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/filterEG.png?raw=true">   
+
+**For Beginners:**  
+Try playing some notes how notice how much more interesting this sound has become. A Saw wave has many harmonics, and using a filter to take some of them away is called "subtractive synthesis".  
+
+Try just turning up the A (attack) control on the Filter EG (just a bit). Notice how having a different setting for the filter and amp EG's like this suddenly some sounds almost like a brass instrument?  
+
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/brassEG.png?raw=true">  
+
+Before moving on, try spending some time experimenting with different settings for the Filter EG and Amp EG and see what different sounds you can come up with. With just a simple Saw wave a filter and an envelope there is a whole world of sounds available.  
+
+**Filter Keytracking:**
+turn off the Filter EG on filter 2 and double click the filter cutoff to set it back to it's default value. Try playing some very high notes.....
+
+Notice if you go high enough, you don't even hear anything anymore! There is a simple way in Surge to set our filter to be relative to the key we are playing on the keyboard.
+If we have our filter cutoff set to it's default value and we turn this setting here to 100% the cutoff of the filter will be set to the same note as the oscillator!
+
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/filterKey.png?raw=true">  
+
+
+**Using the filter as an Oscillator:**  
+
+Now that we have a way of controlling the filter cutoff with the keyboard we can use the filter itself as an oscillator. Turn up the resonance on Filter 2 all the way.
+
+The sound should be a lot louder, and should also have a roundness to it that it didn't have before. That is the filter resonating.  
+
+Go over to the Mixer and turn Osc 1 way down (not all the way, but very low) Now we are pretty much JUST hearing the filter resonate. It's should sound like a sine wave!
+
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/sineSynth.png?raw=true">  
+
+**Beginners:**  
+Surge has a ton of potentially confusing controls but with just the "Classic" Oscillator, the AMP EG, the mixer and the filter settings we have covered so far, many many classic synth sounds are possible. Indeed, lots of old school analog synths didn't have many more settings than these available.
+
+Make sure to spend some time digging into these parameters and seeing what you can come up with.
+
+**The Filter Crossfader**
+
+Above the Filter EG is a slider that goes between F1 and F2 this is a filter crossfader... it's a bit of unique feature in Surge that can be used in some cool ways!
+
+ Turn up Osc 1 again and try moving the crossfader around while notes are playing.
+Since Filter 1 is OFF we are basically using the crossfader as a blend knob between a Saw wave (Osc 1 with no filter) and a Sine wave (resonating filter).
+
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/fadeFilter.gif?raw=true">  
+
+**Making drum sounds:**  
+
+Lets use what we've done so far in this section to create some drum sounds!!!
+
+Keep the settings we have from the last example but put the crossfader for the filter back in the middle by double clicking. Go over to the mixer: mute Osc 1 and enable the Noise oscillator.
+
+At this point, you could turn up the R (release) setting on the Amp EG and you'll have an interesting ghostly sound. If you want to try that feel free. Double click the R slider in the Amp EG to return to it's default once you are ready to move on.  
+
+Go to the Filter EG and turn up the F2 slider again try playing or programming some low notes on your keyboard (between C0 and C2), suddenly we have something that is starting to resemble a pitched kick drum sound!
+
+This is because the Filter EG is rapidly changing the pitch of the filter, this simulates what happens when a drum is struck (a sudden change in tension on the drum head)
+
+By tweaking the Amp and Filter EG's without straying too far from these settings we can come up with tons  of different drum sounds from Snares too Kicks and Toms
+
+Many times you may want your drums sounds to ignore the pitch input and always play with the same pitch. Try experimenting with disabling the keytracking and manually adjusting the cutoff of the filter.
+
+Here are some settings for some different sounds:  
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/808ish.png?raw=true">  
+808ish pitched kick drum: make sure to play low notes or it won't sound like a kick at all.
+
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/snareish.png?raw=true">  
+Snareish sounds: notice the Filter crossfader is slightly towards F1 to let some noise through. The cutoff of filter 2 is around 200hz which is typical for snare drum resonance.
+
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/aggroKick.png?raw=true">  
+Mildly aggressive dance kick: Keytracking is off and the filter cutoff is set too 70hz.  
+
+
+**Filter FX**  
+Some of the filters in Surge function more like effects, I'm talking about the Comb filter, and Sample & Hold modes. To summarize the normal usage of these filters, the Comb filter can be used in physical modeling and for phaser/flanger/chorus type effects,  the Sample & Hold filter can be used to simulate aliasing and low sample rates.
+
+These filter types might be too much to handle when starting out with Surge, as they are pretty strange.
+
+With these modes it can be fun to set one filter to something simple like Lowpass 24 and the other to Sample & Hold or Comb filter and use the filter crossfader as a dry wet knob between the strange sound on one side and a more normal sound on the other.
+
+Here is a strange example that has an almost voice sounding quality to it using the Sample & Hold and Lowpass 24 filters.
+
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/voicey.png?raw=true">   
+
+[right click here and save as for preset]("https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/Voicey.fxp?raw=true">  )
+
+
+**Other things you should know:**
+
+This is the waveshaper:  
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/waveshaper.png?raw=true">    
+
+Not really part of the filter, but it's in the section with the filter so it's hard to ignore. The Waveshaper can be used to distort your sounds and can be really useful.
+
+It's also easy to completely mess up sounds with the Waveshaper. It can destroy the subtlety of other features of the synth really quickly if you overdo it; I'd recommend going with the soft mode and low values to start.
+
+Beside the Waveshaper is a dedicated high pass filter:   
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/highpass.png?raw=true">   
+
+It's nice to have if you want to quickly control the low end of a sound with giving up one of your other filter slots to a highpass filter.
+
+When designing sounds I commonly use one filter as keytracked filter and one filter without keytracking as more of a way to generally shaper the sound. The HP filter is a way to finally control the low end.
+
+Here is a preset using all the filters and the Waveshaper as an example:  
+[right click here and save as for preset]("https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/WrowWrow.fxp?raw=true">  )
+
+ **Something fun to try:**
+
+Try making a song again with just the what we've learned so far. With filters, filter envelopes and the Waveshaper added to the mix there is huuuuuge variety of sounds possible that wasn't before!
+
+Here is a track I made in REAPER with just the what we've covered so far:
+[Right click to download the project file]("https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/filter song.rpp?raw=true">  )
+
 
 <a name="mod"></a>
 ## 03 Modulation, LFO, SLFO  
