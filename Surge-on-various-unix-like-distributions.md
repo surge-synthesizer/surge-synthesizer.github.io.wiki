@@ -9,6 +9,21 @@ Surge is also available in a few other ways, though, maintained by volunteers as
 @falkTX packages up Surge as one of the synthesizers in KXStudio. You can find out all about the KX distribution
 at https://kx.studio
 
+KX builds install with a version change to make sure KX overwrites other installs. This means if you install our nightly 
+from a .deb file, KX will overwrite it. To avoid this, pin the `surge-synthesizer` and `surge-data` packages as discussed [here](https://github.com/KXStudio/KXStudio/issues/14).
+
+1. Create in the directory /etc/apt/preferences.d a file named surge-synthesizer
+```
+#
+# apt pinning for installing Surge 1.8 BETA nightly over kxstudio
+#
+Package: surge
+Pin: version 9.NIGHTLY*
+Pin-Priority: 1000
+```
+2. Save it and do `sudo apt update && sudo upgrade`
+3. The nightly will pin over KX
+
 ## Surge on FreeBSD
 
 The FreeBSD port is now available: https://www.freshports.org/audio/surge-synthesizer-lv2/
