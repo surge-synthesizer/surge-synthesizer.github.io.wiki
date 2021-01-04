@@ -1,4 +1,4 @@
-When using some of the wavetables in 'generated' and playing low notes you will notice some very high frequency distortion popping in. You may end up putting it into an analyzer and seeing something like this:
+When using some of the wavetables in Generated factory folder and playing low notes you will notice some very high frequency distortion popping in. You may end up putting it into an analyzer and seeing something like this:
 
 <img src="https://surge-synthesizer.github.io/assets/wiki/HFNoise.png" alt="Showing HF Noise" width=500>
 
