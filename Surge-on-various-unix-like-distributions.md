@@ -35,7 +35,7 @@ cd /usr/ports/audio/surge-synthesizer-lv2 && make install clean (build and insta
 
 ## Surge on Arch Linux
 
-There's efforts underway to get Surge into the mainline stable Arch. While that is going on you can
+There are efforts underway to get Surge into the mainline stable Arch. While that is going on you can
 use the following provided by contributor `milkii` on the surge synth IRC:
 
 The release version repo is https://aur.archlinux.org/packages/surge-synthesizer and https://aur.archlinux.org/packages/surge-synthesizer-bin. The maintainer for those is osch, not familiar with though they seem to be active enough.
