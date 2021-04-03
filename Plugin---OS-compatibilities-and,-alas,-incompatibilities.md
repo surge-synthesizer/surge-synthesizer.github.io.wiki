@@ -1,9 +1,9 @@
-We work as hard as we can to make sure all the versions of Surge work with your favorite DAWs on your favorite operating systems. As of 1.7.0, we ship VST3 and AU (with VST2 and LV2 in the codebase, but not distributed through Surge installers) and ship them on Windows (32 and 64 bit), macOS, and Linux. This document gives you a guide on which to pick and points out some known incompatibilities and workarounds. We keep it up to date as users report progress or issues.
+We work as hard as we can to make sure all the versions of Surge work with your favorite DAWs on your favorite operating systems. As of 1.7.0, we ship VST3 and AU - while VST2 and LV2 are in the codebase, they are not distributed through Surge installers - and ship them on Windows (32 and 64 bit), macOS, and Linux. This document gives you a guide on which to pick and points out some known incompatibilities and workarounds. We keep it up to date as users report progress or issues.
 
 The general guidance we provide is: 
 - on macOS, prefer in order: AU, VST3 then VST2
 - on Windows prefer VST3 over VST2 except in Cubase, and 
-- on Linux, your choice is very DAW and distribution dependent. 
+- on Linux, use VST3
 
 There are some exceptions to this rule. 
 
