@@ -1,8 +1,5 @@
 <a name="waveedit"></a>
-# Creating Surge Wavetables with WaveEdit
-
-PREVIOUSLY IN THIS SERIES: [Creating Wavetables For Surge](Creating-Wavetables-For-Surge)
-
+PREVIOUSLY IN THIS SERIES: [Creating wavetables for Surge](Creating-Wavetables-For-Surge)
 
 ***
 
