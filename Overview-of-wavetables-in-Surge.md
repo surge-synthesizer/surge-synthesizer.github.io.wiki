@@ -1,4 +1,4 @@
-NEXT IN THIS SERIES: [Creating Wavetables For Surge](Creating-Wavetables-For-Surge)
+NEXT IN THIS SERIES: [Creating wavetables for Surge](Creating-Wavetables-For-Surge)
 
 ***
 
