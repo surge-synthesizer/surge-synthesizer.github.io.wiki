@@ -42,7 +42,7 @@ The smaller versions will alias a fair amount at lower pitches so download these
 Unzip and place Emu-tables-2048 in your "User Data Folder":  
 [Emu-tables-2048.zip](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/Additional%20Content/Emu-VSCO-2048.zip)
 
-## Patches from Psiome Send
+## Patches from Psiome Send Sound
 
 Psiome Send Sound (aesound@i.ua) shared his composition [Space Explorers](https://www.youtube.com/watch?v=6BuNrfFcQ2Q&feature=youtu.be) which was created entirely with Surge. Additionally he chose to share [the patches used to create the composition](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/Additional%20Content/Psiome%20Send%20Sound.rar) with the rest of the community.
 
@@ -52,6 +52,6 @@ Thanks to Psiome Send Sound for choosing to share these great patches with us!
 
 ## Content at KVR
 
-At the [Surge KVR page](https://www.kvraudio.com/product/surge-by-vember-audio/details) there are a collection of user provided
+At the [Surge KVR page](https://www.kvraudio.com/product/surge-by-vember-audio/details) there is a collection of user provided
 [banks and patches](https://www.kvraudio.com/product/surge-by-vember-audio/downloads) and some collections of
-[wavetables and soundware](https://www.kvraudio.com/product/surge-by-vember-audio/sounds). These patches have, by and large, not been tested by the surge team.
+[wavetables and soundware](https://www.kvraudio.com/product/surge-by-vember-audio/sounds). These patches have, by and large, not been tested by the Surge Synth Team.
