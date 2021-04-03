@@ -44,7 +44,7 @@ Unzip and place Emu-tables-2048 in your "User Data Folder":
 
 ## Patches from Psiome Send
 
-Psiome Send Sound (aesound@i.ua) shared his composition [Space Explorers](https://www.youtube.com/watch?v=6BuNrfFcQ2Q&feature=youtu.be) which was created entirely with Surge. Additionaly he and chose to share [the patches used to create the composition](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/Additional%20Content/Psiome%20Send%20Sound.rar) with the rest of the community.
+Psiome Send Sound (aesound@i.ua) shared his composition [Space Explorers](https://www.youtube.com/watch?v=6BuNrfFcQ2Q&feature=youtu.be) which was created entirely with Surge. Additionally he chose to share [the patches used to create the composition](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/Additional%20Content/Psiome%20Send%20Sound.rar) with the rest of the community.
 
 He then used the AJ Young BassTables to create a [set of patches he used to create an upcoming album](https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Additional%20Content/Psiome-Album.7z) which he also chose to share.
 
