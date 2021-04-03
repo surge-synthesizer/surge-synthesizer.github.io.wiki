@@ -9,7 +9,7 @@ svn checkout https://github.com/surge-synthesizer/surge-synthesizer.github.io/tr
 ````
 
 ## Adventure Kid Waveforms:
-[Adventure Kid](https://www.adventurekid.se/akrt/waveforms/) has a huge library of ["open-source"](https://github.com/KristofferKarlAxelEkstrand/AKWF-FREE) single cycle waveforms. Surge has trouble with these waveforms in their default size (600 samples).
+[Adventure Kid](https://www.adventurekid.se/akrt/waveforms/) has a huge library of [open source](https://github.com/KristofferKarlAxelEkstrand/AKWF-FREE) single cycle waveforms. Surge has trouble with these waveforms in their default size (600 samples).
 
 Here is a download to WT format Wavetables made from the Adventure Kid single cycles:  
 
@@ -50,8 +50,8 @@ He then used the AJ Young BassTables to create a [set of patches he used to crea
 
 Thanks to Psiome Send Sound for choosing to share these great patches with us! 
 
-## Content at KVR
+## Content at KvR
 
-At the [Surge KVR page](https://www.kvraudio.com/product/surge-by-vember-audio/details) there is a collection of user provided
-[banks and patches](https://www.kvraudio.com/product/surge-by-vember-audio/downloads) and some collections of
-[wavetables and soundware](https://www.kvraudio.com/product/surge-by-vember-audio/sounds). These patches have, by and large, not been tested by the Surge Synth Team.
+At the [Surge KvR page](https://www.kvraudio.com/product/surge-by-surge-synth-team/details) there is a collection of user provided
+[banks and patches](https://www.kvraudio.com/product/surge-by-surge-synth-team/downloads) and some collections of
+[wavetables and soundware](https://www.kvraudio.com/product/surge-by-surge-synth-team/sounds). These patches have, by and large, not been tested by the Surge Synth Team.
