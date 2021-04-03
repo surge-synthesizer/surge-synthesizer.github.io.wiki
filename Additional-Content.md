@@ -11,14 +11,13 @@ svn checkout https://github.com/surge-synthesizer/surge-synthesizer.github.io/tr
 ## Adventure Kid Waveforms:
 [Adventure Kid](https://www.adventurekid.se/akrt/waveforms/) has a huge library of [open source](https://github.com/KristofferKarlAxelEkstrand/AKWF-FREE) single cycle waveforms. Surge has trouble with these waveforms in their default size (600 samples).
 
-Here is a download to WT format Wavetables made from the Adventure Kid single cycles:  
+Here is a download to .wt format wavetables made from the Adventure Kid single cycles:  
 
 **KEEP IN MIND:**  
-These single cycle waveforms were not intended to all be smooshed into one Wavetable, and might not sound great together always. You may have better luck using Control/Command+drag to snap Morph to single frames. Try thinking of them as a bank of single cycles, rather than wavetables to be warped through at high speed.
+These single cycle waveforms were not intended to all be smooshed into one wavetable, and might not sound great together always. You may have better luck using Control/Command+drag to snap Morph to single frames. Try thinking of them as a bank of single cycle waveforms, rather than wavetables to be warped through with modulation.
 
 [AKWF-WAV-2048 (full quality)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/Additional%20Content/AKWF-WAV-2048.zip)  
 [AKWF-WT-512.zip (small file size medium quality)](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/Additional%20Content/AKWF-WT-512.zip)  
-
 
 Surge Synth Team also provides a few versions of the Adventure Kid single cycles library converted to power of 2 sample length files. These aren't wavetables, but you can use them to [make your own wavetables!](Creating-Wavetables-for-Surge)   
 
