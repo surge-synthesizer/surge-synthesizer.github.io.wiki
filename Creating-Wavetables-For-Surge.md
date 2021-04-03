@@ -1,5 +1,5 @@
-PREVIOUSLY IN THIS SERIES: [Wavetables In Surge (Overview)](Wavetables-in-Surge-(Overview))  
-NEXT IN THIS SERIES: [Creating Wavetables With WaveEdit](Creating-Wavetables-With-WaveEdit)
+PREVIOUSLY IN THIS SERIES: [Overview of wavetables in Surge (Overview)](Wavetables-in-Surge-(Overview))  
+NEXT IN THIS SERIES: [Creating wavetables with WaveEdit](Creating-Wavetables-With-WaveEdit)
 
 ***
 
