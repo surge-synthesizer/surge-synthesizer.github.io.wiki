@@ -1,5 +1,3 @@
-# Overview of wavetables in Surge
-
 NEXT IN THIS SERIES: [Creating Wavetables For Surge](Creating-Wavetables-For-Surge)
 
 ***
