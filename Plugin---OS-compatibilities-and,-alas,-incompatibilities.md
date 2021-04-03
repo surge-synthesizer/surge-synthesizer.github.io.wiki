@@ -2,7 +2,7 @@ We work as hard as we can to make sure all the versions of Surge work with your 
 
 The general guidance we provide is: 
 - on macOS, prefer in order: AU, VST3 then VST2
-- on Windows prefer VST3 over VST2 except in Cubase, and 
+- on Windows prefer VST3 over VST2
 - on Linux, use VST3
 
 There are some exceptions to this rule. 
