@@ -11,10 +11,11 @@ We have a list of known DAW issues.
 - In Cakewalk (Windows-only) and Tracktion (Windows and Linux), the zoom system is broken; see the notes on Zoom below
 - Surge doesn't show GUI at all in energyXT (Windows-only DAW)
 
-Linux situation is much less complicated than it was some time ago. Depending on your distribution and DAW you may need to try several plugin flavors, and may have deficiencies even in the working version you pick.
+Linux situation is much less complicated than it was some time ago. It's like this:
 - VST3 is now supported on all major Linux DAWs, and is preferred plugin format to use!
-- VST2 works in the hosts we have tried, but on Linux cannot zoom below 100% in any host
+- VST2 works in the hosts we have tried, but cannot zoom below 100%
 - LV2 sort of works, but has a collection of difficulties in modifying internal state which may make saving and restoring plugin state - especially in Ardour - inconsistent. We do not recommend using the LV2 plugin at this point in time!
+
 
 **Special note: What to do with a host with broken zoom?**
 
@@ -27,4 +28,4 @@ But the default zoom mechanism means when you start a new Surge instance with a 
 3. In the box enter your new default zoom level. For instance, “150” for 150% zoom.
 4. Remove Surge instance then reinstantiate it. Now Surge should appear at 150% zoom level, as will all other instances in the future.
 
-If you wish you can also edit `~/Documents/Surge/SurgeUserDefaults.xml` and adjust the zoom accordingly, if you are the kind of person who is comfy editing XML configuration files directly. 
+If you wish, you can also edit `~/Documents/Surge/SurgeUserDefaults.xml` and adjust the zoom accordingly, if you are the kind of person who is comfy editing XML configuration files directly. 
