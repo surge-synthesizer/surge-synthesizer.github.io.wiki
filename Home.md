@@ -1,22 +1,22 @@
-# Welcome to the Surge WIKI
+# Welcome to the Surge Wiki
 
-This wiki contains short articles which expand on things which are too pedagogical, too detailed, too long, or too tiny to be in the flow of the manual. Here’s where we put the tutorials on particulars of using a DAW, or the edge case of a particular audio issue.
+This Wiki contains short articles which expand on things that are too pedagogical, too detailed, too long, or too short to be in the flow of the manual.
 
-If you would like to add a wiki you can do so as a pull request to this repo or you can just get in touch with us on our slack channel. We have links to our current wiki articles here
+If you would like to add an article, you can do so as a pull request to this repository, or you can just get in touch with us on our Discord server. These are all the currently available articles:
 
-## Using Surge in your DAW
+## Using Surge
 
-* [Additional Content](Additional-Content)
-* [Using Surge as an Effect and Vocoder](Using-Surge-as-an-effect-(and-vocoder))
+* [Additional content](Additional-Content)
+* [Using Surge as an effect and vocoder](Using-Surge-as-an-effect-(and-vocoder))
 * [Videos about how Surge works and sounds](Videos-about-Surge)
 
 ## It’s a feature, not a bug!
 
 * [Plugin/OS compatibilities and, alas, incompatibilities](Plugin---OS-compatibilities-and,-alas,-incompatibilities)
-* [High Frequency Distortion in Wavetables?](Why-you-may-get-high-frequency-distortion-from-some-wavetables)
+* [High frequency distortion in wavetables?](Why-you-may-get-high-frequency-distortion-from-some-wavetables)
 
-## Creating Wavetables for use in Surge
+## Creating wavetables for Surge
 
 * [Wavetables in Surge (Overview)](Wavetables-in-Surge-(Overview))
-* [Creating Wavetables For Surge](Creating-Wavetables-For-Surge)
-* [Creating Wavetables With WaveEdit](Creating-Wavetables-With-WaveEdit)
+* [Creating wavetables for Surge](Creating-Wavetables-For-Surge)
+* [Creating wavetables with WaveEdit](Creating-Wavetables-With-WaveEdit)
