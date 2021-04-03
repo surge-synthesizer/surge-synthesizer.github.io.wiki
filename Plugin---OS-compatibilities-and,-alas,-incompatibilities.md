@@ -16,7 +16,7 @@ Linux situation is much less complicated than it was some time ago. Depending on
 - VST2 works in the hosts we have tried, but on Linux cannot zoom below 100% in any host
 - LV2 sort of works, but has a collection of difficulties in modifying internal state which may make saving and restoring plugin state - especially in Ardour - inconsistent. We do not recommend using the LV2 plugin at this point in time!
 
-*Special note: What to do with a host with broken zoom*
+**Special note: What to do with a host with broken zoom?**
 
 Some hosts have issues with zooming for one reason or another. If you use the Zoom menu, you might find the resulting larger or smaller UI clipped or misdrawn. This is generally caused by (1) the VST2 API not really supporting zoom, so we have wedged it in; (2) DAW support being uneven in some versions and (3) these zoom problems are a bad combination of being super hard and super boring to debug and fix.
 
