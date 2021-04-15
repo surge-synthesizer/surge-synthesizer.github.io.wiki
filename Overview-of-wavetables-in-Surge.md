@@ -18,7 +18,7 @@ If you want to go right into creating wavetables, continue here:
 [Creating Wavetables For Surge](Creating-Wavetables-For-Surge)  
 
 ## Contents
-- [How to use wavetable's in Surge](#hoto)
+- [How to use wavetables in Surge](#hoto)
 - [Information about wavetable formats](#formats)
   - [.wav formats](#wav)
   - [.wt format](#wt)
