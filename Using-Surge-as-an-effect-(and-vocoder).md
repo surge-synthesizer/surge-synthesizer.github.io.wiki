@@ -60,8 +60,8 @@ DAWs with partial support using <a href="#rename">"6. The Surge_fx.dll renaming 
 Surge is most often supported as an effect by sending audio from an "audio track" to an "instrument/MIDI" track hosting Surge using the DAW's built in sidechain support. Here are instructions on how to set this up in various DAWs.
 
 **Ableton Live 10.0 and below**:
-- Load Surge on a Midi track
-- In the "IO" section set the output of the track you wish to send from to the midi track that hosts Surge.
+- Load Surge on a MIDI track
+- In the "IO" section set the output of the track you wish to send from to the MIDI track that hosts Surge.
 
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/ableton8.9.10.effect.png?raw=true">  
 
