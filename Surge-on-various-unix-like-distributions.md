@@ -35,13 +35,13 @@ pin the `surge-synthesizer` and `surge-data` packages as discussed [here](https:
 1. Create in the directory /etc/apt/preferences.d a file named surge-synthesizer
 ```
 #
-# apt pinning for installing Surge 1.8 BETA nightly over kxstudio
+# apt pinning for installing Surge 1.9 over kxstudio
 #
 Package: surge
-Pin: version 9.NIGHTLY*
+Pin: version 1.9
 Pin-Priority: 1000
 ```
-2. Save it and do `sudo apt update && sudo upgrade`
+2. Save it and do `sudo apt update && sudo apt upgrade`
 3. The nightly will pin over KX
 
 ## Surge on FreeBSD
@@ -58,7 +58,7 @@ cd /usr/ports/audio/surge-synthesizer-lv2 && make install clean (build and insta
 There are efforts underway to get Surge into the mainline stable Arch. While that is going on you can
 use the following provided by contributor `milkii` on the surge synth IRC:
 
-The release version repo is https://aur.archlinux.org/packages/surge-synthesizer and https://aur.archlinux.org/packages/surge-synthesizer-bin. The maintainer for those is osch, not familiar with though they seem to be active enough.
+The release version repo is https://aur.archlinux.org/packages/surge-synthesizer-bin. The maintainer for it is osch, not familiar with though they seem to be active enough.
 
 There are multiple AUR helpers - https://wiki.archlinux.org/index.php/AUR_helpers - the best one at the moment, imo, is yay, so "yay -S surge-synthesizer-bin".
 
