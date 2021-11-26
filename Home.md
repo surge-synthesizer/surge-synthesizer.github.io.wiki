@@ -23,4 +23,4 @@ If you would like to add an article, you can do so as a pull request to this rep
 
 ## Surge on various Platforms
 
-[Linux and other Unix-like distributions](Surge-on-various-unix-like-distributions)
+* [Linux and other Unix-like distributions](Surge-on-various-unix-like-distributions)
