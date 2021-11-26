@@ -1,16 +1,36 @@
-The Surge team makes a Linux .deb file available for the surge distribution at https://surge-synthesizer.github.io. This is built on an Ubuntu 16.04 VM in our azure pipeline from source, packaged as a .deb file using the script in ‘installer_linux’ and made available as a binary. You can download the .deb file and install it with `dpkg` as you would any other binary distribution.
+## About the Dependencies
 
-Surge is also buildable from source on a wide variety of platforms. If you would like to build a version consistent with a release, each of our release points is available in a `release/version` branch (for instance `release/1.6.1.1`) in our github repo; and the nightly deb is built from the head of master on each push to master.
+The list of dependencies you'll find in the [Readme](https://github.com/surge-synthesizer/surge/blob/main/README.md#linux), 
+is based on Ubuntu 20.04 LTS. The exact package names may be different for other distros.
+The compiler will notify you that it cannot find `libcurl`, `webkit2gtk-4.0` and `gtk+-x11-3.0` if you don't have them installed. 
+These are JUCE dependencies Surge itself doesn't need. You can install them if you want to silence the message
+but Surge will build fine without. Likewise JACK is only mandatory if you want to build the standalone version of Surge.
 
-Surge is also available in a few other ways, though, maintained by volunteers as assets and build scripts stored in appropriate distro repos away from this core Surge distribution. If you are making Surge available through your distribution and would like added here, please just open a GitHub issue.
+## Binary Installers
+
+The Surge team makes Linux .deb and .rpm files available for the surge distribution at https://surge-synthesizer.github.io. 
+These are built on an Ubuntu 18.04 VM in our azure pipeline from source, packaged as .deb and .rpm files 
+using the `surge-xt-distribution` target (src/cmake/lib.cmake) and made available as binaries. 
+You can download the .deb file for example and install it with `dpkg` as you would any other binary distribution.
+
+## Platforms
+
+Surge is buildable from source on a wide variety of platforms. 
+If you would like to build a version consistent with a release, each of our release points is available in a `release/version` branch 
+(for instance `release/1.6.1.1`) in our github repo; and the nightly .deb is built from the head of main on each push to main.
+
+Surge is also available in a few other ways, though, maintained by volunteers as assets and build scripts 
+stored in appropriate distro repos away from this core Surge distribution. 
+If you are making Surge available through your distribution and would like to be added here, please just open a GitHub issue.
 
 ## Surge in KXStudio
 
 @falkTX packages up Surge as one of the synthesizers in KXStudio. You can find out all about the KX distribution
 at https://kx.studio
 
-KX builds install with a version change to make sure KX overwrites other installs. This means if you install our nightly 
-from a .deb file, KX will overwrite it. To avoid this, pin the `surge-synthesizer` and `surge-data` packages as discussed [here](https://github.com/KXStudio/KXStudio/issues/14).
+KX builds install with a version change to make sure KX overwrites other installs. 
+This means if you install our nightly from a .deb file, KX will overwrite it. To avoid this, 
+pin the `surge-synthesizer` and `surge-data` packages as discussed [here](https://github.com/KXStudio/KXStudio/issues/14).
 
 1. Create in the directory /etc/apt/preferences.d a file named surge-synthesizer
 ```
