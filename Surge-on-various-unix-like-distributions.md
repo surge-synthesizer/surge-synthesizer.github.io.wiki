@@ -1,9 +1,9 @@
 ## About the Dependencies
 
-The list of dependencies you'll find in the [Readme](https://github.com/surge-synthesizer/surge/blob/main/README.md#linux), 
+The list of dependencies you'll find in the [README](https://github.com/surge-synthesizer/surge/blob/main/README.md#linux), 
 is based on Ubuntu 18.04 and 20.04 LTS. The exact package names may be different for other distros.
-The compiler will notify you that it cannot find `libcurl`, `webkit2gtk-4.0` and `gtk+-x11-3.0` should you not have it installed. 
-These are JUCE dependencies Surge itself does not need. You can install them if you want to silence the message
+The compiler may notify you that it cannot find `libcurl`, `webkit2gtk-4.0` and `gtk+-x11-3.0` should you not have it installed. 
+These are JUCE dependencies Surge itself does not use. You can install them if you want to silence the message
 but Surge will build fine without. Likewise JACK is only mandatory if you want to build the standalone version of Surge.
 
 ## Binary Installers
