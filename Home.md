@@ -21,6 +21,6 @@ If you would like to add an article, you can do so as a pull request to this rep
 * [Creating wavetables for Surge](Creating-Wavetables-For-Surge)
 * [Creating wavetables with WaveEdit](Creating-Wavetables-With-WaveEdit)
 
-## Surge on various Platforms
+## Surge on various platforms
 
 * [Linux and other Unix-like distributions](Surge-on-various-unix-like-distributions)
