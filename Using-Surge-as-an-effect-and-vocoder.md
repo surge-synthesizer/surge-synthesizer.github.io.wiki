@@ -15,7 +15,7 @@ This page will outline various use cases for the standalone Surge Effects and fo
 2. [Sending audio to Surge](#audio)
 3. [Basics of using Surge in compatible software](#basics)
 4. [Using Surge as an effect with Metaplugin](#metaplugin)
-5. [Surge Effects VST3 and AU plugin](#surge Effects)
+5. [Surge Effects VST3 and AU plugin](#surge-effects)
 6. [Using Surge as a vocoder in compatible host](#vocoder)
 7. [Using the vocoder in Surge Effects](#vocoderFX)
 8. [The Surge_fx.dll renaming trick](#rename)
@@ -174,7 +174,7 @@ Using Surge with DDMF Metaplugin works essentially the same as using Surge in su
 
 ***
 
-<a name="surge Effects"></a>
+<a name="surge-effects"></a>
 
 ### 5. Surge Effects VST3 and AU plugin
 Surge Effects is VST3 (32 & 64 bit) and AU (64 bit) only. As of now, it installs with both the Windows and macOS Surge installer. If you have need for individual installer, it can be found here:  
