@@ -7,7 +7,7 @@ If you would like to add an article, you can do so as a pull request to this rep
 ## Using Surge
 
 * [Additional content](Additional-Content)
-* [Using Surge as an effect and vocoder](Using-Surge-as-an-effect-(and-vocoder))
+* [Using Surge as an effect and vocoder](Using-Surge-as-an-effect-and-vocoder)
 * [Achieving microtonal pitch modulation using the step sequencer in Surge](Microtonal-pitch-modulation-using-the-step-sequencer)
 * [Videos about how Surge works and sounds](Videos-about-Surge)
 
