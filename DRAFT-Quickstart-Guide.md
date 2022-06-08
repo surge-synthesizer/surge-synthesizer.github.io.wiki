@@ -250,13 +250,16 @@ By tweaking the Amp and Filter EG's without straying too far from these settings
 Many times you may want your drums sounds to ignore the pitch input and always play with the same pitch. Try experimenting with disabling the keytracking and manually adjusting the cutoff of the filter.
 
 Here are some settings for some different sounds:  
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/808ish.png?raw=true">  
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/808ish.png?raw=true">
+
 808ish pitched kick drum: make sure to play low notes or it won't sound like a kick at all.
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/snareish.png?raw=true">  
+<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/snareish.png?raw=true">
+
 Snareish sounds: notice the Filter crossfader is slightly towards F1 to let some raw noise through. The cutoff of filter 2 is around 200hz which is typical for snare drum resonance.
 
 <img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/Quickstart/Filter/aggroKick.png?raw=true">  
+
 Mildly aggressive dance kick: Keytracking is off and the filter cutoff is set too 70hz.  
 
 ***
