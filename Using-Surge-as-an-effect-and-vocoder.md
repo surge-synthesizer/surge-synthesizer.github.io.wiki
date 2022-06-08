@@ -5,19 +5,19 @@ This works fully in several DAWs at this time.
 For those that support it, there is a variety of interesting uses.    
 For those that don't, there are a few workarounds!
 
-For DAWs that do not work correctly with Surge as an effect, the standalone SurgeEffectsBank plugin can be used in its place for many scenarios.
-SurgeEffectsBank does not have Surge's modulation capabilities, but it includes all the effects from its effects rack, including the vocoder!
+For DAWs that do not work correctly with Surge as an effect, the standalone Surge Effects plugin can be used in its place for many scenarios.
+Surge Effects does not have Surge's modulation capabilities, but it includes all the effects from its effects rack, including the vocoder!
 
-This page will outline various use cases for the standalone SurgeEffectsBank and for Surge as an audio effect, it will also explain current incompatibilities, and workarounds.
+This page will outline various use cases for the standalone Surge Effects and for Surge as an audio effect, it will also explain current incompatibilities, and workarounds.
 
 **CONTENTS**
 1. [Overview of known compatible software](#overview)
-2. [Sending audio to surge](#audio)
+2. [Sending audio to Surge](#audio)
 3. [Basics of using Surge in compatible software](#basics)
 4. [Using Surge as an effect with Metaplugin](#metaplugin)
-5. [SurgeEffectsBank VST3 and AU plugin](#surgeEffectsBank)
+5. [Surge Effects VST3 and AU plugin](#surge Effects)
 6. [Using Surge as a vocoder in compatible host](#vocoder)
-7. [Using the vocoder in SurgeEffectsBank](#vocoderFX)
+7. [Using the vocoder in Surge Effects](#vocoderFX)
 8. [The Surge_fx.dll renaming trick](#rename)
 9. [Example sessions](#example)
 10. [List of Known Issues](#issues)
@@ -174,15 +174,15 @@ Using Surge with DDMF Metaplugin works essentially the same as using Surge in su
 
 ***
 
-<a name="surgeEffectsBank"></a>
+<a name="surge Effects"></a>
 
-### 5. SurgeEffectsBank VST3 and AU plugin
-SurgeEffectsBank is VST3 (32 & 64 bit) and AU (64 bit) only. As of now, it installs with both the Windows and macOS Surge installer. If you have need for individual installer, it can be found here:  
-[https://github.com/surge-synthesizer/surgeEffectsBank/releases](https://github.com/surge-synthesizer/surgeEffectsBank/releases)
+### 5. Surge Effects VST3 and AU plugin
+Surge Effects is VST3 (32 & 64 bit) and AU (64 bit) only. As of now, it installs with both the Windows and macOS Surge installer. If you have need for individual installer, it can be found here:  
+[https://github.com/surge-synthesizer/surge Effects/releases](https://github.com/surge-synthesizer/surge Effects/releases)
 
 There isn't a whole lot more to say! It has no modulation or filter section at this time, but all the Surge effects are included and work great. Try using the Frequency Shifter as a delay, it's awesome! 😎   
 
-SurgeEffectsBank supports the Vocoder, using channels 1-2 as Carrier, channels 3-4 (sidechain) as Modulator. More in depth description [below](#vocoderFX). This means you can use Surge's Vocoder with other synths, or in hosts that don't support sending audio to Surge when loaded as an instrument.
+Surge Effects supports the Vocoder, using channels 1-2 as Carrier, channels 3-4 (sidechain) as Modulator. More in depth description [below](#vocoderFX). This means you can use Surge's Vocoder with other synths, or in hosts that don't support sending audio to Surge when loaded as an instrument.
 
 ***
 
@@ -204,23 +204,23 @@ Here is a demo GIF, going through the above steps (albeit in a slightly differen
 
 <a name="vocoderFX"></a>
 
-### 7. Using the Vocoder in SurgeEffectsBank
+### 7. Using the Vocoder in Surge Effects
 
-This section will not be exhaustive, but the use of SurgeEffectsBank is very simple for DAWs that support it.
+This section will not be exhaustive, but the use of Surge Effects is very simple for DAWs that support it.
 Basic instructions:
-- SurgeEffectsBank should be inserted on the track you are using as Carrier (probably your synth sound)
-- SurgeEffectsBank should be set to "Vocoder"
+- Surge Effects should be inserted on the track you are using as Carrier (probably your synth sound)
+- Surge Effects should be set to "Vocoder"
 - You should have another track that is your Modulator (most commonly a vocal recording or microphone input)
-- Use whatever method supported in your DAW to send a sidechain from the Modulator track to SurgeEffectsBank
+- Use whatever method supported in your DAW to send a sidechain from the Modulator track to Surge Effects
 - Disable the send of the Modulator track to the master, so you don't hear it on its own. (not required but certainly preferred for most vocoder setups)
 - Make sure a MIDI signal and audio signal are both being passed through their respective channels, and everything should be good to go!
 
 Some more specific instructions can be found below. Also, check the [example section](#example) for some project files in a number of DAWs.
 
-Using SurgeEffectsBank as a Vocoder in REAPER:
+Using Surge Effects as a Vocoder in REAPER:
 1. Insert Virtual intrument on new track, Load Surge. This will be the "Carrier".
-2. Load SurgeEffectsBank on the same track. This will do the vocoding. Make sure to set up a track with a vocal sample or input from a microphone to use as a modulator. I have a sample already.
-3. Drag and drop from the "route" button on your modulator track to the interface of SurgeEffectsBank. This will automatically create a sidechain routing from that track to channels 3-4 on the Surge track.
+2. Load Surge Effects on the same track. This will do the vocoding. Make sure to set up a track with a vocal sample or input from a microphone to use as a modulator. I have a sample already.
+3. Drag and drop from the "route" button on your modulator track to the interface of Surge Effects. This will automatically create a sidechain routing from that track to channels 3-4 on the Surge track.
 4. You will probably want to disable the send to master from the modulator track, so you don't hear that track on it's own. "alt+click" the routing button, or turn off "Master Send" in the top left of the track routing windows(as scene in below gif)
 5. Hit play and play some MIDI notes, you should be good to go! Check [the example section](#example) below for a copy of the project referenced here.
 
@@ -234,13 +234,13 @@ Using SurgeEffectsBank as a Vocoder in REAPER:
 ### 8. The Surge_fx.dll renaming trick
 From the <a href="https://surge-synthesizer.github.io/manual/">Surge manual</a>:
 
-Windows Only:
+DISCLAIMER: This trick is Windows and VST2 only! (Which means it is also unsupported, please read about [plugin formats](https://surge-synthesizer.github.io/formats)!)
 
 Some problematic VST host applications will refuse to feed instrument plug-ins with audio input, unless they are configured as a regular effect. Making a copy of the Surge.dll file named Surge_fx.dll in the same directory will cause that copy of Surge to identify itself as an effect instead of an instrument, which will make it work in such hosts.
 
 This is a relic from the days before Surge was open-source. This will "sort of" work and you will be able to load Surge as an effect, but it will not be be able to receive MIDI. Therefore it is only useful if Surge is set to "Latch" mode.
 
-If you are on Windows, using VST2, and want to use Surge's fXor filters without having any MIDI control, this could be useful!
+If you are on Windows, using VST2, and want to use Surge's FX or filters without having any MIDI control, this could be useful!
 
 
 ***
@@ -256,9 +256,9 @@ The are example session/project files for various DAWs:
 
 [Surge LV2 as a Vocoder in Ardour](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/SurgeAsEffect/surgeArdourVocoderLV2.zip)  
 
-[SurgeEffectsBank as Vocoder in Logic X](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/SurgeAsEffect/logicpro_sidechain.zip)
+[Surge Effects as Vocoder in Logic X](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/SurgeAsEffect/logicpro_sidechain.zip)
 
-[SurgeEffectsBank as Vocoder in REAPER](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/SurgeAsEffect/SurgeVocoderREAPER.zip)
+[Surge Effects as Vocoder in REAPER](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/SurgeAsEffect/SurgeVocoderREAPER.zip)
 
 ***
 
