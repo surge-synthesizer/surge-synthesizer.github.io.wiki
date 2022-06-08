@@ -24,4 +24,3 @@ If you would like to add an article, you can do so as a pull request to this rep
 ## Surge on various platforms
 
 * [Linux and other Unix-like distributions](Surge-on-various-unix-like-distributions)
-* [Surge on macOS Catalina and above](Surge-on-MacOS-Catalina)
