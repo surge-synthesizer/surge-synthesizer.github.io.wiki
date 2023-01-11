@@ -35,17 +35,17 @@ If you want to go right into creating wavetables, continue here:
 3. Morph parameter selects a waveform in the table. This will interpolate (crossfade) between different waveforms in the wavetable.
 4. Alternatively, if you'd like to snap to each individual waveform, hold Control (or Command on Mac).  
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/loadWavetable.gif?raw=true">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/WavetablePages/loadWavetable.gif?raw=true">
 
 ### Loading your own wavetables:
 1. `Menu > Data Folders > Open User Data Folder...`
 2. Place your wavetables in this folder, then back in Surge `Rescan All Data Folders` from the same menu as above.
 3. You can also use this menu to set your own custom folder location for wavetables and presets if you wish.
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/userdata.png?raw=true">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/WavetablePages/userdata.png?raw=true">
 
 ### You can also drag and drop:
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/dragdropWavetable.gif?raw=true">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/WavetablePages/dragdropWavetable.gif?raw=true">
 
 ***
 Window oscillator also uses wavetables, but it functions differently.   
