@@ -36,7 +36,7 @@ BASH EXAMPLE (fill in with your own locations):
 python3 /location-of-scripts/wt-tool.py -a create -n half -d your-folder -f yourNewTable.wt
 ````
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/saveWaves.png?raw=true">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/WavetablePages/saveWaves.png?raw=true">
 
 **2. Export Individual Waves:**
  * right-click on the wave you'd like to export "Save Wave As..."
@@ -49,7 +49,7 @@ BASH EXAMPLE (fill in with your own names/locations):
 python3 /location-of-scripts/wt-tool.py -a create -n half -d your-folder -f yourNewTable.wt
 ````
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/saveWaveAs.png?raw=true">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/WavetablePages/saveWaveAs.png?raw=true">
 
 <a name="tag"></a>
 ## Using WaveEdit With *add-surge-metadata.py*
@@ -67,7 +67,7 @@ pythone /location-of-scripts/add-surge-metadata.py -i -s 256 your-wavetable.wav
 ````
 
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/saveBank.png?raw=true">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/WavetablePages/saveBank.png?raw=true">
 
 
 
@@ -111,11 +111,11 @@ play ./greeting.wav
 In WaveEdit start a new bank, head to the "Import Tab", and select browse.  
 Go to wherever you just created your espeak file!!  
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/import.gif?raw=true">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/WavetablePages/import.gif?raw=true">
 
 There is a number of options for how to import the table, I want to get rid of the empty space at the end so this is what my import options look like:  
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/greeting.png?raw=true">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/WavetablePages/greeting.png?raw=true">
 
 Click "import" at the bottom when you are happy with what you are importing.  
 Head back to the Waveform Editor tab and try playing your Wavetable.  
@@ -123,7 +123,7 @@ Head back to the Waveform Editor tab and try playing your Wavetable.
 **NOTE**  
 Make sure your "Morph Speed" is not at 0hz if you want to hear the whole table.  
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/playTable.gif?raw=true">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/WavetablePages/playTable.gif?raw=true">
 
 You will probably notice a lot of clicks and distortion, this is because WaveEdit doesn't align the imported cycles to "Zero Crossings".  
 
@@ -133,7 +133,7 @@ Head down to the bottom of the Effect Editor Tab and select "Cycle All".
 This will fade the edges of each waveform to smooth the sound.  
 If you are happy enough with the result, click "Bake" to commit the changes to the Waves.   
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/WavetablePages/cycleOn.gif?raw=true">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/WavetablePages/cycleOn.gif?raw=true">
 
 ### Wrapping Up!!!
 Once you are happy with the waveforms, use the instructions from earlier in this page to make a Surge Wavetable using [wt-tool.py](#wtool) or [add-surge-metadata.py](#tag)
