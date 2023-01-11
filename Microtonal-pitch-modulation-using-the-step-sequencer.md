@@ -10,12 +10,12 @@ An initial consideration in configuring Step Sequencers for microtonal sequencin
 #### Scene Pitch
 Modulating Scene Pitch with one, or multiple, Step Sequencers is useful where one wants all three oscillators in a Scene to track the pitch in unison. With Scene Pitch modulation using more than one Step Sequencer, all of the modulation sources are summed to a single voice. Polyphonic input from a MIDI controller is still possible, but each voice contains the sum of all running Step Sequencers assigned to Scene Pitch.
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/MicrotonalStepSequencing/scene_pitch.png"> 
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/MicrotonalStepSequencing/scene_pitch.png"> 
 
 #### Oscillator Pitch
 With Oscillator Pitch modulation using the Step Sequencers, it is possible to route separate sequencers to each of the three available oscillators in a Scene. In this scenario, it becomes possible for the sequencers to trigger chords as the notes from each Step Sequencer play together.
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/MicrotonalStepSequencing/osc_pitch.png"> 
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/MicrotonalStepSequencing/osc_pitch.png"> 
 
 <br>
 <br>
@@ -28,7 +28,7 @@ Since the processes for routing Step Sequencer modulation-sources to either **Sc
 1. Load a Scala **SCL** microtuning table file to use with the Step Sequencer, as outlined in the [Microtonal Tuning section of the user manual](https://surge-synthesizer.github.io/manual/#microtonal-tuning). For this example, we’ll use 15-tone-equal-temperament, which is available in the factory data tuning-library as ED2-15 (Equal division of harmonic 2 into 15 parts).
 
 2. Right-Click on the **Oscillator Pitch** slider, and check **Extend Range** in the context menu. Doing this enables pitch sequencing with SCL microtonal tuning tables of arbitrary size.
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/MicrotonalStepSequencing/extend_range.png">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/MicrotonalStepSequencing/extend_range.png">
 
 <br>
 <br>
@@ -41,21 +41,21 @@ In the **Modulation Routing Section**, add a **SEQ** to a modulation slot, click
 
 <br>
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/MicrotonalStepSequencing/typein.png">
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/MicrotonalStepSequencing/assign.png">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/MicrotonalStepSequencing/typein.png">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/MicrotonalStepSequencing/assign.png">
 
 <br>
 <br>
 
 4. With these settings configured, the Surge Step Sequencers become **‘SCL-aware’**, and now we are ready to create our microtonal Step Sequencer patterns. In the **Step Sequencer Editor**, place the mouse cursor over one of the 16 steps, hold **Shift**, then drag up or down to create a pitch-quantized step over the range of one **repetition interval**. Here, one will notice that a popup appears, showing the pitch-quantized adjustments as they snap to degrees of the loaded SCL file when one drags the mouse up and down.
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/MicrotonalStepSequencing/steps_one_octave.png">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/MicrotonalStepSequencing/steps_one_octave.png">
 
 <br>
 <br>
 
 5. It is also possible to draw straight-lines across multiple steps in the **Step Sequencer Editor** and quantize their pitches to degrees of the loaded SCL microtuning table file, using the **Right-Mouse-Button** in combination with the **Shift+Drag** and **Alt+Shift+Drag** mouse-modifiers.
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/MicrotonalStepSequencing/Draw_Lines_SEQ_Steps_1.png">
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/MicrotonalStepSequencing/Draw_Lines_SEQ_Steps_2.png">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/MicrotonalStepSequencing/Draw_Lines_SEQ_Steps_1.png">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/MicrotonalStepSequencing/Draw_Lines_SEQ_Steps_2.png">
 <br>
 <br>
 
@@ -75,8 +75,8 @@ Use the **Alt+Shift+Drag** and **Alt+Shift+Right-Mouse-Button+Drag** mouse-modif
 
 <br>
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/MicrotonalStepSequencing/steps_two_octaves.png">
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/MicrotonalStepSequencing/steps_two_octaves_popups.png">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/MicrotonalStepSequencing/steps_two_octaves.png">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/MicrotonalStepSequencing/steps_two_octaves_popups.png">
 
 <br>
 <br>
