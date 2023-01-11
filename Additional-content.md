@@ -43,7 +43,7 @@ Unzip and place in your user data folder:
 
 ## Psiome Send Sound album
 
-Psiome Send Sound (aesound@i.ua) used the AJ Young BassTables to create a set of patches for an [upcoming album](https://github.com/surge-synthesizer/surge-extra-content/raw/main/Website/wiki/Additional%20Content/Psiome-Album.7z), which he chose to share.
+Psiome Send Sound (aesound@i.ua) used the AJ Young BassTables to create [a set of patches](https://github.com/surge-synthesizer/surge-extra-content/raw/main/Website/wiki/Additional%20Content/Psiome-Album.7z) for an album, which he chose to share.
 
 Thanks to Psiome Send Sound for sharing his great album with us! 
 
