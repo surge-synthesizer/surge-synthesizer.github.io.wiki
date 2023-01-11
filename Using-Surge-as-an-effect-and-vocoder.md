@@ -63,7 +63,7 @@ Surge is most often supported as an effect by sending audio from an "audio track
 - Load Surge on a MIDI track
 - In the "IO" section set the output of the track you wish to send from to the MIDI track that hosts Surge.
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/ableton8.9.10.effect.png?raw=true">  
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/SurgeAsEffect/ableton8.9.10.effect.png?raw=true">  
 
 &nbsp;
 
@@ -71,7 +71,7 @@ Surge is most often supported as an effect by sending audio from an "audio track
 - Load Surge on to a MIDI track.
 - Select the track from which you want to process audio using the VST sidechain input on the left.
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/ableton10.1effect.png?raw=true">  
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/SurgeAsEffect/ableton10.1effect.png?raw=true">  
 
 &nbsp;
 
@@ -79,7 +79,7 @@ Surge is most often supported as an effect by sending audio from an "audio track
 - Load Surge onto a MIDI track.
 - In the "Side Chain" drop down (upper right corner), select the track from which you'd like to process audio.
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/logicSC.png?raw=true">  
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/SurgeAsEffect/logicSC.png?raw=true">  
 
 &nbsp;
 
@@ -92,8 +92,8 @@ Surge is most often supported as an effect by sending audio from an "audio track
 - Make sure a connection has been made from the new "sidechain" inputs by clicking and dragging from the blue sidechain pins to the green plugin input pins (see image below, Surge is represented by the block labelled "Instance #1").
 - It may be necessary to replace the connections Ardour has already created with the new sidechain connections.  
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/FXardourPinout.png?raw=true">
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/FXardourPinconfig.png?raw=true">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/SurgeAsEffect/FXardourPinout.png?raw=true">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/SurgeAsEffect/FXardourPinconfig.png?raw=true">
 
 **NOTE:** Ardour / Mixbus supports loading Surge as an "inline/insert" effect directly on an "audio" track. If you wish, you can use Surge in latch mode (described in the next section) directly on an audio track. You may also route an external MIDI sidechain using "Add Sidechain Input-> Midi" in the Pin Configuration windows.
 
@@ -119,7 +119,7 @@ Once we have routed some audio to Surge we can go about processing it. If you'd 
 
 If you want to use Surge to process audio as an effect, you can select one of the "Audio In" presets from the "Templates" presets folder:
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/Init.png?raw=true">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/SurgeAsEffect/Init.png?raw=true">
 
 ***
 
@@ -127,7 +127,7 @@ Let's go through how to get to that from scratch, in case you want a better unde
 Once audio is routed to Surge, you'll need to use the "Audio In" oscillator type. You can choose to take input from the left input, right input or both (stereo).  
 
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/audioIn.png?raw=true">  
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/SurgeAsEffect/audioIn.png?raw=true">  
 
 ***
 
@@ -137,7 +137,7 @@ Audio passes through Surge the same way one of its oscillators would. "Filter Co
 
 You can process audio with both filters, the waveshaper, highpass filter, the FX section and also FM routings!
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/stereo.png?raw=true">    
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/SurgeAsEffect/stereo.png?raw=true">    
 
 ***
 
@@ -170,7 +170,7 @@ Using Surge with DDMF Metaplugin works essentially the same as using Surge in su
 5. Connect the outputs of Surge to the outputs of Metaplugin.
 6. Make sure to also connect Surges MIDI pin to Metaplugin's MIDI Input.
 7. From here on, reference "<a href="#basics">"3. Basics of using Surge in compatible software"</a>" above.
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/surgeINmetaplugin.gif?raw=true">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/SurgeAsEffect/surgeINmetaplugin.gif?raw=true">
 
 ***
 
@@ -197,7 +197,7 @@ Basic instructions:
 - select "Vocoder" as an inline effect on your Surge scene or in one of the master slots.  
 
 Here is a demo GIF, going through the above steps (albeit in a slightly different order):  
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/DAWvocoder.gif?raw=true">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/SurgeAsEffect/DAWvocoder.gif?raw=true">
 
 
 ***
@@ -224,7 +224,7 @@ Using Surge Effects as a Vocoder in REAPER:
 4. You will probably want to disable the send to master from the modulator track, so you don't hear that track on it's own. "alt+click" the routing button, or turn off "Master Send" in the top left of the track routing windows(as scene in below gif)
 5. Hit play and play some MIDI notes, you should be good to go! Check [the example section](#example) below for a copy of the project referenced here.
 
-<img src="https://github.com/surge-synthesizer/surge-synthesizer.github.io/blob/master/assets/wiki/SurgeAsEffect/REAPER%20surge%20vocoder-GifEdit.gif?raw=true">
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/SurgeAsEffect/REAPER%20surge%20vocoder-GifEdit.gif?raw=true">
 
 
 ***
@@ -250,15 +250,13 @@ If you are on Windows, using VST2, and want to use Surge's FX or filters without
 The are example session/project files for various DAWs:
 
 
-**VOCODER:**
+[Surge VST2 as a Vocoder in Ardour](https://github.com/surge-synthesizer/surge-extra-content/raw/main/Website/wiki/SurgeAsEffect/surgeArdourVocoder.zip)  
 
-[Surge VST2 as a Vocoder in Ardour](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/SurgeAsEffect/surgeArdourVocoder.zip)  
+[Surge LV2 as a Vocoder in Ardour](https://github.com/surge-synthesizer/surge-extra-content/raw/main/Website/wiki/SurgeAsEffect/surgeArdourVocoderLV2.zip)  
 
-[Surge LV2 as a Vocoder in Ardour](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/SurgeAsEffect/surgeArdourVocoderLV2.zip)  
+[Surge Effects as Vocoder in Logic X](https://github.com/surge-synthesizer/surge-extra-content/raw/main/Website/wiki/SurgeAsEffect/logicpro_sidechain.zip)
 
-[Surge Effects as Vocoder in Logic X](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/SurgeAsEffect/logicpro_sidechain.zip)
-
-[Surge Effects as Vocoder in REAPER](https://github.com/surge-synthesizer/surge-synthesizer.github.io/raw/master/assets/wiki/SurgeAsEffect/SurgeVocoderREAPER.zip)
+[Surge Effects as Vocoder in REAPER](https://github.com/surge-synthesizer/surge-extra-content/raw/main/Website/wiki/SurgeAsEffect/SurgeVocoderREAPER.zip)
 
 ***
 
