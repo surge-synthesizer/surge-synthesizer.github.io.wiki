@@ -1,6 +1,6 @@
 When using some of the wavetables in Generated factory wavetables folder and playing low notes you will notice some very high frequency distortion popping in. You may end up putting it into an analyzer and seeing something like this:
 
-<img src="https://surge-synthesizer.github.io/assets/wiki/HFNoise.png" alt="Showing HF Noise" width=500>
+<img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/HFNoise.png?raw=true" alt="Showing HF Noise" width=500>
 
 For a complete discussion of this problem, check out <a href="https://github.com/surge-synthesizer/surge/issues/830">this GitHub issue</a>. But this distortion is a purposeful artifact of how Surge's Wavetable and Window oscillators work with small wavetable frame sizes. 
 
