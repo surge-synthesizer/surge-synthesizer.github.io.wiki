@@ -5,7 +5,7 @@ To make the content active in Surge, put it into your user data folder, which yo
 
 If you have access to a `bash` command line and you'd like to download all additional content at once, navigate to the folder you'd like to put the content and run:  
 ````sh
-svn checkout https://github.com/surge-synthesizer/surge-synthesizer.github.io/trunk/assets/wiki/Additional%20Content
+svn checkout https://github.com/surge-synthesizer/surge-extra-content/tree/main/Website/wiki/Additional%20Content
 ````
 
 ## Adventure Kid Waveforms:
