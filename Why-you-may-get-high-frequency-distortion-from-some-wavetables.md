@@ -2,7 +2,7 @@ When using some of the wavetables in Generated factory wavetables folder and pla
 
 <img src="https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/HFNoise.png?raw=true" alt="Showing HF Noise" width=500>
 
-For a complete discussion of this problem, check out <a href="https://github.com/surge-synthesizer/surge/issues/830">this GitHub issue</a>. But this distortion is a purposeful artifact of how Surge's Wavetable and Window oscillators work with small wavetable frame sizes. 
+For a complete discussion of this problem, check out <a href="https://github.com/surge-synthesizer/surge/issues/830">this GitHub issue</a>. But this distortion is a purposeful artifact of how Surge's Wavetable oscillator works with small wavetable frame sizes. 
 
 As @kurasu said of the issue:
 
