@@ -14,7 +14,7 @@ As @kurasu said of the issue:
 
 So these overtones are a fundamental part of Surge's sound. But with small frame size wavetables and playing low pitches, the noise becomes overwhelming.
 
-We decided not to change the Wavetable/Windows oscillators. Changing the sound of every patch just because of this low frequency edge case, after the careful work to deal with the wavetable spectrum, would be a poor choice. So, since Surge 1.6.2 release, for small frame size wavetables we have been adding higher resolution versions on an as-needed basis.
+We decided not to change the Wavetable oscillator. Changing the sound of every patch which uses it just because of this low frequency edge case, after the careful work to deal with the wavetable spectrum, would be a poor choice. So, since Surge 1.6.2 release, for small frame size wavetables we have been adding higher resolution versions on an as-needed basis.
 
 This means if you use "Sine FM 2x" wavetable and you *don't* want the associated harmonic distortion (for instance, if you were using a bass sound) you could use the "Sine FM 2x HQ" wavetable instead.
 
