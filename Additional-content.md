@@ -41,6 +41,10 @@ Unzip and place in your user data folder:
 
 [Emu-tables-2048.zip](https://github.com/surge-synthesizer/surge-extra-content/raw/main/Website/wiki/Additional%20Content/Emu-VSCO-2048.zip)
 
+## Philippe Favre Patches 2024
+
+Philippe Favre (who also has some wavetables in the Surge XT installer) has contributed this [nice bank of patches](https://github.com/surge-synthesizer/surge-extra-content/blob/main/Website/wiki/Additional%20Content/Philippe%20Favre%20Patches%202024.zip) in a variety of categories. Thanks Phil! 
+
 ## Psiome Send Sound album
 
 Psiome Send Sound (aesound@i.ua) used the AJ Young BassTables to create [a set of patches](https://github.com/surge-synthesizer/surge-extra-content/raw/main/Website/wiki/Additional%20Content/Psiome-Album.7z) for an album, which he chose to share.
