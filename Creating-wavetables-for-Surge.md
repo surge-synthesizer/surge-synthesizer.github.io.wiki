@@ -81,13 +81,14 @@ Create a folder called Scripts in your User folder, and moves to it:
 ````sh
 mkdir ~/Scripts/ && cd ~/Scripts/  
 ````
-Download the contents of the folder to your current location:  
+Download just the wt-tool folder (not the whole Surge repository) to your current location. This needs git 2.25 or newer:  
 ````sh
-svn checkout https://github.com/surge-synthesizer/surge/trunk/scripts/wt-tool   
+git clone --depth 1 --filter=blob:none --sparse https://github.com/surge-synthesizer/surge.git surge-tmp
+git -C surge-tmp sparse-checkout set scripts/wt-tool
 ````
-Move all of the tools directly into the Scripts folder and remove the wt-tool folder:
+Move all of the tools directly into the Scripts folder and remove the temporary clone:
 ````sh
-cp ./wt-tool/* ./ && sudo rm -r wt-tool  
+cp ./surge-tmp/scripts/wt-tool/* ./ && rm -rf surge-tmp  
 ````
 
 Now you should be in the ~/Scripts folder with all the scripts downloaded.
