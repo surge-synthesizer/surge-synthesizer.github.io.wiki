@@ -3,7 +3,13 @@ Surge has some additional content which is large, provided by users, and general
 To make the content active in Surge, put it into your user data folder, which you can open from Surge through
 `Menu > Data Folders > Open User Data Folder...`. Once the content is in a subfolder there, rescan the data folders with `Menu > Data Folders > Rescan All Data Folders`.
 
+In order to download all content on this page at once, you can use git sparse checkout:
 
+```
+git clone --depth 1 --filter=blob:none --sparse https://github.com/surge-synthesizer/surge-extra-content.git
+cd surge-extra-content
+git sparse-checkout set "Website/wiki/Additional Content"
+```
 
 ## Adventure Kid Waveforms:
 [Adventure Kid](https://www.adventurekid.se/akrt/waveforms/) has a huge library of [open source](https://github.com/KristofferKarlAxelEkstrand/AKWF-FREE) single cycle waveforms. Surge has trouble with these waveforms in their default size (600 samples).
